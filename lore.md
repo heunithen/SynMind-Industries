@@ -125,7 +125,7 @@ La división de entretenimiento de SynMind desarrolla experiencias inmersivas pa
 
 ### 6.1. Gaia’s Prison Online
 
-Es el videojuego central del universo narrativo y el núcleo de la trama.
+Es el videojuego central del universo narrativo y el núcleo de la trama. **Gaia’s Prison Online (GPO) nació como un videojuego de los años 80 que alcanzó una enorme fama.** Décadas después, SynMind Interactive reconstruyó el juego utilizando la tecnología de inmersión actual para darle vida a su mundo y permitir que los usuarios lo experimenten como un entorno real e interactivo. No se trata simplemente de una adaptación gráfica: la reconstrucción busca hacer que aquel mundo cobre vida mediante las capacidades de NexusCore.
 
 **Premisa conocida:**
 
