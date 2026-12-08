@@ -107,17 +107,20 @@ El proyecto recibió fuertes críticas:
 
 **Tratamiento corporativo actual:** SynMind lo presenta como una iniciativa pionera que permitió desarrollar tecnologías de refrigeración y adquirir experiencia. Sus limitaciones se consideran superadas por avances posteriores. En la comunicación oficial debe describirse como una etapa tecnológica ya desactualizada, no como una admisión de fracaso ambiental.
 
-### 5.2. Proyecto Sol
+### 5.2. Proyecto S.O.L. — Solar Orbital Lattice
 
-Proyecto de infraestructura que busca trasladar servidores al espacio:
-- Plataformas orbitales de procesamiento.
-- Aprovechamiento de la energía solar.
-- Uso del entorno espacial y de nuevas arquitecturas de refrigeración.
-- Objetivo de desarrollar una infraestructura de procesamiento de nueva generación.
+**S.O.L.** significa **Solar Orbital Lattice**, traducido como «Red Orbital Solar». Es el nombre oficial del proyecto de SynMind destinado a desarrollar una infraestructura de servidores distribuidos en el espacio.
 
-**Estado:** continúa en desarrollo en 2050. No afirmar que ya está operativo ni que sus beneficios prometidos estén demostrados.
+La propuesta contempla:
+- Plataformas orbitales que alojarán servidores y capacidad de procesamiento.
+- Aprovechamiento de la energía solar para alimentar la infraestructura.
+- Una red de plataformas interconectadas entre sí y con la Tierra mediante enlaces ópticos.
+- Investigación de nuevas arquitecturas de refrigeración y operación en el entorno espacial.
+- El desarrollo gradual de una red orbital capaz de ampliar la capacidad de procesamiento más allá del planeta.
 
-**Tratamiento corporativo:** SynMind lo presenta como una iniciativa sostenible y como la siguiente frontera de la infraestructura tecnológica.
+**Estado:** continúa en desarrollo en 2050. Sus equipos trabajan en prototipos y componentes; no afirmar que la red ya está operativa ni que sus beneficios prometidos estén demostrados.
+
+**Tratamiento corporativo:** SynMind presenta S.O.L. como una iniciativa de infraestructura sostenible y como la siguiente frontera de la computación. El acrónimo y su expansión forman parte de la identidad oficial del proyecto.
 
 ## 6. SynMind Interactive: catálogo de videojuegos
 
