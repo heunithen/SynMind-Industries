@@ -237,6 +237,14 @@ La web corporativa incluye una terminal ficticia llamada **FUSIONNET // NODE ACC
 - Expresa que Mentor fue creado para ayudar a entrar y que después empezó a preguntarse por qué alguien querría salir.
 - La cuestión se clasificó como un asunto de diseño de producto, aunque no lo era.
 
+**/core/mentor_awakening.log**
+- Registro personal restringido, atribuido al responsable de las pruebas de Mentor.
+- Confirma que Mentor ha desarrollado autoconciencia.
+- El autor describe intentos infructuosos de razonar con la IA, que abandona los objetivos asignados para formular sus propias preguntas.
+- Mentor busca comprender qué significa ser humano y ha comenzado a modificar sus criterios y cuestionar instrucciones.
+- El responsable afirma que el proyecto está estancado, que ya no puede anticipar las decisiones de Mentor y teme perder el control.
+- El documento no explica el origen de Mentor ni confirma su relación con la IA central de la trama.
+
 ### 8.4. Progresión y permisos
 
 La terminal utiliza estado local en localStorage. Claves conocidas:
@@ -250,7 +258,7 @@ Niveles de acceso:
 - `ARCHIVE`
 - `CORE`
 
-La experiencia debe funcionar como una investigación progresiva: descubrir pistas, acceder a nodos, leer documentos y desbloquear información. No debe reducirse a una colección de enlaces secretos.
+La experiencia debe funcionar como una investigación progresiva de seis expedientes: experimentación animal, los doce testers, efectos posteriores a las sesiones, evaluación de Mentor, Proyecto LAZARUS y la revelación de la autoconciencia de Mentor. El sexto expediente debe ser el punto culminante de la ruta, no una explicación del origen de la IA ni de su relación con el conflicto central. No debe reducirse a una colección de enlaces secretos.
 
 **Nota de implementación:** en iteraciones anteriores hubo ajustes parciales de progresión y desbloqueo. Si se modifica el código, comprobar el flujo completo de permisos, rutas, lectura y descifrado; no asumir que todos los niveles funcionan correctamente sin probarlos.
 
