@@ -9,6 +9,8 @@ La licencia permite uso gratuito, incluso comercial, y modificaciones. No permit
 | Producto NexusCore / NeuroLink | Visor VR azul sobre fondo cian | TheDigitalArtist | https://pixabay.com/illustrations/ai-generated-virtual-reality-8055461/ |
 | Producto / plataforma de procesamiento | Ilustración tecnológica y digital azul | TheDigitalArtist | https://pixabay.com/illustrations/technology-computer-background-7978080/ |
 | Gaia’s Prison Online | Paisaje fantástico de mundo alienígena | CharlVera | https://pixabay.com/illustrations/ai-generated-world-landscape-8084485/ |
+| Silla NexusLab | Silla ejecutiva negra en estudio | u_45e5txbhsf | https://pixabay.com/illustrations/ai-generated-job-opportunities-9302778/ |
+| Echo Wars | Flota de naves sobre ciudad futurista | DragonPiao | https://pixabay.com/illustrations/ai-generated-sci-fi-spaceship-9420101/ |
 | Infraestructura de procesamiento | Sala de servidores iluminada en azul | Vlad_Aivazovsky | https://pixabay.com/illustrations/computer-server-room-pc-technology-8281618/ |
 | Proyecto Sol / infraestructura orbital | Megastructura espacial y estación orbital | MovimientoDespierta | https://pixabay.com/illustrations/space-megastructure-10037048/ |
 
