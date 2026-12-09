@@ -384,7 +384,7 @@ const b=document.getElementById('menuBtn'),n=document.getElementById('navlinks')
  }
  function applyArchetype(reset){
   const data=archetypeData[document.getElementById('charArchetype').value];
-  const previousClass=classSelect.value;
+  const previousClass=reset?'':(saved.fields?.charClass||classSelect.value);
   updateClassOptions(reset?'':previousClass);
   approachBase=data?data.approaches:{};
   if(reset)approaches.forEach(el=>el.value=String(approachBase[el.id]||0));
