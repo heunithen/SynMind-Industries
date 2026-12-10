@@ -4,79 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#e9dfbd">
-<meta name="description" content="Guía del explorador: conoce Gaia's Prison, sus facciones, pueblos y el mundo que se está desmoronando.">
-<title>GAIA'S PRISON — Guía del explorador</title>
+<meta name="description" content="Gaia's Prison — Guía del explorador. Un mundo encerrado, una diosa dormida y una expedición en busca de respuestas.">
+<title>GAIA'S PRISON — Player's Field Guide</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#eee5c9;--paper2:#e5d8b4;--ink:#171b22;--muted:#56564f;--red:#bd382b;--blue:#245a87;--yellow:#f2c744;--green:#47704c;--line:#282a2c;--max:1120px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:#262a2e;font-family:'Libre Baskerville',Georgia,serif;font-size:14px;line-height:1.7}
-a{color:inherit}.magazine{max-width:1240px;margin:0 auto;background:var(--paper);min-height:100vh;box-shadow:0 0 70px #0009;position:relative;overflow:hidden}
+:root{--paper:#eee5c9;--paper2:#e5d8b4;--ink:#171b22;--muted:#56564f;--red:#bd382b;--blue:#245a87;--yellow:#f2c744;--green:#47704c;--line:#282a2c;--max:1080px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:#262a2e;font-family:'Libre Baskerville',Georgia,serif;font-size:14px;line-height:1.7}a{color:inherit}
+.magazine{max-width:1240px;margin:0 auto;background:var(--paper);min-height:100vh;box-shadow:0 0 70px #0009;overflow:hidden}
 .topbar{height:48px;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:space-between;padding:0 5%;font:10px 'DM Mono',monospace;letter-spacing:.13em;text-transform:uppercase}
-.topbar a{text-decoration:none;color:var(--yellow)}.topbar .back{color:#f3e9ce}
-main{max-width:var(--max);margin:auto;padding:32px 34px 75px}
+.topbar a{text-decoration:none;color:var(--yellow)}.topbar .back{color:#f3e9ce}main{max-width:var(--max);margin:auto;padding:32px 34px 70px}
 .masthead{display:flex;justify-content:space-between;align-items:center;border-bottom:4px solid var(--ink);padding:4px 0 10px;font:11px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.1em}
 .masthead strong{font:900 20px 'Barlow Condensed',sans-serif;letter-spacing:.02em}.masthead span:last-child{text-align:right}
-.cover{padding:28px 0 34px;border-bottom:1px solid var(--ink)}
-.cover-kicker{display:inline-block;background:var(--red);color:white;padding:5px 12px;font:700 12px 'Barlow Condensed',sans-serif;letter-spacing:.12em;text-transform:uppercase;transform:rotate(-1deg)}
+.cover{padding:28px 0 34px;border-bottom:1px solid var(--ink)}.cover-kicker{display:inline-block;background:var(--red);color:white;padding:5px 12px;font:700 12px 'Barlow Condensed',sans-serif;letter-spacing:.12em;text-transform:uppercase;transform:rotate(-1deg)}
 .cover h1{font:900 clamp(58px,10vw,118px)/.82 'Barlow Condensed',Impact,sans-serif;letter-spacing:-.045em;text-transform:uppercase;color:var(--blue);margin:18px 0 8px;text-shadow:3px 3px 0 var(--yellow),6px 6px 0 var(--ink)}
-.cover-deck{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:18px 0 20px}
-.cover-deck p{font-size:clamp(16px,2.2vw,22px);line-height:1.45;max-width:620px;margin:0}
+.cover-deck{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:18px 0 20px}.cover-deck p{font-size:clamp(16px,2.2vw,22px);line-height:1.45;max-width:690px;margin:0}
 .issue-stamp{background:var(--yellow);border:2px solid var(--ink);padding:9px 13px;min-width:112px;text-align:center;font:800 14px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase;transform:rotate(3deg)}
-.poster{margin:0;border:5px solid var(--ink);background:#10172b;box-shadow:8px 8px 0 var(--red);position:relative}
-.poster img{display:block;width:100%;max-height:620px;object-fit:contain}
-.poster figcaption{background:var(--ink);color:var(--paper);padding:6px 10px;font:10px 'DM Mono',monospace;letter-spacing:.06em}
-.lead{display:grid;grid-template-columns:1.5fr .8fr;gap:25px;margin:36px 0 42px;align-items:start}
-.lead h2,.section-title{font:800 42px/.95 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:-.02em;margin:0 0 14px}
+.poster{margin:0;border:5px solid var(--ink);background:#10172b;box-shadow:8px 8px 0 var(--red)}.poster img{display:block;width:100%;max-height:620px;object-fit:contain}.poster figcaption{background:var(--ink);color:var(--paper);padding:6px 10px;font:10px 'DM Mono',monospace;letter-spacing:.06em}
+.lead{display:grid;grid-template-columns:1.5fr .8fr;gap:25px;margin:36px 0 42px;align-items:start}.lead h2,.section-title{font:800 42px/.95 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:-.02em;margin:0 0 14px}
 .lead p{margin:8px 0;color:#343630}.dropcap:first-letter{float:left;font:900 58px/.8 'Barlow Condensed',sans-serif;color:var(--red);padding:7px 7px 0 0}
-.pullquote{background:var(--yellow);border:2px solid var(--ink);padding:19px 17px;box-shadow:5px 5px 0 var(--ink);font:800 25px/1.12 'Barlow Condensed',sans-serif;text-transform:uppercase;transform:rotate(1deg)}
-.pullquote small{display:block;font:10px 'DM Mono',monospace;letter-spacing:.08em;margin-top:13px}
-.ribbon{display:flex;align-items:center;gap:12px;margin:48px 0 22px;border-top:4px solid var(--ink);border-bottom:1px solid var(--ink);padding:8px 0}
-.ribbon b{font:900 35px/.9 'Barlow Condensed',sans-serif;color:var(--red)}.ribbon span{font:11px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.13em}
-.map-layout{display:grid;grid-template-columns:1fr 245px;gap:20px;align-items:start}
-.map-frame{margin:0;border:5px solid var(--ink);background:#b9c6bd;box-shadow:6px 6px 0 var(--blue)}
-.map-frame img{display:block;width:100%;height:auto}.map-frame figcaption{padding:8px 10px;background:var(--ink);color:white;font:10px 'DM Mono',monospace}
-.map-note{border-left:4px solid var(--red);padding:0 0 0 16px}.map-note h3{font:800 26px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:0 0 10px}.map-note p{font-size:12px;color:#444;margin:8px 0}
-.region-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:15px}.region-list span{background:#d5c8a6;border:1px solid #706b5e;padding:3px 7px;font:10px 'DM Mono',monospace}
-.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:24px 0 38px}
-.story-card{padding:20px;border:2px solid var(--ink);background:#f6eed8;box-shadow:4px 4px 0 #9c9277;position:relative}
-.story-card .number{font:900 46px/.8 'Barlow Condensed',sans-serif;color:var(--red)}
-.story-card h3{font:800 27px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:10px 0}
-.story-card p{font-size:12px;color:#494941;margin:7px 0}
-.factions{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0 40px}
-.faction{padding:22px;color:#f8f0d9;min-height:240px;position:relative;overflow:hidden}
-.faction.adepts{background:var(--blue);border:4px solid var(--ink);box-shadow:5px 5px 0 var(--yellow)}
-.faction.seekers{background:var(--red);border:4px solid var(--ink);box-shadow:5px 5px 0 var(--blue)}
-.faction .tag{font:10px 'DM Mono',monospace;letter-spacing:.15em;text-transform:uppercase;opacity:.9}
-.faction h3{font:900 44px/.9 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:12px 0}
-.faction p{font-size:12px;max-width:390px;margin:9px 0}
-.faction .stamp{position:absolute;right:14px;bottom:8px;font:900 52px/.8 'Barlow Condensed',sans-serif;opacity:.13;transform:rotate(-12deg)}
-.player-note{margin:30px 0 45px;background:var(--ink);color:var(--paper);padding:24px 26px;display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center}
-.player-note strong{font:900 34px/.9 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--yellow)}
-.player-note p{font-size:13px;margin:0}
-.races-intro{max-width:720px;color:#48483f;font-size:13px;margin:-3px 0 20px}
-.race-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
-.race{background:#f7efd9;border:1px solid #39372f;box-shadow:3px 3px 0 #b8aa86;min-width:0}
-.race-art{height:160px;background:#d7c9a6;display:flex;align-items:center;justify-content:center;overflow:hidden;border-bottom:2px solid var(--ink)}
-.race-art img{width:100%;height:100%;object-fit:contain;object-position:center bottom}
-.race-art .placeholder{font:900 42px 'Barlow Condensed',sans-serif;color:#6b644e;opacity:.55}
-.race-copy{padding:11px 12px 13px}.race h3{font:800 24px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:0 0 6px;color:var(--blue)}
-.race p{font-size:11px;line-height:1.55;color:#4a493f;margin:0}
-.race .status{display:block;font:9px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--red);margin-top:9px}
-.field-note{margin:28px 0 42px;border:2px dashed var(--red);padding:16px 19px;background:#e7d9b6}
-.field-note b{font:800 22px 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--red)}
-.field-note p{font-size:12px;margin:5px 0 0}
-.secret{border:2px solid var(--ink);background:#d9cfb0;margin:35px 0 20px}
-.secret summary{cursor:pointer;list-style:none;background:var(--ink);color:var(--yellow);padding:13px 16px;font:800 20px 'Barlow Condensed',sans-serif;text-transform:uppercase}
-.secret summary::-webkit-details-marker{display:none}.secret summary:after{content:'＋';float:right}
-.secret[open] summary:after{content:'−'}
-.secret p{padding:0 18px 14px;font-size:12px;color:#3f3e37}
-.credits{border-top:3px solid var(--ink);margin-top:50px;padding-top:14px;font:9px/1.7 'DM Mono',monospace;color:#5a584f}
-.credits a{color:var(--blue)}
+.pullquote{background:var(--yellow);border:2px solid var(--ink);padding:19px 17px;box-shadow:5px 5px 0 var(--ink);font:800 25px/1.12 'Barlow Condensed',sans-serif;text-transform:uppercase;transform:rotate(1deg)}.pullquote small{display:block;font:10px 'DM Mono',monospace;letter-spacing:.08em;margin-top:13px}
+.ribbon{display:flex;align-items:center;gap:12px;margin:48px 0 22px;border-top:4px solid var(--ink);border-bottom:1px solid var(--ink);padding:8px 0}.ribbon b{font:900 35px/.9 'Barlow Condensed',sans-serif;color:var(--red)}.ribbon span{font:11px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.13em}
+.map-frame{margin:0;border:5px solid var(--ink);background:#b9c6bd;box-shadow:6px 6px 0 var(--blue)}.map-frame img{display:block;width:100%;height:auto}.map-frame figcaption{padding:8px 10px;background:var(--ink);color:white;font:10px 'DM Mono',monospace}
+.map-intro{max-width:790px;font-size:13px;margin:0 0 18px}.regions{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:20px 0}.region{background:#f6eed8;border:1px solid #4b483d;border-left:5px solid var(--blue);padding:12px 15px;box-shadow:3px 3px 0 #b8aa86}.region h3{font:800 22px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--blue);margin:0 0 5px}.region p{font-size:11px;line-height:1.55;margin:0;color:#48463e}
+.tip{margin:23px 8px 34px;padding:14px 18px;background:var(--yellow);border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transform:rotate(-.4deg)}.tip strong{display:block;font:900 20px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;margin-bottom:4px}.tip p{font-size:12px;margin:0}.tip.red{background:#f0d2bb;border-color:var(--red);box-shadow:5px 5px 0 var(--red)}
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0 38px}.story-card{padding:19px;border:2px solid var(--ink);background:#f6eed8;box-shadow:4px 4px 0 #9c9277;min-height:180px}.story-card .number{font:900 46px/.8 'Barlow Condensed',sans-serif;color:var(--red)}.story-card h3{font:800 25px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:10px 0}.story-card p{font-size:12px;color:#494941;margin:7px 0}
+.factions{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0 28px}.faction{padding:22px;color:#f8f0d9;min-height:270px;position:relative;overflow:hidden;border:4px solid var(--ink)}.faction.adepts{background:var(--blue);box-shadow:5px 5px 0 var(--yellow)}.faction.seekers{background:var(--red);box-shadow:5px 5px 0 var(--blue)}
+.faction .tag{font:10px 'DM Mono',monospace;letter-spacing:.15em;text-transform:uppercase;opacity:.9}.faction h3{font:900 44px/.9 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:12px 0}.faction .motto{font:700 italic 18px/1.2 'Libre Baskerville',serif;color:#fff2bc;margin:12px 0 15px;padding:10px 0;border-top:1px solid #ffffff70;border-bottom:1px solid #ffffff70}.faction p{font-size:12px;max-width:430px;margin:9px 0}.faction .stamp{position:absolute;right:14px;bottom:8px;font:900 66px/.8 'Barlow Condensed',sans-serif;opacity:.13;transform:rotate(-12deg)}
+.player-note{margin:30px 0 45px;background:var(--ink);color:var(--paper);padding:24px 26px;display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center}.player-note strong{font:900 34px/.9 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--yellow)}.player-note p{font-size:13px;margin:0}
+.races-intro{max-width:800px;color:#48483f;font-size:13px;margin:-3px 0 20px}.race-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.race{background:#f7efd9;border:1px solid #39372f;box-shadow:3px 3px 0 #b8aa86;min-width:0}
+.race-art{height:164px;background:#d7c9a6;display:flex;align-items:center;justify-content:center;overflow:hidden;border-bottom:2px solid var(--ink);position:relative}.race-art img{width:100%;height:100%;object-fit:contain;object-position:center bottom}.race-art svg{height:145px;width:100%;max-width:220px}.archive-label{position:absolute;top:8px;left:8px;background:var(--ink);color:var(--yellow);padding:3px 6px;font:9px 'DM Mono',monospace;letter-spacing:.08em}
+.race-copy{padding:12px 13px 14px}.race h3{font:800 25px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:0 0 7px;color:var(--blue)}.race .motto{font-size:11px;font-weight:bold;font-style:italic;margin:0 0 8px;color:#514735}.race p{font-size:11px;line-height:1.58;color:#4a493f;margin:0}
+.stats{border-top:1px solid #a79b7c;margin-top:11px;padding-top:8px;display:grid;grid-template-columns:1fr 1fr;gap:4px 8px}.stat{display:flex;justify-content:space-between;gap:5px;font:9px 'DM Mono',monospace;color:#454238}.stat b{color:var(--red);letter-spacing:.04em;white-space:nowrap}
+.editor-note{margin:35px 0 25px;border:2px solid #77705d;background:#e2dac3;padding:19px 22px;color:#4f4d45}.editor-note .label{font:700 10px 'DM Mono',monospace;letter-spacing:.15em;text-transform:uppercase;color:#6a675d}.editor-note h3{font:800 24px 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:4px 0 8px;color:#393a39}.editor-note p{font-size:11px;margin:0 0 8px}.editor-note .credits{font:10px/1.6 'DM Mono',monospace;border-top:1px solid #aaa18c;padding-top:9px;margin-top:12px}
+.secret{border:2px solid var(--ink);background:#d9cfb0;margin:35px 0 20px}.secret summary{cursor:pointer;list-style:none;background:var(--ink);color:var(--yellow);padding:13px 16px;font:800 20px 'Barlow Condensed',sans-serif;text-transform:uppercase}.secret summary::-webkit-details-marker{display:none}.secret summary:after{content:'＋';float:right}.secret[open] summary:after{content:'−'}.secret p{padding:3px 18px 15px;font-size:12px;color:#3f3e37}
 .footer{background:var(--ink);color:#d9cfb0;padding:18px 30px;display:flex;justify-content:space-between;gap:15px;font:10px 'DM Mono',monospace;letter-spacing:.08em;text-transform:uppercase}
-@media(max-width:760px){main{padding:22px 18px 50px}.masthead{font-size:8px}.masthead strong{font-size:16px}.cover-deck{align-items:flex-start}.issue-stamp{min-width:88px;font-size:12px}.lead,.map-layout{grid-template-columns:1fr}.map-note{border-left:0;border-top:3px solid var(--red);padding:13px 0 0}.story-grid,.factions{grid-template-columns:1fr}.race-grid{grid-template-columns:repeat(2,1fr)}.race-art{height:145px}.player-note{grid-template-columns:1fr;gap:9px}.player-note strong{font-size:29px}.footer{flex-direction:column}}
-@media(max-width:430px){.cover h1{font-size:58px}.cover-deck p{font-size:15px}.race-grid{grid-template-columns:1fr 1fr}.race-art{height:120px}.race h3{font-size:21px}.race-copy{padding:9px}}
+@media(max-width:760px){main{padding:22px 18px 50px}.masthead{font-size:8px}.masthead strong{font-size:16px}.cover-deck{align-items:flex-start}.issue-stamp{min-width:88px;font-size:12px}.lead{grid-template-columns:1fr}.regions{grid-template-columns:1fr}.story-grid{grid-template-columns:1fr}.factions{grid-template-columns:1fr}.race-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.race-art{height:140px}.player-note{grid-template-columns:1fr;gap:9px}.player-note strong{font-size:29px}.footer{flex-direction:column}}
+@media(max-width:430px){.cover h1{font-size:58px}.cover-deck p{font-size:15px}.race-grid{grid-template-columns:1fr 1fr;gap:9px}.race-art{height:112px}.race h3{font-size:21px}.race-copy{padding:9px}.race .motto{font-size:10px}.stat{font-size:8px}.faction{padding:17px;min-height:0}.faction h3{font-size:38px}}
 </style>
 </head>
 <body>
@@ -84,63 +49,81 @@ main{max-width:var(--max);margin:auto;padding:32px 34px 75px}
 <header class="topbar"><a href="index.html">SYNMIND INDUSTRIES</a><a class="back" href="index.html#juegos">← VOLVER A VIDEOJUEGOS</a></header>
 <main>
 <div class="masthead"><strong>PLAYER'S FIELD GUIDE</strong><span>Especial de exploración<br>El mundo de Gaia</span><span>Edición 01<br>Archivo original</span></div>
-
 <section class="cover">
-<div class="cover-kicker">¡Guía especial del explorador!</div>
-<h1>GAIA'S PRISON</h1>
-<div class="cover-deck"><p>Un mundo encerrado. Una diosa dormida. Y una expedición que busca respuestas antes de que todo desaparezca.</p><div class="issue-stamp">Edición<br>de campo<br>01</div></div>
+<div class="cover-kicker">¡GUÍA ESPECIAL DEL EXPLORADOR!</div><h1>GAIA'S PRISON</h1>
+<div class="cover-deck"><p>Un mundo encerrado. Una diosa dormida. Y una expedición que debe encontrar respuestas antes de que todo se venga abajo.</p><div class="issue-stamp">Edición<br>de campo<br>01</div></div>
 <figure class="poster"><img src="GPO%20old%20school.webp" alt="Ilustración retro del videojuego arcade Gaia's Prison"><figcaption>EL JUEGO ORIGINAL · UNA AVENTURA EN UN MUNDO QUE SE DESMORONA</figcaption></figure>
 </section>
-
 <section class="lead">
 <div><h2>La prisión está<br>perdiendo sus muros</h2>
-<p class="dropcap">Hace mucho tiempo, la vida se extendió por el universo hasta amenazar con devorarlo todo. Los dioses intervinieron y encerraron a Gaia —y con ella a toda la vida— en un único mundo.</p>
-<p>Ese mundo recibió un nombre: <strong>Gaia's Prison</strong>. Durante incontables generaciones, la prisión fue el hogar de pueblos, criaturas y reinos. Ahora sus cimientos se resquebrajan. El mundo se está destruyendo y nadie parece tener una respuesta segura.</p>
-</div>
+<p class="dropcap">Hace mucho tiempo, la vida se extendió por el universo como un incendio. Creció, se multiplicó y amenazó con devorarlo todo. Entonces los dioses intervinieron: encerraron a Gaia —y con ella a toda criatura viviente— en un único mundo.</p>
+<p>Ese mundo recibió un nombre: <strong>Gaia's Prison</strong>.</p>
+<p>Durante incontables generaciones, la prisión fue hogar de pueblos, bestias y reinos. Se construyeron ciudades, se libraron guerras, se olvidaron los orígenes. Pero ahora los cimientos crujen. Aparecen grietas en la tierra, en el cielo, en el horizonte mismo. El mundo se está deshaciendo.</p>
+<p>Y nadie sabe cuánto tiempo queda.</p></div>
 <aside class="pullquote">«Salvar el mundo podría exigir algo más que encontrar a Gaia.»<small>NOTA DEL ARCHIVISTA · SIN RESPUESTA OFICIAL</small></aside>
 </section>
-
 <div class="ribbon"><b>01</b><span>Tu primera parada · Cartografía del mundo</span></div>
-<section class="map-layout">
+<p class="map-intro">Gaia's Prison es más grande de lo que parece y más pequeña de lo que debería. Mares, pasos de montaña y tierras sin nombre separan sus territorios. En el centro de todo se alza Gaia's Reach, y sobre ella, la Tower of Gaia.</p>
 <figure class="map-frame"><img src="https://raw.githubusercontent.com/heunithen/SynMind-Industries/main/worldmap.webp" alt="Mapa ilustrado de Gaia's Prison"><figcaption>MAPA GENERAL · LOS TERRITORIOS CONOCIDOS</figcaption></figure>
-<aside class="map-note"><h3>Un mundo por recorrer</h3><p>El mapa muestra varios territorios separados por mares, pasos y regiones que todavía guardan más preguntas que respuestas.</p><p>En el centro destaca Gaia's Reach y, sobre ella, la Tower of Gaia.</p><div class="region-list"><span>Kaldor</span><span>Aurelia</span><span>Gaia's Reach</span><span>Hestia</span><span>Eldoria</span><span>Osiris</span><span>Frost Reach</span><span>Islands of Lyra</span></div></aside>
-</section>
+<div class="regions">
+<article class="region"><h3>Gaia's Reach</h3><p>El corazón del mundo. Sobre él se alza la Tower of Gaia, y nadie que haya subido ha bajado siendo el mismo.</p></article>
+<article class="region"><h3>Kaldor</h3><p>Tierra de forjas y fronteras. Sus reinos fueron los primeros en pagar expediciones… y los primeros en exigir resultados.</p></article>
+<article class="region"><h3>Aurelia</h3><p>Campos dorados y ciudades que fingen que nada está pasando. Las grietas llegan igual.</p></article>
+<article class="region"><h3>Hestia</h3><p>Hogueras que arden sin apagarse desde hace siglos. Sus guardianes dicen que, el día que se apaguen, algo despertará.</p></article>
+<article class="region"><h3>Eldoria</h3><p>Bosques antiguos donde los caminos cambian de lugar. Llevar mapa ayuda poco; llevar paciencia, un poco más.</p></article>
+<article class="region"><h3>Osiris</h3><p>Arena, tumbas y una pregunta que sus habitantes no se atreven a responder: ¿qué hay debajo?</p></article>
+<article class="region"><h3>Frost Reach</h3><p>Donde el hielo guarda lo que la prisión quiso olvidar.</p></article>
+<article class="region"><h3>Islands of Lyra</h3><p>Un archipiélago al borde del mapa. Los marinos juran que allí el horizonte tiene costuras.</p></article>
+</div>
+<aside class="tip"><strong>¡CONSEJO DEL EXPLORADOR!</strong><p>Si el mapa y el terreno no coinciden, confía en el terreno. La prisión cambia más rápido que los cartógrafos.</p></aside>
 
 <div class="ribbon"><b>02</b><span>La historia hasta ahora · Lo que se cuenta</span></div>
 <section class="story-grid">
-<article class="story-card"><div class="number">01</div><h3>La condena</h3><p>La expansión de la vida amenazó con consumir el universo. Los dioses encerraron a Gaia y a toda la vida en un solo mundo.</p></article>
-<article class="story-card"><div class="number">02</div><h3>La fractura</h3><p>La prisión se está destruyendo. El deterioro ya no puede ignorarse y los pueblos buscan una manera de evitar el final.</p></article>
+<article class="story-card"><div class="number">01</div><h3>La condena</h3><p>La vida creció sin límite y amenazó con consumir el universo. Los dioses respondieron con una cárcel: un solo mundo para Gaia y para todo lo que vive.</p></article>
+<article class="story-card"><div class="number">02</div><h3>La fractura</h3><p>La cárcel está fallando. Lo que antes eran rumores ahora es evidente: el suelo se abre, las estaciones se confunden y el cielo muestra marcas que nadie sabe leer. Los pueblos buscan desesperadamente una manera de evitar el final.</p></article>
+<article class="story-card"><div class="number">03</div><h3>???</h3><p>Esa parte de la historia la escribes tú.</p></article>
 </section>
 
 <div class="ribbon"><b>03</b><span>Dos maneras de enfrentar el desastre · Las facciones</span></div>
 <section class="factions">
-<article class="faction adepts"><div class="tag">La fuerza más establecida</div><h3>Los Adeptos</h3><p>Son la facción más grande y organizada. Su postura es firme: Gaia no debe despertar. Para ellos, mantenerla prisionera es preferible a arriesgarse a lo que ocurriría si volviera.</p><div class="stamp">A</div></article>
-<article class="faction seekers"><div class="tag">Expediciones y búsqueda</div><h3>Los Buscadores</h3><p>No son un único ejército ni una orden con una sola sede. Son personas que salen a buscar una solución. Algunas expediciones reciben apoyo y financiación de distintos reinos.</p><div class="stamp">B</div></article>
+<article class="faction adepts"><div class="tag">A · La fuerza más establecida</div><h3>Los Adeptos</h3><div class="motto">«Que Gaia duerma, para que el mundo viva.»</div><p>Son la facción más grande, más antigua y mejor organizada. Su doctrina es clara: Gaia no debe despertar. Prefieren un mundo roto pero en pie antes que arriesgarse a lo que ocurriría si la diosa volviera. Tienen templos, archivos y oídos en casi todas las cortes. Si buscas algo que no quieren que encuentres, lo sabrán antes que tú.</p><div class="stamp">A</div></article>
+<article class="faction seekers"><div class="tag">B · Expediciones y búsqueda</div><h3>Los Buscadores</h3><div class="motto">«Si hay una grieta, hay un camino.»</div><p>No son un ejército ni una orden con una sola sede. Son grupos de exploradores, eruditos, mercenarios y soñadores que salen a buscar una solución donde nadie más se atreve a mirar. Algunas expediciones viajan con el sello y el oro de un reino; otras, con lo puesto.</p><div class="stamp">B</div></article>
 </section>
-
-<section class="player-note"><strong>Tu lugar<br>en la historia</strong><p>Los jugadores son Buscadores. Recorren el mundo, investigan sus ruinas, conocen a sus pueblos y buscan una salida para una crisis que amenaza con acabar con todo. No todos tienen las mismas razones para emprender el viaje, ni todos esperan encontrar lo mismo.</p></section>
+<section class="player-note"><strong>Tu lugar<br>en la historia</strong><p><b>Tú eres un Buscador.</b> Recorrerás el mundo, investigarás sus ruinas, conocerás a sus pueblos y perseguirás una salida para una crisis que amenaza con acabar con todo. No todos los Buscadores viajan por las mismas razones. Algunos quieren salvar el mundo. Otros, salvar a alguien. Y algunos solo quieren ser los primeros en llegar a la cima de la Tower of Gaia.</p></section>
+<aside class="tip red"><strong>¡OJO, BUSCADOR!</strong><p>Si un Adepto te ofrece refugio, acéptalo. Pero no le cuentes hacia dónde vas.</p></aside>
 
 <div class="ribbon"><b>04</b><span>Guía de pueblos · Primer vistazo</span></div>
-<p class="races-intro">Estas son las razas de partida para imaginar a los habitantes de Gaia's Prison. Las ilustraciones sirven como referencias visuales; su apariencia definitiva, sus culturas y sus historias todavía pueden tomar forma.</p>
+<p class="races-intro">Nueve pueblos habitan la prisión. Cada uno ha sobrevivido a su manera, y cada uno tiene una opinión distinta sobre lo que debería pasar con Gaia.<br><em>Las estrellas indican tendencias generales de cada pueblo, no reglas: siempre hay excepciones.</em></p>
 <section class="race-grid">
-<article class="race"><div class="race-art"><div class="placeholder">HUM</div></div><div class="race-copy"><h3>Humanos</h3><p>Un pueblo diverso y adaptable. Sus reinos pueden financiar expediciones de Buscadores.</p><span class="status">Raza propuesta</span></div></article>
-<article class="race"><div class="race-art"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/DnD_Elven.png" alt="Ilustración de referencia de un elfo"></div><div class="race-copy"><h3>Elfos</h3><p>Una de las figuras clásicas de la fantasía. Su lugar en la historia de este mundo está por descubrirse.</p><span class="status">Raza propuesta · Arte de referencia</span></div></article>
-<article class="race"><div class="race-art"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/DnD_Dwarf.png" alt="Ilustración de referencia de un enano"></div><div class="race-copy"><h3>Enanos</h3><p>Una presencia robusta y reconocible. Todavía falta decidir qué distingue a sus comunidades en Gaia's Prison.</p><span class="status">Raza propuesta · Arte de referencia</span></div></article>
-<article class="race"><div class="race-art"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/DnD_Djinn.png" alt="Referencia visual fantástica de un ser elemental"></div><div class="race-copy"><h3>Elementales</h3><p>Personas vinculadas a los elementos. Fuego, agua, tierra y aire pueden ser el punto de partida para sus linajes.</p><span class="status">Raza propuesta · Referencia visual</span></div></article>
-<article class="race"><div class="race-art"><div class="placeholder">FEL</div></div><div class="race-copy"><h3>Felinos</h3><p>Personas de rasgos felinos. Su diseño puede ir mucho más allá de añadir orejas y cola a un humano.</p><span class="status">Raza propuesta</span></div></article>
-<article class="race"><div class="race-art"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/DnD_Orc.png" alt="Ilustración de referencia de un orco"></div><div class="race-copy"><h3>Orcos</h3><p>Una raza de presencia física fuerte. Su diversidad y sus formas de vida quedan abiertas.</p><span class="status">Raza propuesta · Arte de referencia</span></div></article>
-<article class="race"><div class="race-art"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/DnD_Goblin.png" alt="Ilustración de referencia de un goblin"></div><div class="race-copy"><h3>Goblins</h3><p>Pequeños, vivaces y fáciles de reconocer. Pueden aportar una silueta muy distinta al conjunto.</p><span class="status">Raza propuesta · Arte de referencia</span></div></article>
-<article class="race"><div class="race-art"><div class="placeholder">DRA</div></div><div class="race-copy"><h3>Dracónidos</h3><p>Humanoides con rasgos de dragón: escamas, cuernos y una gran variedad de formas posibles.</p><span class="status">Raza propuesta</span></div></article>
-<article class="race"><div class="race-art"><div class="placeholder">ANF</div></div><div class="race-copy"><h3>Anfibios</h3><p>Pueblos adaptados al agua y a la tierra. Sus formas pueden variar mucho entre regiones.</p><span class="status">Raza propuesta</span></div></article>
+<article class="race"><div class="race-art"><span class="archive-label">ARCHIVO SIN IMAGEN</span><svg viewBox="0 0 220 150" role="img" aria-label="Silueta humana de referencia"><circle cx="110" cy="39" r="23" fill="#8e7953"/><path d="M75 137 Q77 83 94 70 L126 70 Q144 84 146 137Z" fill="#8e7953"/><path d="M95 72 L80 103 M125 72 L140 103" stroke="#65573e" stroke-width="9" stroke-linecap="round"/></svg></div><div class="race-copy"><h3>Humanos</h3><div class="motto">«Adaptarse o desaparecer.»</div><p>Numerosos, tercos e imposibles de predecir. Los humanos se han extendido por casi todos los territorios, y sus reinos son los que más oro invierten en expediciones de Buscadores. No siempre por generosidad.</p><div class="stats"><div class="stat">Fuerza <b>★★★☆☆</b></div><div class="stat">Agilidad <b>★★★☆☆</b></div><div class="stat">Mente <b>★★★☆☆</b></div><div class="stat">Resistencia <b>★★★☆☆</b></div></div></div></article>
+<article class="race"><div class="race-art"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/DnD_Elven.png" alt="Ilustración de referencia de un elfo"></div><div class="race-copy"><h3>Elfos</h3><div class="motto">«Recordamos lo que otros prefieren olvidar.»</div><p>Longevos y reservados. Hay quien dice que algunos elfos todavía recuerdan cómo era el mundo antes de las grietas. Ninguno lo confirma.</p><div class="stats"><div class="stat">Fuerza <b>★★☆☆☆</b></div><div class="stat">Agilidad <b>★★★★☆</b></div><div class="stat">Mente <b>★★★★★</b></div><div class="stat">Resistencia <b>★★☆☆☆</b></div></div></div></article>
+<article class="race"><div class="race-art"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/DnD_Dwarf.png" alt="Ilustración de referencia de un enano"></div><div class="race-copy"><h3>Enanos</h3><div class="motto">«La piedra no miente.»</div><p>Resistentes, orgullosos y desconfiados de la superficie. Pocos enanos hablan de lo que encontraron al cavar demasiado hondo, y los que hablan cambian de tema muy rápido.</p><div class="stats"><div class="stat">Fuerza <b>★★★★☆</b></div><div class="stat">Agilidad <b>★★☆☆☆</b></div><div class="stat">Mente <b>★★★☆☆</b></div><div class="stat">Resistencia <b>★★★★★</b></div></div></div></article>
+<article class="race"><div class="race-art"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/DnD_Djinn.png" alt="Ilustración de referencia de un djinn como inspiración elemental"></div><div class="race-copy"><h3>Elementales</h3><div class="motto">«Somos lo que el mundo está hecho.»</div><p>Personas unidas desde su nacimiento al fuego, al agua, a la tierra o al aire. Dicen sentir las grietas de la prisión antes que nadie, como un dolor que no les pertenece.</p><div class="stats"><div class="stat">Fuerza <b>★★★☆☆</b></div><div class="stat">Agilidad <b>★★★☆☆</b></div><div class="stat">Mente <b>★★★★☆</b></div><div class="stat">Resistencia <b>★★★☆☆</b></div></div></div></article>
+<article class="race"><div class="race-art"><span class="archive-label">ARCHIVO SIN IMAGEN</span><svg viewBox="0 0 220 150" role="img" aria-label="Silueta felina de referencia"><path d="M76 52 L67 14 L96 34 Q110 28 124 34 L153 14 L144 54 Q158 75 148 105 Q137 133 110 136 Q83 133 72 105 Q62 75 76 52Z" fill="#8e7953"/><path d="M88 80 L103 84 M117 84 L132 80" stroke="#eee5c9" stroke-width="5" stroke-linecap="round"/><path d="M103 99 Q110 106 117 99" fill="none" stroke="#eee5c9" stroke-width="3"/></svg></div><div class="race-copy"><h3>Felinos</h3><div class="motto">«Ninguna deuda se olvida.»</div><p>Ágiles, orgullosos y difíciles de impresionar. Sus clanes se rigen por favores, juramentos y cuentas pendientes. Si un felino te debe algo, te lo pagará. Si tú le debes algo a él, también.</p><div class="stats"><div class="stat">Fuerza <b>★★★☆☆</b></div><div class="stat">Agilidad <b>★★★★★</b></div><div class="stat">Mente <b>★★★☆☆</b></div><div class="stat">Resistencia <b>★★☆☆☆</b></div></div></div></article>
+<article class="race"><div class="race-art"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/DnD_Orc.png" alt="Ilustración de referencia de un orco"></div><div class="race-copy"><h3>Orcos</h3><div class="motto">«Lo que resiste, merece seguir en pie.»</div><p>Fuertes, sí, pero quien solo vea músculo se pierde lo importante. Los pueblos orcos son tan distintos entre sí como las tierras que habitan, y muchos llevan generaciones sobreviviendo en los lugares que nadie más quiso.</p><div class="stats"><div class="stat">Fuerza <b>★★★★★</b></div><div class="stat">Agilidad <b>★★★☆☆</b></div><div class="stat">Mente <b>★★☆☆☆</b></div><div class="stat">Resistencia <b>★★★★☆</b></div></div></div></article>
+<article class="race"><div class="race-art"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/DnD_Goblin.png" alt="Ilustración de referencia de un goblin"></div><div class="race-copy"><h3>Goblins</h3><div class="motto">«Lo pequeño pasa por todas partes.»</div><p>Rápidos, curiosos y siempre en el lugar donde no deberían estar. Si existe un pasadizo secreto, un goblin ya lo encontró. Si existe un precio, un goblin ya lo negoció.</p><div class="stats"><div class="stat">Fuerza <b>★☆☆☆☆</b></div><div class="stat">Agilidad <b>★★★★★</b></div><div class="stat">Mente <b>★★★★☆</b></div><div class="stat">Resistencia <b>★★☆☆☆</b></div></div></div></article>
+<article class="race"><div class="race-art"><span class="archive-label">ARCHIVO SIN IMAGEN</span><svg viewBox="0 0 220 150" role="img" aria-label="Silueta dracónica de referencia"><path d="M75 56 L54 15 L91 35 Q110 25 129 35 L166 15 L145 60 Q157 91 139 117 L110 140 L81 117 Q63 91 75 56Z" fill="#8e7953"/><path d="M88 76 L101 80 M119 80 L132 76" stroke="#eee5c9" stroke-width="4" stroke-linecap="round"/><path d="M99 101 L110 110 L121 101" fill="none" stroke="#eee5c9" stroke-width="3"/></svg></div><div class="race-copy"><h3>Dracónidos</h3><div class="motto">«El fuego antiguo no se apaga.»</div><p>Humanoides de escamas y cuernos, con tantas formas como linajes. Cuentan que su sangre proviene de criaturas que vivían en la prisión antes que cualquier reino. Ellos no lo niegan.</p><div class="stats"><div class="stat">Fuerza <b>★★★★☆</b></div><div class="stat">Agilidad <b>★★★☆☆</b></div><div class="stat">Mente <b>★★★☆☆</b></div><div class="stat">Resistencia <b>★★★★☆</b></div></div></div></article>
+<article class="race"><div class="race-art"><span class="archive-label">ARCHIVO SIN IMAGEN</span><svg viewBox="0 0 220 150" role="img" aria-label="Silueta anfibia de referencia"><path d="M77 49 Q110 22 143 49 L151 86 Q146 127 110 137 Q74 127 69 86Z" fill="#8e7953"/><circle cx="91" cy="59" r="13" fill="#8e7953"/><circle cx="129" cy="59" r="13" fill="#8e7953"/><circle cx="91" cy="59" r="4" fill="#eee5c9"/><circle cx="129" cy="59" r="4" fill="#eee5c9"/><path d="M96 94 Q110 103 124 94" fill="none" stroke="#eee5c9" stroke-width="3"/><path d="M71 75 L48 66 M149 75 L172 66" stroke="#8e7953" stroke-width="7" stroke-linecap="round"/></svg></div><div class="race-copy"><h3>Anfibios</h3><div class="motto">«Entre dos mundos, siempre.»</div><p>Pueblos de la orilla, igual de cómodos en el agua que en la tierra. Varían tanto de una región a otra que a veces ni ellos mismos se reconocen. Conocen rutas bajo el agua que no aparecen en ningún mapa.</p><div class="stats"><div class="stat">Fuerza <b>★★★☆☆</b></div><div class="stat">Agilidad <b>★★★★☆</b></div><div class="stat">Mente <b>★★★☆☆</b></div><div class="stat">Resistencia <b>★★★★☆</b></div></div></div></article>
 </section>
 
-<aside class="field-note"><b>Nota del editor</b><p>Esta guía es un punto de partida, no una enciclopedia cerrada. Las regiones, las razas y las facciones irán ganando detalles cuando las historias necesiten esos detalles. Por ahora, dejamos espacio para que el mundo respire.</p></aside>
+<div class="ribbon"><b>05</b><span>Consejos del explorador · Antes de partir</span></div>
+<aside class="tip"><strong>¡CONSEJO!</strong><p>Las ruinas cercanas a una grieta suelen guardar los mejores hallazgos… y los peores peligros.</p></aside>
+<aside class="tip red"><strong>¡CONSEJO!</strong><p>No todos los reinos que financian expediciones quieren que encuentres una respuesta. Algunos solo quieren que nadie más la encuentre.</p></aside>
+<aside class="tip"><strong>¡CONSEJO!</strong><p>Habla con todos. En Gaia's Prison, un rumor de taberna puede valer más que un mapa.</p></aside>
 
-<details class="secret"><summary>Archivo reservado · Spoiler del juego original</summary><p>La verdad que conocen quienes jugaron el título original: liberar a Gaia no es la solución. Su poder no puede controlarse y, si despierta, la vida volverá a expandirse hasta devorarlo todo. La historia no ofrece una salida sencilla: el mundo necesita recuperarse, pero la respuesta que parece más evidente conduce a otra catástrofe.</p></details>
+<details class="secret">
+<summary>Desclasificar archivo · ⚠ Archivo reservado · Contiene spoilers del juego original</summary>
+<p>Lo que saben quienes jugaron el título original: liberar a Gaia no es la solución. Su poder no puede controlarse. Si despierta, la vida volverá a expandirse sin límite hasta devorarlo todo, como antes de la condena.</p>
+<p>El mundo necesita sanar. Pero la respuesta más evidente lleva directamente a otra catástrofe. Y entonces la verdadera pregunta no es cómo liberar a Gaia, sino qué otra salida existe.</p>
+</details>
 
-<div class="credits">REFERENCIAS VISUALES: ilustraciones de elfo, enano, elemental y orco/goblin alojadas en Wikimedia Commons, obra de LadyofHats, publicadas bajo CC0. Son referencias de fantasía general y no representan diseños definitivos de Gaia's Prison. <a href="https://commons.wikimedia.org/wiki/File:DnD_Elven.png" target="_blank" rel="noopener">Elfo</a> · <a href="https://commons.wikimedia.org/wiki/File:DnD_Dwarf.png" target="_blank" rel="noopener">Enano</a> · <a href="https://commons.wikimedia.org/wiki/File:DnD_Djinn.png" target="_blank" rel="noopener">Djinn / referencia elemental</a> · <a href="https://commons.wikimedia.org/wiki/File:DnD_Orc.png" target="_blank" rel="noopener">Orco</a> · <a href="https://commons.wikimedia.org/wiki/File:DnD_Goblin.png" target="_blank" rel="noopener">Goblin</a>.</div>
+<section class="editor-note">
+<div class="label">Fuera de la ficción · Nota editorial</div><h3>Desde el estudio</h3>
+<p>Gaia's Prison sigue creciendo. Los pueblos, regiones y facciones de esta guía son la base de un mundo que todavía está tomando forma: sus culturas, diseños e historias se irán definiendo a medida que el juego avance. Las ilustraciones de algunos pueblos son referencias visuales de fantasía general, no diseños definitivos.</p>
+<div class="credits">CRÉDITOS DE REFERENCIAS VISUALES: ilustraciones de elfo, enano, elemental (djinn), orco y goblin de LadyofHats, alojadas en Wikimedia Commons y publicadas bajo CC0. <a href="https://commons.wikimedia.org/wiki/File:DnD_Elven.png" target="_blank" rel="noopener">Elfo</a> · <a href="https://commons.wikimedia.org/wiki/File:DnD_Dwarf.png" target="_blank" rel="noopener">Enano</a> · <a href="https://commons.wikimedia.org/wiki/File:DnD_Djinn.png" target="_blank" rel="noopener">Djinn / referencia elemental</a> · <a href="https://commons.wikimedia.org/wiki/File:DnD_Orc.png" target="_blank" rel="noopener">Orco</a> · <a href="https://commons.wikimedia.org/wiki/File:DnD_Goblin.png" target="_blank" rel="noopener">Goblin</a>.</div>
+</section>
 </main>
-<footer class="footer"><span>GAIA'S PRISON · GUÍA DEL EXPLORADOR</span><span>SynMind Industries · Archivo del juego original</span></footer>
+<footer class="footer"><span>GAIA'S PRISON · PLAYER'S FIELD GUIDE</span><span>SynMind Industries · Edición de campo 01</span></footer>
 </div>
 </body>
 </html>
