@@ -3,453 +3,71 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#111613">
-<meta name="description" content="Gaia’s Prison Online: manual de juego y hoja de personaje.">
-<title>Gaia’s Prison Online — Manual de juego</title>
+<meta name="theme-color" content="#090d20">
+<meta name="description" content="La leyenda original de Gaia's Prison, el clásico videojuego arcade de los años 80.">
+<title>GAIA'S PRISON — La leyenda original</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-:root{--bg:#101512;--panel:#171f1a;--panel2:#1d2821;--line:#2b3a30;--text:#e9eee7;--muted:#aab6aa;--accent:#c4dc8b;--accent2:#e4c27c;--red:#df8e7e;--blue:#8dbbc1;--max:1180px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 'DM Sans',sans-serif}a{color:var(--accent)}button{font:inherit}.topbar{position:sticky;top:0;z-index:10;background:#101512ed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{max-width:var(--max);margin:auto;padding:0 26px;height:68px;display:flex;align-items:center;justify-content:space-between}.brand{font:800 19px Manrope,sans-serif;letter-spacing:.16em;color:var(--accent);text-decoration:none}.brand small{display:block;font:10px 'DM Mono',monospace;letter-spacing:.13em;color:var(--muted)}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{font-size:13px;color:var(--muted);text-decoration:none}.navlinks a:hover{color:var(--accent)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:7px 11px;border-radius:7px}.hero{max-width:var(--max);margin:auto;padding:100px 26px 85px;display:grid;grid-template-columns:1fr;gap:60px;align-items:center}.eyebrow,.kicker{font:14px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.18em;color:var(--accent)}h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.08}h1{font-size:clamp(64px,9vw,112px);letter-spacing:-.065em;margin:22px 0 28px}h1 span{color:var(--accent)}.lead{font-size:clamp(21px,2.2vw,25px);line-height:1.6;color:#c4cec3;max-width:1000px}.hero-actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}.btn{display:inline-block;text-decoration:none;padding:12px 18px;border-radius:7px;font-weight:700;font-size:14px}.primary{background:var(--accent);color:#172016}.secondary{border:1px solid var(--line);color:var(--text)}.hero-card{border:1px solid var(--line);background:linear-gradient(145deg,#1d2a20,#151c17);border-radius:14px;padding:25px;box-shadow:0 25px 80px #0005}.hero-card .dice{font:500 12px 'DM Mono',monospace;color:var(--accent2);letter-spacing:.14em}.big-die{font:800 92px Manrope,sans-serif;line-height:1;color:var(--accent);margin:15px 0}.hero-card p{color:var(--muted);font-size:14px}.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}.stat{padding:12px 8px;background:#101712;border-radius:8px;text-align:center}.stat b{display:block;font:700 22px Manrope;color:var(--accent2)}.stat span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}.layout{max-width:var(--max);margin:auto;padding:0 26px 90px;display:grid;grid-template-columns:225px minmax(0,1fr);gap:55px}.sidebar{position:sticky;top:92px;align-self:start;max-height:calc(100vh - 110px);overflow:auto;border-right:1px solid var(--line);padding:8px 22px 20px 0;counter-reset:manual-nav}.sidebar strong{display:block;font:11px 'DM Mono',monospace;letter-spacing:.14em;color:var(--accent2);margin:10px 0 14px}.sidebar a{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--muted);font-size:13px;padding:8px 10px;border-left:2px solid transparent;border-radius:0 6px 6px 0;counter-increment:manual-nav}.sidebar a:before{content:counter(manual-nav,decimal-leading-zero) " ·";font:11px 'DM Mono',monospace;color:var(--accent2);min-width:20px}.sidebar .nav-icon{display:none}.sidebar a:hover{color:var(--text);border-color:var(--accent);background:#c4dc8b0d}.sidebar .nav-icon{width:17px;height:17px;flex:0 0 17px;color:var(--accent2);opacity:.85}.sidebar a:hover .nav-icon{color:var(--accent);opacity:1}main{min-width:0}.intro{border-bottom:1px solid var(--line);padding:0 0 36px;margin-bottom:44px}.intro h2{font-size:31px;margin:10px 0}.intro p{color:var(--muted);max-width:780px}.section{padding:0 0 48px;margin:0 0 45px;border-bottom:1px solid var(--line)}.section h2{font-size:29px;letter-spacing:-.035em;margin:8px 0 18px}.section h3{font-size:19px;margin:25px 0 9px}.section p{color:#c4cec3;margin:10px 0}.section ul,.section ol{color:#c4cec3;padding-left:22px}.section li{margin:7px 0}.callout{border-left:3px solid var(--accent);background:var(--panel);padding:16px 19px;border-radius:0 8px 8px 0;margin:20px 0;color:#dce5d8}.callout.gold{border-color:var(--accent2)}.callout.red{border-color:var(--red)}.grid2,.grid3{display:grid;gap:13px;margin:18px 0}.grid2{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:repeat(3,1fr)}.card{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:17px}.card h3{margin:0 0 8px;font-size:16px;color:var(--accent)}.card p{font-size:14px;margin:0;color:var(--muted)}.tag{font:10px 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--accent2)}.tablewrap{overflow-x:auto;margin:18px 0}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}th{font:11px 'DM Mono',monospace;color:var(--accent2);text-transform:uppercase;letter-spacing:.1em}td{color:#c4cec3}.formula{background:#0c110e;border:1px solid var(--line);border-radius:8px;padding:16px;text-align:center;font:600 15px 'DM Mono',monospace;color:var(--accent);margin:18px 0}.steps{counter-reset:step;list-style:none;padding:0!important}.steps li{counter-increment:step;display:flex;gap:14px;align-items:flex-start}.steps li:before{content:counter(step);flex:0 0 27px;height:27px;display:grid;place-items:center;background:#29372b;color:var(--accent);border-radius:50%;font:12px 'DM Mono',monospace}.trait{margin:14px 0;padding:17px 18px;background:var(--panel);border:1px solid var(--line);border-radius:8px}.trait h3{margin:0 0 5px;color:var(--accent)}.trait p{font-size:14px;margin:5px 0}.equipment{color:var(--accent2)!important;font-size:13px!important}.footer{border-top:1px solid var(--line);padding:35px 26px;text-align:center;color:var(--muted);font-size:12px}.footer b{color:var(--accent);letter-spacing:.15em}.toplink{float:right;text-decoration:none;font-size:12px;color:var(--muted)}@media(max-width:850px){.hero{grid-template-columns:1fr;gap:35px;padding-top:65px}.hero-card{max-width:480px}.layout{grid-template-columns:1fr;gap:28px}.sidebar{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding:0 0 15px;display:flex;flex-wrap:wrap;gap:3px 8px}.sidebar strong{width:100%}.sidebar a{padding:5px 8px}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);padding:15px 26px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}}@media(max-width:560px){.grid2,.grid3{grid-template-columns:1fr}.hero{padding-left:20px;padding-right:20px}.layout{padding-left:20px;padding-right:20px}.nav{padding:0 20px}.lead{font-size:17px}.section h2{font-size:25px}.statrow{grid-template-columns:repeat(3,1fr)}}
-
-/* Ficha de personaje */
-.sheet-section{margin-top:56px;padding:34px;background:linear-gradient(145deg,#18221b,#121914);border:1px solid #3a4b3d;border-radius:16px;box-shadow:0 18px 55px #0004}
-.sheet-head{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:28px;padding-bottom:22px;border-bottom:1px solid var(--line)}
-.sheet-title{display:flex;align-items:center;gap:17px}.sheet-title h2{font-size:clamp(27px,4vw,38px);margin:0}.sheet-title p{margin:5px 0 0;color:var(--muted);font-size:13px}
-.sheet-emblem{width:68px;height:68px;flex:0 0 68px;color:var(--accent2)}
-.sheet-actions{display:flex;gap:8px;flex-wrap:wrap}.sheet-btn{border:1px solid var(--line);background:#202b23;color:var(--text);border-radius:7px;padding:9px 13px;font-weight:700;font-size:12px;cursor:pointer}.sheet-btn.primary{background:var(--accent);color:#172016;border-color:var(--accent)}.sheet-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.sheet-panel{background:#111914;border:1px solid var(--line);border-radius:10px;padding:19px;min-width:0}.sheet-panel.full{grid-column:1/-1}.sheet-panel h3{display:flex;align-items:center;gap:9px;color:var(--accent);font-size:16px;margin:0 0 15px}.sheet-icon{width:20px;height:20px;color:var(--accent2);flex:0 0 20px}.sheet-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.sheet-field{display:flex;flex-direction:column;gap:5px;min-width:0}.sheet-field label,.sheet-label{font:10px 'DM Mono',monospace;letter-spacing:.11em;text-transform:uppercase;color:var(--muted)}.sheet-field input,.sheet-field textarea,.sheet-field select{width:100%;background:#1b261e;color:var(--text);border:1px solid #354438;border-radius:6px;padding:10px 11px;font:14px 'DM Sans',sans-serif;outline:none}.sheet-field input:focus,.sheet-field textarea:focus{border-color:var(--accent)}.sheet-field textarea{min-height:76px;resize:vertical}.sheet-field input[type=number]{max-width:90px}.sheet-field input[type=file]{font-size:11px;padding:7px}.sheet-wide{grid-column:1/-1}.approach-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}.approach{padding:13px 8px;background:#1b261e;border:1px solid var(--line);border-radius:8px;text-align:center}.approach label{display:block;color:var(--muted);font-size:12px;margin-bottom:8px}.approach input{width:58px;text-align:center;background:#101712;border:1px solid #465849;color:var(--accent);border-radius:6px;padding:8px;font:700 22px Manrope}.sheet-hint{font-size:12px;color:var(--muted);margin:12px 0 0}.point-total{font:12px 'DM Mono',monospace;color:var(--accent2);margin-top:10px}.trait-slots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.trait-slot{border:1px solid var(--line);border-radius:8px;padding:12px;background:#18221b}.trait-slot .sheet-field+ .sheet-field{margin-top:9px}.resource-line{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.resource-dots{display:flex;gap:8px;flex-wrap:wrap}.resource-dot{width:34px;height:34px;border-radius:50%;border:1px solid #66745e;background:#1b261e;color:#778574;display:grid;place-items:center;cursor:pointer;padding:0}.resource-dot.active{background:var(--accent);border-color:var(--accent);color:#172016}.resource-dot svg{width:17px;height:17px}.resource-number{font:700 22px Manrope;color:var(--accent2)}.state-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.state-check{display:flex;align-items:center;gap:10px;background:#1b261e;border:1px solid var(--line);border-radius:7px;padding:11px;color:#d5ded2;font-size:13px}.state-check input{accent-color:var(--accent);width:17px;height:17px}.state-check small{display:block;color:var(--muted);font-size:11px}.sheet-avatar{display:flex;align-items:center;gap:14px}.avatar-frame{width:88px;height:88px;border:1px dashed #60715f;border-radius:10px;display:grid;place-items:center;overflow:hidden;background:#1b261e;color:var(--accent2);flex:0 0 88px}.avatar-frame svg{width:44px;height:44px}.avatar-frame img{width:100%;height:100%;object-fit:cover}.sheet-footnote{font-size:11px;color:var(--muted);margin-top:16px;text-align:center}
-@media(max-width:700px){.sheet-section{padding:20px 14px}.sheet-head{align-items:flex-start;flex-direction:column}.sheet-grid{grid-template-columns:1fr}.sheet-panel.full{grid-column:auto}.approach-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@page{size:A4 portrait;margin:7mm}
-@media print{
- html,body{background:#fff!important;color:#111!important;font-size:8pt!important;margin:0!important;padding:0!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
- .topbar,.hero,.layout>.sidebar,.layout>main>.intro,.layout>main>.section:not(#ficha-personaje),.footer,.sheet-actions,.sheet-footnote{display:none!important}
- .layout{display:block!important;padding:0!important;margin:0!important;max-width:none!important}
- .layout>main{width:100%!important;margin:0!important;padding:0!important}
- .sheet-section{display:block!important;margin:0!important;padding:0!important;background:#fff!important;color:#111!important;border:0!important;box-shadow:none!important}
- .sheet-head{margin:0 0 5mm!important;padding:0 0 2mm!important;border-color:#888!important}
- .sheet-title h2{font-size:16pt!important;margin:0 0 1mm!important;color:#111!important}
- .sheet-title p{font-size:8pt!important;margin:0!important;color:#444!important}
- .sheet-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:2.2mm!important;align-items:start!important}
- .sheet-panel,.sheet-panel.full{grid-column:auto!important;min-width:0!important;padding:2.5mm!important;margin:0!important;background:#fff!important;color:#111!important;border:1px solid #aaa!important;border-radius:2mm!important;box-shadow:none!important;break-inside:avoid!important;page-break-inside:avoid!important}
- .sheet-panel.full:has(.trait-slots),.sheet-panel.full:has(#charNotes){grid-column:1/-1!important}
- .sheet-panel h3{font-size:9pt!important;margin:0 0 2mm!important;color:#111!important;gap:1.5mm!important}
- .sheet-icon{width:4mm!important;height:4mm!important;flex-basis:4mm!important}
- .sheet-fields{gap:2mm!important}
- .sheet-field{gap:1mm!important}
- .sheet-field label,.sheet-label{font-size:6pt!important;letter-spacing:.04em!important;color:#444!important}
- .sheet-field input,.sheet-field textarea,.sheet-field select{padding:1.2mm 1.5mm!important;font-size:8pt!important;line-height:1.15!important;background:#fff!important;color:#111!important;border:1px solid #bbb!important;border-radius:1mm!important;min-height:5mm!important}
- .sheet-field textarea{min-height:10mm!important;height:auto!important;resize:none!important}
- .sheet-field input[type=file],.sheet-avatar .sheet-hint{display:none!important}
- .sheet-avatar{gap:2mm!important}
- .avatar-frame{width:18mm!important;height:18mm!important;flex-basis:18mm!important;background:#fff!important;border:1px solid #aaa!important}
- .avatar-frame svg{width:10mm!important;height:10mm!important}
- .approach-list{gap:1.5mm!important}
- .approach{padding:1.5mm!important;background:#fff!important;border:1px solid #aaa!important}
- .approach label{font-size:7pt!important;margin:0 0 1mm!important;color:#333!important}
- .approach input{font-size:12pt!important;padding:0!important;background:#fff!important;color:#111!important;border:0!important}
- .sheet-hint,.point-total{font-size:6.5pt!important;line-height:1.2!important;margin:1.5mm 0 0!important;color:#444!important}
- .trait-slots{gap:2mm!important}
- .trait-slot{padding:2mm!important;background:#fff!important;color:#111!important;border:1px solid #bbb!important;break-inside:avoid!important;page-break-inside:avoid!important}
- .trait-slot .sheet-field+.sheet-field{margin-top:1.5mm!important}
- .trait-slot textarea{min-height:10mm!important}
- .resource-line{gap:2mm!important}
- .resource-dots{gap:1mm!important}
- .resource-dot{width:6mm!important;height:6mm!important;background:#fff!important;border:1px solid #777!important;color:#111!important}
- .resource-dot.active{background:#ddd!important;color:#111!important}
- .resource-number{font-size:12pt!important;color:#111!important}
- .state-list{gap:1mm!important}
- .state-check{padding:1.5mm!important;gap:1.5mm!important;font-size:7pt!important;background:#fff!important;color:#111!important;border:1px solid #bbb!important}
- .state-check small{font-size:6pt!important;color:#444!important}
- .state-check input{width:3mm!important;height:3mm!important}
-.sheet-panel,.trait-slot,.approach,.state-check{break-inside:avoid!important;page-break-inside:avoid!important}
- .sheet-panel h3,.sheet-title h2,.approach input,.resource-number{color:#111!important}
- .sheet-field label,.sheet-label,.sheet-title p,.sheet-hint,.state-check small{color:#444!important}
- .resource-dot{border-color:#777!important;color:#777!important}
- .sheet-head{border-color:#aaa!important}
- .sheet-field input::placeholder,.sheet-field textarea::placeholder{color:#777!important}
-}
+:root{--bg:#080d20;--panel:#101a35;--line:#34466d;--text:#f1edda;--muted:#b6c0d3;--gold:#f3c84d;--blue:#70b9ef;--red:#df765b;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#233d78 0,#101b3b 34%,var(--bg) 72%);color:var(--text);font:16px/1.75 'Space Grotesk',sans-serif}
+a{color:var(--gold)}.topbar{height:68px;border-bottom:1px solid #7183a344;background:#080d20df;backdrop-filter:blur(12px);display:flex;align-items:center;justify-content:space-between;padding:0 max(24px,calc((100vw - var(--max))/2));position:sticky;top:0;z-index:5}
+.brand{color:var(--gold);text-decoration:none;font-weight:700;letter-spacing:.14em;font-size:13px}.back{color:#c5d3ec;text-decoration:none;font:11px 'DM Mono',monospace;letter-spacing:.08em}.back:hover{color:var(--gold)}
+main{max-width:var(--max);margin:auto;padding:55px 25px 100px}.eyebrow{font:11px 'DM Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--blue)}
+.hero{text-align:center;padding:15px 0 50px}.hero h1{font-size:clamp(48px,8vw,94px);line-height:.95;letter-spacing:-.07em;margin:15px 0 18px;color:var(--gold);text-shadow:0 4px 0 #9e472c,0 8px 28px #0009}.hero .subtitle{font:12px 'DM Mono',monospace;letter-spacing:.2em;color:#c2d6f5;text-transform:uppercase}
+.poster-frame{max-width:760px;margin:35px auto 0;padding:10px;background:linear-gradient(135deg,#f4d36b,#9c572e 28%,#1b3670 55%,#f4d36b);box-shadow:0 24px 75px #0009;position:relative}.poster-frame:before{content:'';position:absolute;inset:5px;border:1px solid #ffe18a;pointer-events:none}.poster-frame img{display:block;width:100%;height:auto;max-height:680px;object-fit:contain;background:#101b3b}
+.intro{max-width:850px;margin:0 auto 70px;text-align:center}.intro p{font-size:clamp(18px,2.3vw,23px);line-height:1.8;color:#e0e6f2}.intro strong{color:var(--gold)}
+.story{display:grid;grid-template-columns:190px 1fr;gap:35px;padding:35px 0;border-top:1px solid var(--line)}.story-index{font:12px 'DM Mono',monospace;letter-spacing:.12em;color:var(--gold)}.story h2{font-size:clamp(25px,4vw,38px);line-height:1.1;letter-spacing:-.04em;margin:0 0 16px}.story p{color:var(--muted);max-width:760px;margin:10px 0}.quote{margin:28px 0;padding:24px 28px;border-left:3px solid var(--gold);background:linear-gradient(90deg,#d6a83b17,transparent);font-size:clamp(19px,2.5vw,25px);line-height:1.55;color:#f5e7b6}
+.unknowns{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}.unknown{border:1px solid #40547a;background:#0b142b;padding:17px}.unknown b{display:block;color:var(--gold);font-size:14px;margin-bottom:5px}.unknown span{font-size:13px;color:var(--muted)}
+.footer{border-top:1px solid var(--line);padding:28px 20px;text-align:center;color:#7f91b1;font:10px 'DM Mono',monospace;letter-spacing:.12em}
+@media(max-width:700px){.topbar{padding:0 18px}.back{font-size:9px}main{padding:38px 18px 70px}.hero{padding-top:10px}.poster-frame{padding:6px}.story{grid-template-columns:1fr;gap:10px;padding:27px 0}.unknowns{grid-template-columns:1fr}.intro{margin-bottom:48px}}
 </style>
 </head>
 <body>
-
-<header class="topbar"><nav class="nav">
-<a class="brand" href="index.html">GAIA’S PRISON ONLINE<small>MANUAL OFICIAL DE JUEGO</small></a>
-<button class="menu" id="menuBtn" aria-label="Abrir menú">Menú</button>
-<div class="navlinks" id="navlinks"><a href="index.html">SynMind Industries</a>
-<a href="#como-jugar">Reglas</a><a href="#personaje">Personajes</a><a href="#tiradas">Tiradas</a><a href="#conflictos">Conflictos</a><a href="#ficha-personaje">Hoja de personaje</a>
-</div></nav></header>
-<section class="hero" id="inicio"><div><div class="eyebrow">Manual de juego</div><h1>GAIA’S <span>PRISON</span> ONLINE</h1><p class="lead">Un juego de rol narrativo minimalista y genérico. Crea personajes, afronta situaciones inciertas y deja que las decisiones y los dados den forma a la historia.</p></div></section>
-<div class="layout"><aside class="sidebar"><strong>MANUAL</strong>
-<a href="#como-jugar"><span>Cómo se juega</span></a><a href="#empezar"><span>Creación de personajes</span></a><a href="#personaje"><span>Arquetipos</span></a><a href="#enfoques"><span>Enfoques</span></a><a href="#rasgos"><span>Rasgos</span></a><a href="#equipo"><span>Equipo</span></a><a href="#tiradas"><span>Tiradas</span></a><a href="#esfuerzo"><span>Monedas de esfuerzo</span></a><a href="#riesgos"><span>Riesgos</span></a><a href="#conflictos"><span>Conflictos</span></a><a href="#voluntad"><span>Voluntad</span></a><a href="#estados"><span>Estados</span></a><a href="#ficha-personaje"><span>Hoja de personaje</span></a></aside><main>
-<section class="intro" id="reglas"><div class="kicker">GAIA’S PRISON ONLINE · Manual de juego</div><h2>Reglas del juego</h2><p>Este manual reúne las reglas necesarias para crear personajes y resolver las situaciones de la partida. La ficción determina qué es posible; las tiradas establecen qué ocurre cuando el resultado es incierto y tiene consecuencias relevantes.</p></section>
-
-<section class="section" id="como-jugar"><div class="kicker">01 · La experiencia de juego</div><h2>Cómo se juega</h2>
-<p>MIMPROV es un juego de rol narrativo minimalista y genérico. Sus reglas sirven para contar historias de distintos géneros y ambientaciones, pero no establecen un mundo, un tono ni una temática determinados. El grupo decide qué historia quiere jugar y utiliza las reglas cuando una acción incierta puede cambiar lo que sucede.</p>
-<p>Durante la partida, los jugadores describen las acciones de sus personajes y el Narrador presenta las situaciones, interpreta a los demás personajes y determina las consecuencias de lo que ocurre. Cuando una acción tiene un resultado incierto y consecuencias relevantes, se resuelve mediante una tirada de dados.</p>
-<p>El objetivo no es superar una dificultad numérica, sino descubrir cómo cambia la situación a partir de las decisiones de los personajes y los resultados obtenidos.</p></section>
-
-<section class="section" id="empezar"><div class="kicker">02 · Primeros pasos</div><h2>Creación de personajes</h2>
-<p>Para jugar necesitas personajes, una persona que actúe como Narrador y dados de seis caras (d6). Cada personaje se construye a partir de un Arquetipo, una Clase, sus Enfoques, sus Rasgos, su equipo y su Voluntad.</p>
-<ol class="steps">
-<li><div><b>Elige un Arquetipo.</b><br>El Arquetipo representa tu perfil de jugador y aporta 2 puntos iniciales de Enfoque.</div></li>
-<li><div><b>Elige una Clase.</b><br>Cada Arquetipo tiene dos Clases disponibles. La Clase define la especialización de tu personaje y concede +1d6 cuando realiza una acción característica de ella.</div></li>
-<li><div><b>Completa tus Enfoques.</b><br>Distribuye 2 puntos libres entre los cuatro Enfoques. Ningún Enfoque puede superar 2 puntos en total, incluidos los puntos que aporta el Arquetipo. Comienzas con 4 puntos de Enfoque.</div></li>
-<li><div><b>Completa tus Rasgos.</b><br>Elige 3 Rasgos de la lista disponible. Representan capacidades, conocimientos y habilidades particulares de tu personaje.</div></li>
-<li><div><b>Recibe tu equipo.</b><br>Obtienes los tres objetos asociados a cada uno de tus tres Rasgos elegidos.</div></li>
-<li><div><b>Anota tus recursos.</b><br>Comienzas con 4 puntos de Voluntad y 1 moneda de esfuerzo. Nunca puedes tener más de 1.</div></li>
-</ol>
-<div class="callout">Cuando intentes algo incierto y con consecuencias relevantes, describe tu acción, acuerda un Enfoque con el Narrador y construye tu reserva de dados.</div></section>
-
-<section class="section" id="personaje"><div class="kicker">03 · Tu protagonista</div><h2>Arquetipos</h2>
-<p>El Arquetipo representa el perfil de jugador y determina cómo se distribuyen sus Enfoques iniciales. No es una profesión ni una especialización del personaje. Las capacidades concretas del personaje se expresan mediante su Clase y sus Rasgos.</p>
-<div class="grid2">
-<article class="card"><h3>Valiente</h3><p>Disfruta afrontar desafíos directos, asumir riesgos y actuar cuando la situación exige decisión. Le atraen las pruebas de valor y los momentos en que puede marcar la diferencia.</p><p><b>Enfoques del Arquetipo:</b> Tenacidad 2.</p></article>
-<article class="card"><h3>Investigador</h3><p>Disfruta investigar el mundo, descubrir secretos, estudiar sus sistemas y conectar pistas. Le motiva comprender cómo funcionan las cosas y encontrar respuestas.</p><p><b>Enfoques del Arquetipo:</b> Ingenio 2.</p></article>
-<article class="card"><h3>Atlético</h3><p>Prefiere un estilo de juego activo y dinámico. Disfruta moverse, explorar, superar pruebas de habilidad y resolver situaciones mediante rapidez y destreza.</p><p><b>Enfoques del Arquetipo:</b> Instinto 2.</p></article>
-<article class="card"><h3>Sociable</h3><p>Disfruta la interacción con otros jugadores, la cooperación, las alianzas y la vida en comunidad. Le motiva construir relaciones y alcanzar objetivos en grupo.</p><p><b>Enfoques del Arquetipo:</b> Ingenio 1, Disciplina 1.</p></article>
-</div><h3>Clases</h3><p>Cada Arquetipo ofrece dos Clases. Elige una al crear tu personaje. Cuando realizas una acción característica de tu Clase, añades +1d6 a la reserva. Este dado representa tu especialización y no impide intentar acciones de otro tipo.</p><div class="grid2"><article class="card"><h3>Valiente</h3><p><b>Guardián:</b> proteger, resistir y defender a otros.</p><p><b>Duelista:</b> enfrentarse a un adversario mediante técnica, precisión y destreza marcial.</p></article><article class="card"><h3>Investigador</h3><p><b>Alquimista:</b> preparar, combinar y utilizar sustancias, mezclas y preparados.</p><p><b>Conjurador:</b> invocar y canalizar entidades o fuerzas sobrenaturales.</p></article><article class="card"><h3>Atlético</h3><p><b>Asesino:</b> actuar con sigilo, preparar emboscadas y ejecutar ataques precisos.</p><p><b>Señor de las Bestias:</b> relacionarse, dirigir y combatir junto a criaturas y animales.</p></article><article class="card"><h3>Sociable</h3><p><b>Clérigo:</b> sanar, proteger y brindar apoyo mediante poderes sagrados.</p><p><b>Bardo:</b> inspirar, influir y apoyar mediante expresión, música y presencia.</p></article></div></section>
-
-<section class="section" id="enfoques"><div class="kicker">04 · Cómo afrontas los desafíos</div><h2>Enfoques</h2>
-<p>Los Enfoques describen cómo aborda un personaje una situación, no qué conocimientos o habilidades posee. Antes de tirar, describe lo que quieres hacer y propone el Enfoque que mejor represente tu manera de intentarlo. El jugador y el Narrador acuerdan cuál corresponde.</p>
-<div class="grid2">
-<article class="card"><h3>Tenacidad</h3><p>Imponerse a una situación y seguir adelante pese a la oposición, el dolor o la adversidad. Es la fuerza de voluntad convertida en acción.</p></article>
-<article class="card"><h3>Disciplina</h3><p>Actuar con calma y cuidado, buscando la precisión y evitando errores. Cada movimiento se realiza de manera medida y deliberada.</p></article>
-<article class="card"><h3>Instinto</h3><p>Actuar antes de que la situación cambie o de que alguien pueda reaccionar. Es la velocidad de movimiento y respuesta.</p></article>
-<article class="card"><h3>Ingenio</h3><p>Encontrar caminos alternativos, aprovechar las circunstancias y descubrir soluciones que otros podrían pasar por alto.</p></article>
-</div>
-<div class="callout gold">Cada punto que tengas en el Enfoque utilizado aporta 1d6 a tu reserva. Puedes utilizar cualquier Enfoque, incluso si tienes 0 puntos en él.</div></section>
-
-<section class="section" id="rasgos"><div class="kicker">05 · Lo que sabes hacer</div><h2>Rasgos</h2>
-<p>Los Rasgos representan aquello que un personaje sabe hacer especialmente bien gracias a su experiencia, entrenamiento o conocimientos. Si un Rasgo resulta directamente relevante para la acción, aporta 1d6 adicional. Solo puedes aplicar un Rasgo por tirada.</p>
-<p>Al escoger un Rasgo recibes también sus tres objetos de equipo sugeridos. Cuando uno de esos objetos resulta pertinente para la acción y está disponible, aporta 1d6 adicional. Solo puedes utilizar un objeto por tirada: no se pueden combinar varios objetos para sumar dados, aunque más de uno pudiera contribuir a la acción.</p>
-<p>Algunos Rasgos dependen de herramientas o armas concretas. Espadachín, Maestro Chasquilla y Tirador requieren disponer del equipo adecuado para poder utilizarse. Si no tienes a mano el objeto necesario, no puedes utilizar ese Rasgo ni recibir su dado adicional.</p>
-<p>También puedes elegir un Rasgo personalizado, describiendo la especialidad y las situaciones en que resulta aplicable. Su nombre y sus límites deben acordarse con el Narrador. Un Rasgo personalizado no concede equipo automático, por lo que los objetos necesarios deben anotarse por separado.</p>
-<div class="trait"><h3>Atlético</h3><p>Puedes correr, saltar, trepar, nadar y soportar esfuerzos físicos prolongados.</p><p class="equipment">Equipo: cuerda, guantes de agarre y botella de agua.</p></div>
-<div class="trait"><h3>Conocedor de…</h3><p>Dominas un área de conocimiento especializada. Puedes reconocer elementos, comprender información y recordar datos o procedimientos relacionados con esa materia.</p><p class="equipment">Equipo: cuaderno de referencia, instrumento de medición propio del campo y kit básico de trabajo de la especialidad.</p></div>
-<div class="trait"><h3>Espadachín <span class="tag">Requiere arma</span></h3><p>Te has entrenado en combate cuerpo a cuerpo con armas: mantener la guardia, parar ataques, esquivar y golpear. Tu entrenamiento se basa en el uso de un arma adecuada; sin ella no puedes utilizar este Rasgo.</p><p class="equipment">Equipo: espada, escudo y vaina. Para utilizar el Rasgo necesitas un arma apropiada; el escudo y la vaina son equipo complementario.</p></div>
-<div class="trait"><h3>Furtivo</h3><p>Sabes ocultarte, evitar la detección, aprovechar las sombras y abrir aquello que permanece cerrado.</p><p class="equipment">Equipo: capa con capucha, ropa oscura y herramientas de apertura sencillas.</p></div>
-<div class="trait"><h3>Intimidante</h3><p>Tu presencia impone respeto o temor; puedes conseguir que otros duden, retrocedan o cedan.</p><p class="equipment">Equipo: vestimenta intimidante, insignia o símbolo de autoridad y accesorio amenazante.</p></div>
-<div class="trait"><h3>Investigador</h3><p>Sigues pistas, interrogas testigos, comparas declaraciones, descubres mentiras y conectas indicios.</p><p class="equipment">Equipo: libreta de campo, bolsitas para guardar evidencias y tablero portátil de pistas.</p></div>
-<div class="trait"><h3>Liderazgo</h3><p>Coordinas grupos, distribuyes tareas, mantienes la moral y das órdenes en momentos de confusión.</p><p class="equipment">Equipo: distintivo o prenda que identifique al grupo, silbato o cuerno de señales y mapa o plano con anotaciones.</p></div>
-<div class="trait"><h3>Maestro Chasquilla <span class="tag">Requiere herramientas</span></h3><p>Sabes reparar, construir, modificar y desarmar objetos y mecanismos. Detectas fallas y reconoces cómo abordar un trabajo. Tu capacidad depende de utilizar herramientas adecuadas para la tarea; sin ellas no puedes utilizar este Rasgo.</p><p class="equipment">Equipo: juego de herramientas manuales, alicates y cinta métrica. Debes tener a mano las herramientas apropiadas para el trabajo que intentas realizar.</p></div>
-<div class="trait"><h3>Observador</h3><p>Percibes detalles fuera de lugar y detectas movimientos, sonidos o señales que otros pasan por alto. Observas lo que ocurre, pero no interpretas indicios ni reconstruyes hechos: eso corresponde a Investigador.</p><p class="equipment">Equipo: lupa, linterna y espejo de inspección.</p></div>
-<div class="trait"><h3>Peleador</h3><p>Sabes combatir sin armas: golpear, esquivar, sujetar y resistir ataques con tu propio cuerpo.</p><p class="equipment">Equipo: guantes de combate, vendas para las manos y protector corporal ligero.</p></div>
-<div class="trait"><h3>Persuasivo</h3><p>Sabes negociar, convencer, tranquilizar y conseguir la cooperación de otras personas mediante el diálogo.</p><p class="equipment">Equipo: vestimenta apropiada para negociar, documento o credencial de presentación y objeto de intercambio o cortesía.</p></div>
-<div class="trait"><h3>Sanador</h3><p>Sabes atender heridas, estabilizar a personas, reconocer síntomas y aplicar cuidados. Puedes prestar primeros auxilios y tratar lesiones dentro de tus conocimientos; los procedimientos complejos requieren instrumental y suministros adecuados.</p><p class="equipment">Equipo: botiquín, vendas y apósitos, instrumental médico básico.</p></div>
-<div class="trait"><h3>Superviviente</h3><p>Sabes mantenerte con vida en condiciones adversas: encontrar refugio, conseguir agua y alimento, orientarte y soportar entornos hostiles. Puedes aprovechar los recursos disponibles y reconocer los peligros del entorno.</p><p class="equipment">Equipo: mochila, cantimplora y kit básico de campamento.</p></div>
-<div class="trait"><h3>Tirador <span class="tag">Requiere arma y munición</span></h3><p>Tienes buen ojo y pulso firme. Sabes apuntar, calcular distancias y acertar utilizando armas de proyectiles. Tu técnica requiere un arma de proyectiles adecuada y su munición; si te falta cualquiera de los dos, no puedes utilizar este Rasgo.</p><p class="equipment">Equipo: arco, carcaj y flechas. Debes disponer del arma y de munición compatible para utilizar el Rasgo.</p></div>
+<header class="topbar"><a class="brand" href="index.html">SYNMIND INDUSTRIES</a><a class="back" href="index.html#juegos">← VOLVER A VIDEOJUEGOS</a></header>
+<main>
+<section class="hero">
+<div class="eyebrow">Archivo del videojuego original · Década de 1980</div>
+<h1>GAIA'S PRISON</h1>
+<div class="subtitle">La leyenda que dio origen al juego</div>
+<figure class="poster-frame"><img src="GPO%20old%20school.webp" alt="Arte promocional retro del videojuego arcade Gaia's Prison"></figure>
 </section>
-
-<section class="section" id="equipo"><div class="kicker">06 · Herramientas y recursos</div><h2>Equipo</h2>
-<p>El equipo comprende los objetos que lleva consigo el personaje y que le permiten ejercer sus especialidades durante la aventura. Como cada personaje comienza con tres Rasgos, dispone inicialmente de tres conjuntos de equipo, correspondientes a los objetos sugeridos por cada uno.</p>
-<p>Los objetos pueden utilizarse siempre que la situación lo permita. El Narrador determina si un objeto es adecuado, está a mano o si las circunstancias impiden utilizarlo. Un objeto puede perderse, romperse, agotarse o quedar fuera del alcance del personaje.</p>
-<div class="callout gold">Cuando un objeto resulta directamente pertinente para una acción y está disponible, aporta 1d6 adicional a la reserva. Solo se puede utilizar un objeto por tirada. No se pueden combinar varios objetos para obtener dados adicionales.</div></section>
-
-<section class="section" id="tiradas"><div class="kicker">07 · Resolver acciones</div><h2>Tiradas</h2>
-<p>Realizas una tirada cuando intentas una acción cuyo resultado es incierto y puede tener consecuencias relevantes para la historia. El jugador describe lo que quiere conseguir y cómo lo hará; luego acuerda con el Narrador el Enfoque y el Rasgo que correspondan.</p>
-<h3>Construir la reserva</h3>
-<div class="grid2">
-<article class="card"><h3>Enfoque</h3><p>Un dado por cada punto del Enfoque utilizado.</p></article>
-<article class="card"><h3>Rasgo</h3><p>+1d6 si un Rasgo está directamente relacionado con la acción. Solo uno por tirada.</p></article>
-<article class="card"><h3>Objeto</h3><p>+1d6 por un objeto pertinente y disponible. Solo uno por tirada.</p></article>
-<article class="card"><h3>Ayuda y circunstancias</h3><p>La Ayuda y las monedas de esfuerzo pueden añadir dados; los Estados pueden restarlos.</p></article>
-</div>
-<div class="formula">Enfoque + Rasgo + objeto + Ayuda + monedas de esfuerzo − Estados</div>
-<p>Lanza todos los dados de la reserva y conserva el resultado más alto. Si la reserva queda en cero o menos, lanza 2d6 y conserva el resultado menor.</p>
-<h3>Interpretar el resultado</h3>
-<div class="grid2">
-<article class="card"><h3>6 · Éxito limpio</h3><p>Consigues lo que intentabas sin una complicación adicional.</p></article>
-<article class="card"><h3>4–5 · Éxito con consecuencia</h3><p>Consigues lo que buscabas, pero aparece una complicación narrativa o un Estado cuando la ficción lo justifique.</p></article>
-<article class="card"><h3>1–3 · Fracaso</h3><p>No consigues lo que intentabas. Si la acción tenía Riesgo establecido, pierdes la Voluntad correspondiente. El Narrador puede asignar un Estado si la ficción lo justifica.</p></article>
-<article class="card"><h3>Dos o más 6 · Tirada crítica</h3><p>La acción adquiere un giro especialmente extraordinario en la ficción. Además, recuperas 1 moneda de esfuerzo si no tienes ninguna. Si ya tenías tu moneda antes de la tirada, puedes entregársela a un compañero que no tenga.</p></article>
-</div>
-<p>El éxito con consecuencia no es un fracaso: el personaje consigue su objetivo, aunque deba afrontar una complicación. Los Estados tampoco se aplican automáticamente por cualquier resultado negativo; dependen de lo que tenga sentido en la situación.</p></section>
-
-<section class="section" id="esfuerzo"><div class="kicker">08 · Superar los límites</div><h2>Monedas de esfuerzo</h2>
-<p>Cada personaje recibe 1 moneda de esfuerzo al inicio de cada sesión y nunca puede tener más de 1. La moneda se recupera durante el juego cuando el Narrador recompensa una buena interpretación o cuando el personaje obtiene una tirada crítica con dos o más seises, siempre que no tenga ya su moneda.</p>
-<p>El Narrador puede entregar la moneda cuando un jugador interpreta de manera especialmente buena a su personaje, toma decisiones coherentes con su personalidad o contribuye de forma destacada a la historia. La recompensa no es automática: el Narrador decide cuándo está justificada.</p>
-<div class="trait"><h3>Añadir dados</h3><p>Antes de una tirada, puedes gastar tu moneda para añadir +1d6 a la reserva. Una vez gastada, queda disponible para recuperarla mediante una buena interpretación o una tirada crítica.</p></div>
-<div class="trait"><h3>Compartir la moneda</h3><p>Cuando obtienes una tirada crítica con dos o más seises y todavía conservas tu moneda, puedes regalársela a un compañero que no tenga ninguna. La moneda pasa de un personaje al otro: quien la entrega se queda sin ella y quien la recibe solo puede tener esa única moneda.</p></div>
-
+<section class="intro">
+<p>Antes de convertirse en un mundo que podía recorrerse, <strong>Gaia's Prison</strong> fue un videojuego de los años 80 que alcanzó una enorme fama. Detrás de sus imágenes y sus aventuras había una leyenda antigua: la historia de una vida que creció hasta amenazar con devorarlo todo.</p>
 </section>
-
-<section class="section" id="riesgos"><div class="kicker">09 · El coste de fracasar</div><h2>Riesgos</h2>
-<p>El Riesgo determina cuánta Voluntad pierde un personaje cuando fracasa, es decir, cuando obtiene un resultado entre 1 y 3. No mide la dificultad de la acción, sino la gravedad de sus posibles consecuencias.</p>
-<p>El Narrador establece el nivel de Riesgo según lo que podría ocurrir si el personaje fracasa. El Riesgo debe corresponder a las posibles consecuencias de la acción y establecerse antes de realizar la tirada.</p>
-<div class="tablewrap"><table><thead><tr><th>Nivel de Riesgo</th><th>Pérdida de Voluntad al fracasar</th></tr></thead><tbody><tr><td>Riesgo bajo</td><td>1 punto</td></tr><tr><td>Riesgo medio</td><td>2 puntos</td></tr><tr><td>Riesgo alto</td><td>3 puntos</td></tr></tbody></table></div>
-<div class="callout gold">El Riesgo debe conocerse antes de realizar la tirada. El jugador conoce así cuánto puede perder si fracasa. Las monedas de esfuerzo no reducen esa pérdida.</div></section>
-
-<section class="section" id="conflictos"><div class="kicker">10 · Oposición sostenida</div><h2>Conflictos</h2>
-<p>Un Conflicto es una situación de oposición sostenida y peligrosa en la que los personajes intentan superar a un adversario, una amenaza o una circunstancia peligrosa. Puede representar una pelea, una persecución, una infiltración, una discusión decisiva o cualquier desafío que necesite resolverse mediante varias acciones relacionadas.</p>
-<p>Un Conflicto dura un máximo de tres rondas. Durante cada ronda, cada participante dispone de una acción para contribuir a superar el conflicto. Cada acción tiene su propio Riesgo, determinado por el Narrador según las circunstancias.</p>
-<p>Un personaje puede ayudar a otro durante su acción. Para hacerlo, debe tener el mismo Rasgo que está utilizando el personaje al que ayuda y poder colaborar con él dentro de la ficción. La Ayuda aporta 1d6 adicional a la tirada del personaje asistido, pero consume la acción de quien ayuda durante esa ronda. Solo una persona puede ayudar en cada tirada.</p>
-<ul>
-<li>Cada dado que muestre un 6 acerca a los personajes al final del conflicto sin consecuencias.</li>
-<li>Un resultado de 4 o 5 consigue la acción con una consecuencia narrativa o un Estado.</li>
-<li>Un resultado de 1 a 3 es un fracaso: el personaje pierde Voluntad según el Riesgo establecido. Como en cualquier otra tirada, el Narrador puede asignarle un Estado si la situación lo justifica.</li>
-</ul>
-<p>Al finalizar el Conflicto, los personajes obtienen la victoria si al menos uno de ellos conserva 1 o más puntos de Voluntad. Si ninguno conserva Voluntad, los personajes pierden el Conflicto y se revisan sus consecuencias.</p>
-<p>Ante una derrota, cada jugador cuyo personaje haya caído puede decidir si su personaje muere o sobrevive con una secuela permanente. Si elige sobrevivir, pierde permanentemente 1 dado de uno de sus Enfoques en el que todavía tenga al menos 1 dado. La secuela debe guardar relación con lo ocurrido durante el Conflicto y con la ficción de la partida.</p>
-<p>Después de resolver las consecuencias, el Narrador describe el desenlace y la partida continúa desde la nueva situación.</p></section>
-
-<section class="section" id="voluntad"><div class="kicker">11 · Soportar la presión</div><h2>Voluntad</h2>
-<p>La Voluntad representa cuánto puede soportar un personaje antes de quebrarse ante la presión. Es su capacidad para continuar actuando cuando las circunstancias se vuelven adversas. Un personaje comienza con 4 puntos de Voluntad y nunca puede superar ese máximo.</p>
-<p>Una tirada crítica con dos o más seises permite recuperar 1 moneda de esfuerzo si el personaje no tiene ninguna. Si ya conserva su moneda, puede regalársela a un compañero que no tenga. Al descansar, recupera 1d4 puntos de Voluntad y elimina sus Estados. En ningún caso puede superar su máximo de 4 puntos.</p>
-<h3>Voluntad en 0: Abrumado</h3>
-<p>Cuando un personaje llega a 0 de Voluntad, queda Abrumado. Esta es una condición automática, no un Estado que pueda asignarse o quitarse manualmente. Estar Abrumado no significa perder la capacidad de actuar ni quedar fuera de la aventura.</p>
-<p>Mientras esté Abrumado, todas sus tiradas se realizan con 2d6 y se conserva el resultado menor, independientemente de cuántos dados aporte su reserva. Las monedas de esfuerzo no eliminan esta condición. Si aparecen dos o más resultados de 6, sigue siendo una tirada crítica: puedes recuperar o compartir la moneda según las reglas de esfuerzo.</p>
-<p>La condición desaparece automáticamente cuando el personaje recupera al menos 1 punto de Voluntad.</p></section>
-
-<section class="section" id="estados"><div class="kicker">12 · Condiciones temporales</div><h2>Estados</h2>
-<p>Los Estados representan condiciones físicas o mentales temporales que afectan al desempeño de un personaje. Cada Estado penaliza un único Enfoque: cuando el personaje realiza una acción utilizando ese Enfoque, resta 1d6 de su reserva.</p>
-<div class="grid2">
-<article class="card"><h3>Mermado</h3><p>Una lesión física o una condición que entorpece los movimientos y las reacciones.</p><p><b>Penaliza:</b> Instinto.</p></article>
-<article class="card"><h3>Debilitado</h3><p>Una enfermedad, intoxicación, envenenamiento u otra condición que debilita el organismo.</p><p><b>Penaliza:</b> Tenacidad.</p></article>
-<article class="card"><h3>Ansioso</h3><p>Miedo, terror o intimidación que impiden mantener la calma y actuar con serenidad.</p><p><b>Penaliza:</b> Disciplina.</p></article>
-<article class="card"><h3>Confundido</h3><p>Una alteración de la percepción o del razonamiento, provocada por desorientación, un golpe, desconcierto o incluso enamoramiento.</p><p><b>Penaliza:</b> Ingenio.</p></article>
+<section class="story">
+<div class="story-index">01 / EL ORIGEN</div>
+<div><h2>Cuando la vida amenazó al universo</h2>
+<p>En un tiempo remoto, la vida se expandió sin medida. Creció tanto que estuvo a punto de devorar todo el universo. Aquello que había nacido para multiplicarse terminó convirtiéndose en una amenaza para cuanto existía.</p>
+<p>Los dioses observaron esa expansión y decidieron intervenir.</p></div>
+</section>
+<section class="story">
+<div class="story-index">02 / LA CONDENA</div>
+<div><h2>Un mundo para contenerlo todo</h2>
+<p>Los dioses condenaron a la vida y a la diosa Gaia a permanecer en un único mundo. Todo quedó confinado allí: Gaia, las criaturas y la vida que una vez se había extendido por el universo.</p>
+<div class="quote">Un mundo. Toda la vida. Una prisión.</div>
+<p>Ese lugar pasó a ser conocido como Gaia's Prison.</p></div>
+</section>
+<section class="story">
+<div class="story-index">03 / EL PRESENTE</div>
+<div><h2>La prisión comienza a romperse</h2>
+<p>La condena no ha terminado, pero algo está cambiando. La prisión se está destruyendo y el poder de Gaia está en juego.</p>
+<p>La antigua historia vuelve a ponerse en movimiento. Lo que ocurra ahora puede cambiar el destino de ese mundo.</p></div>
+</section>
+<section class="story">
+<div class="story-index">04 / MÁS ALLÁ DE LA LEYENDA</div>
+<div><h2>Hay cosas que todavía no conocemos</h2>
+<p>La historia original deja preguntas abiertas. Este archivo irá creciendo a medida que reconstruyamos el mundo y definamos sus secretos. Por ahora, estos elementos siguen sin una respuesta establecida:</p>
+<div class="unknowns">
+<div class="unknown"><b>Los dioses</b><span>¿Quiénes dictaron la condena y por qué tenían ese poder?</span></div>
+<div class="unknown"><b>Gaia</b><span>¿Qué significa que su poder esté en juego?</span></div>
+<div class="unknown"><b>La prisión</b><span>¿Qué está provocando que el mundo se destruya?</span></div>
+<div class="unknown"><b>La vida confinada</b><span>¿Qué pueblos, criaturas y civilizaciones surgieron dentro de ese mundo?</span></div>
 </div>
-<p>Los Estados no se acumulan: un personaje no puede recibir dos veces el mismo Estado ni acumular penalizaciones por repetirlo. Sin embargo, puede tener varios Estados diferentes al mismo tiempo, cada uno penalizando su propio Enfoque.</p>
-<p>El Narrador puede asignar un Estado cuando un personaje fracasa en una tirada o cuando obtiene un éxito con consecuencia, tanto dentro como fuera de un Conflicto. Su asignación no es automática y debe estar justificada por lo que ocurre en la ficción.</p>
-<p>Un Estado desaparece cuando se atiende su causa, al descansar o al superar el peligro que lo originó. Abrumado no forma parte de esta lista: es una condición automática que aparece cuando la Voluntad llega a 0 y desaparece al recuperar al menos 1 punto.</p></section>
-
-<section class="sheet-section section" id="ficha-personaje">
- <div class="sheet-head">
-  <div class="sheet-title">
-   
-   <div><div class="kicker">Anexo · Herramienta de juego</div><h2>Hoja de personaje</h2><p>Registra tu personaje y lleva el control de sus recursos durante la partida.</p></div>
-  </div>
-  <div class="sheet-actions"><button class="sheet-btn" type="button" id="sheetExport">Exportar JSON</button><button class="sheet-btn" type="button" id="sheetPrint">Imprimir / PDF</button><button class="sheet-btn" type="button" id="sheetReset">Limpiar ficha</button></div>
- </div>
- <div class="sheet-grid">
-  <section class="sheet-panel">
-   <h3><svg class="sheet-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="3.5"/><path d="M5 21c.5-4 3-6 7-6s6.5 2 7 6"/></svg>Identidad</h3>
-   <div class="sheet-fields">
-    <div class="sheet-field sheet-wide"><label for="charName">Nombre del personaje</label><input id="charName" data-save placeholder="Nombre"></div>
-    <div class="sheet-field"><label for="charArchetype">Arquetipo</label><select id="charArchetype" data-save><option value="">— Elige un Arquetipo —</option><option value="Valiente">Valiente</option><option value="Investigador">Investigador</option><option value="Atlético">Atlético</option><option value="Sociable">Sociable</option></select></div>
-    <div class="sheet-field"><label for="charClass">Clase</label><select id="charClass" data-save disabled><option value="">— Primero elige un Arquetipo —</option></select></div>
-     <div class="sheet-field"><label for="charAge">Edad</label><input id="charAge" data-save placeholder="Edad"></div>
-    
-    <div class="sheet-field sheet-wide"><label for="charAppearance">Apariencia</label><textarea id="charAppearance" data-save placeholder="Descripción física, vestimenta y detalles distintivos."></textarea></div>
-   </div>
-  </section>
-  <section class="sheet-panel">
-   <h3><svg class="sheet-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 3v18M3 12h18"/></svg>Retrato</h3>
-   <div class="sheet-avatar"><div class="avatar-frame" id="avatarPreview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="3.5"/><path d="M4 21c.5-4.5 3-7 8-7s7.5 2.5 8 7"/></svg></div><div class="sheet-field"><label for="charAvatar">Imagen del personaje</label><input id="charAvatar" type="file" accept="image/*"><span class="sheet-hint">La imagen se guarda localmente en este navegador.</span></div></div>
-  </section>
-  <section class="sheet-panel full">
-   <h3><svg class="sheet-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="8"/></svg>Enfoques</h3>
-   <div class="approach-list">
-    <div class="approach"><label for="approachTenacidad">Tenacidad</label><input id="approachTenacidad" data-approach type="number" min="0" max="2" value="0"></div>
-    <div class="approach"><label for="approachDisciplina">Disciplina</label><input id="approachDisciplina" data-approach type="number" min="0" max="2" value="0"></div>
-    <div class="approach"><label for="approachInstinto">Instinto</label><input id="approachInstinto" data-approach type="number" min="0" max="2" value="0"></div>
-    <div class="approach"><label for="approachIngenio">Ingenio</label><input id="approachIngenio" data-approach type="number" min="0" max="2" value="0"></div>
-   </div>
-   <div class="point-total" id="approachTotal" aria-live="polite">Puntos asignados: 0 / 4</div><p class="sheet-hint">El Arquetipo aporta 2 puntos, distribuidos según el Arquetipo elegido. Distribuye 2 puntos libres entre los cuatro Enfoques. Ningún Enfoque puede superar 2 puntos en total. Cada punto aporta 1d6.</p>
-  </section>
-  <section class="sheet-panel full">
-   <h3><svg class="sheet-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m5 12 4 4L19 6"/><path d="M4 3h16v18H4z"/></svg>Rasgos</h3>
-   <div class="trait-slots">
-    <div class="trait-slot"><div class="sheet-label">Rasgo 1</div><div class="sheet-field"><label for="traitName1">Seleccionar Rasgo</label><select id="traitName1" data-save><option value="">— Elige un Rasgo —</option><option value="Atlético">Atlético</option><option value="Conocedor de…">Conocedor de…</option><option value="Conocedor de Historia">Conocedor de Historia</option><option value="Conocedor de Geografía">Conocedor de Geografía</option><option value="Conocedor de Religión">Conocedor de Religión</option><option value="Conocedor de Ocultismo">Conocedor de Ocultismo</option><option value="Conocedor de Naturaleza">Conocedor de Naturaleza</option><option value="Conocedor de Bestiario">Conocedor de Bestiario</option><option value="Conocedor de Alquimia">Conocedor de Alquimia</option><option value="Conocedor de Política">Conocedor de Política</option><option value="Conocedor de Sociedad">Conocedor de Sociedad</option><option value="Conocedor de Tecnología">Conocedor de Tecnología</option><option value="Conocedor de Guerra">Conocedor de Guerra</option><option value="Conocedor de Arte">Conocedor de Arte</option><option value="Conocedor de Comercio">Conocedor de Comercio</option><option value="Espadachín">Espadachín</option><option value="Furtivo">Furtivo</option><option value="Intimidante">Intimidante</option><option value="Investigador">Investigador</option><option value="Liderazgo">Liderazgo</option><option value="Maestro Chasquilla">Maestro Chasquilla</option><option value="Observador">Observador</option><option value="Peleador">Peleador</option><option value="Persuasivo">Persuasivo</option><option value="Sanador">Sanador</option><option value="Superviviente">Superviviente</option><option value="Tirador">Tirador</option><option value="Personalizado">Personalizado</option></select></div><div class="sheet-field"><label for="traitDesc1">Descripción / especialidad</label><textarea id="traitDesc1" data-save placeholder="Selecciona un Rasgo para completar su descripción."></textarea></div><p class="sheet-hint" id="traitEquip1">El equipo sugerido aparecerá al seleccionar un Rasgo.</p></div>
-    <div class="trait-slot"><div class="sheet-label">Rasgo 2</div><div class="sheet-field"><label for="traitName2">Seleccionar Rasgo</label><select id="traitName2" data-save><option value="">— Elige un Rasgo —</option><option value="Atlético">Atlético</option><option value="Conocedor de…">Conocedor de…</option><option value="Conocedor de Historia">Conocedor de Historia</option><option value="Conocedor de Geografía">Conocedor de Geografía</option><option value="Conocedor de Religión">Conocedor de Religión</option><option value="Conocedor de Ocultismo">Conocedor de Ocultismo</option><option value="Conocedor de Naturaleza">Conocedor de Naturaleza</option><option value="Conocedor de Bestiario">Conocedor de Bestiario</option><option value="Conocedor de Alquimia">Conocedor de Alquimia</option><option value="Conocedor de Política">Conocedor de Política</option><option value="Conocedor de Sociedad">Conocedor de Sociedad</option><option value="Conocedor de Tecnología">Conocedor de Tecnología</option><option value="Conocedor de Guerra">Conocedor de Guerra</option><option value="Conocedor de Arte">Conocedor de Arte</option><option value="Conocedor de Comercio">Conocedor de Comercio</option><option value="Espadachín">Espadachín</option><option value="Furtivo">Furtivo</option><option value="Intimidante">Intimidante</option><option value="Investigador">Investigador</option><option value="Liderazgo">Liderazgo</option><option value="Maestro Chasquilla">Maestro Chasquilla</option><option value="Observador">Observador</option><option value="Peleador">Peleador</option><option value="Persuasivo">Persuasivo</option><option value="Sanador">Sanador</option><option value="Superviviente">Superviviente</option><option value="Tirador">Tirador</option><option value="Personalizado">Personalizado</option></select></div><div class="sheet-field"><label for="traitDesc2">Descripción / especialidad</label><textarea id="traitDesc2" data-save placeholder="Selecciona un Rasgo para completar su descripción."></textarea></div><p class="sheet-hint" id="traitEquip2">El equipo sugerido aparecerá al seleccionar un Rasgo.</p></div>
-    <div class="trait-slot"><div class="sheet-label">Rasgo 3</div><div class="sheet-field"><label for="traitName3">Seleccionar Rasgo</label><select id="traitName3" data-save><option value="">— Elige un Rasgo —</option><option value="Atlético">Atlético</option><option value="Conocedor de…">Conocedor de…</option><option value="Conocedor de Historia">Conocedor de Historia</option><option value="Conocedor de Geografía">Conocedor de Geografía</option><option value="Conocedor de Religión">Conocedor de Religión</option><option value="Conocedor de Ocultismo">Conocedor de Ocultismo</option><option value="Conocedor de Naturaleza">Conocedor de Naturaleza</option><option value="Conocedor de Bestiario">Conocedor de Bestiario</option><option value="Conocedor de Alquimia">Conocedor de Alquimia</option><option value="Conocedor de Política">Conocedor de Política</option><option value="Conocedor de Sociedad">Conocedor de Sociedad</option><option value="Conocedor de Tecnología">Conocedor de Tecnología</option><option value="Conocedor de Guerra">Conocedor de Guerra</option><option value="Conocedor de Arte">Conocedor de Arte</option><option value="Conocedor de Comercio">Conocedor de Comercio</option><option value="Espadachín">Espadachín</option><option value="Furtivo">Furtivo</option><option value="Intimidante">Intimidante</option><option value="Investigador">Investigador</option><option value="Liderazgo">Liderazgo</option><option value="Maestro Chasquilla">Maestro Chasquilla</option><option value="Observador">Observador</option><option value="Peleador">Peleador</option><option value="Persuasivo">Persuasivo</option><option value="Sanador">Sanador</option><option value="Superviviente">Superviviente</option><option value="Tirador">Tirador</option><option value="Personalizado">Personalizado</option></select></div><div class="sheet-field"><label for="traitDesc3">Descripción / especialidad</label><textarea id="traitDesc3" data-save placeholder="Selecciona un Rasgo para completar su descripción."></textarea></div><p class="sheet-hint" id="traitEquip3">El equipo sugerido aparecerá al seleccionar un Rasgo.</p></div>
-      </div><p class="sheet-hint">Un Rasgo directamente aplicable aporta +1d6. Solo puedes utilizar un Rasgo por tirada. Recuerda los requisitos de equipo de algunos Rasgos.</p>
-  </section>
-  <section class="sheet-panel">
-   <h3><svg class="sheet-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-8-4.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.5-8 11-8 11z"/></svg>Voluntad</h3>
-   <div class="resource-line"><div class="resource-dots" id="willDots" aria-label="Puntos de Voluntad"></div><span class="resource-number" id="willValue">4 / 4</span></div><p class="sheet-hint">Máximo 4. Al llegar a 0 quedas Abrumado.</p>
-  </section>
-  <section class="sheet-panel">
-   <h3><svg class="sheet-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M7 12h10"/></svg>Monedas de esfuerzo</h3>
-   <div class="resource-line"><div class="resource-dots" id="effortDots" aria-label="Monedas de esfuerzo"></div><span class="resource-number" id="effortValue">4 / 4</span></div><p class="sheet-hint">Comienzas con 1. Máximo: 1. Recupera la moneda por una buena interpretación o una tirada crítica.</p>
-  </section>
-  <section class="sheet-panel">
-   <h3><svg class="sheet-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M8 15s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>Estados</h3>
-   <div class="state-list">
-    <label class="state-check"><input type="checkbox" data-save id="stateMermado"><span><b>Mermado</b><small>Penaliza Instinto</small></span></label>
-    <label class="state-check"><input type="checkbox" data-save id="stateDebilitado"><span><b>Debilitado</b><small>Penaliza Tenacidad</small></span></label>
-    <label class="state-check"><input type="checkbox" data-save id="stateAnsioso"><span><b>Ansioso</b><small>Penaliza Disciplina</small></span></label>
-    <label class="state-check"><input type="checkbox" data-save id="stateConfundido"><span><b>Confundido</b><small>Penaliza Ingenio</small></span></label>
-    <div class="state-check" id="stateAbrumadoStatus"><span><b>Abrumado</b><small>Condición automática cuando la Voluntad llega a 0.</small></span></div>
-   </div>
-  </section>
-  <section class="sheet-panel">
-   <h3><svg class="sheet-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 8h14l1 13H4L5 8z"/><path d="M9 8V5a3 3 0 0 1 6 0v3"/></svg>Equipo</h3>
-   <div class="sheet-field"><label for="charEquipment">Objetos y pertenencias</label><textarea id="charEquipment" data-save style="min-height:145px" placeholder="Armas, herramientas, objetos personales y equipo de viaje."></textarea></div>
-  </section>
-  <section class="sheet-panel full">
-   <h3><svg class="sheet-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Notas de aventura y vínculos</h3>
-   <div class="sheet-field"><label for="charNotes">Notas de aventura y vínculos</label><textarea id="charNotes" data-save style="min-height:120px" placeholder="Anota aquí aquello que quieras recordar."></textarea></div>
-  </section>
- </div>
- <p class="sheet-footnote">La ficha se guarda automáticamente en este navegador. Usa «Exportar JSON» para conservar una copia o trasladarla a otro dispositivo.</p>
-</section></main></div><footer class="footer"><b>GAIA’S PRISON ONLINE</b><br>Manual de juego · SynMind Interactive.<br><span class="version" style="display:inline-block;margin-top:14px;padding:6px 12px;border:1px solid var(--accent);border-radius:999px;color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.08em">VERSIÓN 2.0</span></footer>
-<script>
-const b=document.getElementById('menuBtn'),n=document.getElementById('navlinks');b.addEventListener('click',()=>n.classList.toggle('open'));n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>n.classList.remove('open')));
-(()=>{
- const key='mimprov-character-sheet-v1';
- let saved={};
- try{saved=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch(e){saved={}}
- let avatarData=saved.avatarData||'';
- let will=Number.isFinite(saved.will)?Math.max(0,Math.min(4,saved.will)):4;
- let effort=Number.isFinite(saved.effort)?Math.max(0,Math.min(4,saved.effort)):4;
- const fields=[...document.querySelectorAll('#ficha-personaje [data-save]')];
- fields.forEach(el=>{if(saved.fields&&Object.prototype.hasOwnProperty.call(saved.fields,el.id)){if(el.type==='checkbox')el.checked=!!saved.fields[el.id];else el.value=saved.fields[el.id]}});
- if(saved.fields&&saved.fields.stateDeprimido!==undefined&&saved.fields.stateDebilitado===undefined){const migrated=document.getElementById('stateDebilitado');if(migrated)migrated.checked=!!saved.fields.stateDeprimido;}
- document.querySelectorAll('#ficha-personaje input[type="checkbox"][id^="state"]').forEach(el=>{if(saved.states&&Object.prototype.hasOwnProperty.call(saved.states,el.id))el.checked=!!saved.states[el.id]});
- const traitCatalog={"Atlético":{"description":"Puedes correr, saltar, trepar, nadar y soportar esfuerzos físicos prolongados.","equipment":"Cuerda; guantes de agarre; botella de agua."},"Conocedor de…":{"description":"Dominas un campo de conocimiento concreto, como historia, mecánica, leyes, lenguas o criaturas. Representa conocimiento especializado; la atención práctica de heridas corresponde a Sanador.","equipment":"Cuaderno de referencia; instrumento de medición propio del campo; kit básico de trabajo de la especialidad."},"Espadachín":{"description":"Te has entrenado en combate cuerpo a cuerpo con armas: mantener la guardia, parar ataques, esquivar y golpear. Requiere disponer de un arma adecuada.","equipment":"Espada; escudo; vaina. Para utilizar el Rasgo necesitas un arma apropiada."},"Furtivo":{"description":"Sabes ocultarte, evitar la detección, aprovechar las sombras y abrir aquello que permanece cerrado.","equipment":"Capa con capucha; ropa oscura; herramientas de apertura sencillas."},"Intimidante":{"description":"Tu presencia impone respeto o temor; puedes conseguir que otros duden, retrocedan o cedan.","equipment":"Vestimenta intimidante; insignia o símbolo de autoridad; accesorio amenazante."},"Investigador":{"description":"Sigues pistas, interrogas testigos, comparas declaraciones, descubres mentiras y conectas indicios.","equipment":"Libreta de campo; bolsitas para guardar evidencias; tablero portátil de pistas."},"Liderazgo":{"description":"Coordinas grupos, distribuyes tareas, mantienes la moral y das órdenes en momentos de confusión.","equipment":"Distintivo o prenda que identifique al grupo; silbato o cuerno de señales; mapa o plano con anotaciones."},"Maestro Chasquilla":{"description":"Sabes reparar, construir, modificar y desarmar objetos y mecanismos. Requiere herramientas adecuadas para la tarea.","equipment":"Juego de herramientas manuales; alicates; cinta métrica. Debes tener a mano las herramientas apropiadas."},"Observador":{"description":"Percibes detalles fuera de lugar y detectas movimientos, sonidos o señales que otros pasan por alto. Observas lo que ocurre, pero no interpretas indicios ni reconstruyes hechos: eso corresponde a Investigador.","equipment":"Lupa; linterna; espejo de inspección."},"Peleador":{"description":"Sabes combatir sin armas: golpear, esquivar, sujetar y resistir ataques con tu propio cuerpo.","equipment":"Guantes de combate; vendas para las manos; protector corporal ligero."},"Persuasivo":{"description":"Sabes negociar, convencer, tranquilizar y conseguir la cooperación de otras personas mediante el diálogo.","equipment":"Vestimenta apropiada para negociar; documento o credencial de presentación; objeto de intercambio o cortesía."},"Sanador":{"description":"Sabes atender heridas, estabilizar a personas, reconocer síntomas y aplicar cuidados. Puedes prestar primeros auxilios y tratar lesiones dentro de tus conocimientos; los procedimientos complejos requieren instrumental y suministros adecuados.","equipment":"Botiquín; vendas y apósitos; instrumental médico básico."},"Superviviente":{"description":"Sabes mantenerte con vida en condiciones adversas: encontrar refugio, conseguir agua y alimento, orientarte y soportar entornos hostiles. Puedes aprovechar los recursos disponibles y reconocer los peligros del entorno.","equipment":"Mochila; cantimplora; kit básico de campamento."},"Tirador":{"description":"Tienes buen ojo y pulso firme. Sabes apuntar, calcular distancias y acertar utilizando armas de proyectiles. Requiere un arma de proyectiles y munición compatible.","equipment":"Arco; carcaj; flechas. Debes disponer del arma y de munición compatible."}};
- const knowledgeNames=["Historia","Geografía","Religión","Ocultismo","Naturaleza","Bestiario","Alquimia","Política","Sociedad","Tecnología","Guerra","Arte","Comercio"];
- knowledgeNames.forEach(name=>{traitCatalog['Conocedor de '+name]={description:'Dominas conocimientos especializados de '+name.toLowerCase()+'. Puedes reconocer elementos, comprender información y recordar datos o procedimientos relacionados con esta materia.',equipment:traitCatalog['Conocedor de…'].equipment};});
-
- fields.forEach(el=>{if(saved[el.id]!==undefined){if(el.type==='checkbox')el.checked=!!saved[el.id];else el.value=saved[el.id]}el.addEventListener('input',persist);el.addEventListener('change',persist)});
- const traitSelects=[1,2,3].map(i=>document.getElementById('traitName'+i));
- let generatedEquipment=Array.isArray(saved.generatedEquipment)?saved.generatedEquipment:[];
- const equipmentField=document.getElementById('charEquipment');
- function updateTraitEquipment(){
-  const lines=equipmentField.value.split('\n').filter(line=>!generatedEquipment.includes(line.trim()));
-  generatedEquipment=traitSelects.map(select=>{
-   const entry=traitCatalog[select.value];
-   return entry?'• '+select.value+': '+entry.equipment:null;
-  }).filter(Boolean);
-  const manual=lines.join('\n').trim();
-  equipmentField.value=[manual,...generatedEquipment].filter(Boolean).join('\n');
-  persist();
- }
- const traitOptions=traitSelects.map(select=>[...select.options].map(option=>({value:option.value,text:option.text})));
- function refreshTraitOptions(){
-  const selected=traitSelects.map(select=>select.value);
-  traitSelects.forEach((select,index)=>{
-   const usedByOthers=new Set(selected.filter((value,otherIndex)=>value&&otherIndex!==index));
-   const current=select.value;
-   select.innerHTML='';
-   traitOptions[index].forEach(item=>{
-    const option=document.createElement('option');
-    option.value=item.value;option.textContent=item.text;
-    option.disabled=!!item.value&&usedByOthers.has(item.value);
-    select.appendChild(option);
-   });
-   select.value=current;
-  });
- }
- function syncTrait(i,overwrite=false){const select=document.getElementById('traitName'+i),desc=document.getElementById('traitDesc'+i),equip=document.getElementById('traitEquip'+i),entry=traitCatalog[select.value];if(entry){if(overwrite||!desc.value)desc.value=entry.description;desc.readOnly=true;equip.textContent='Equipo sugerido: '+entry.equipment}else if(select.value==='Personalizado'){desc.readOnly=false;equip.textContent='Rasgo personalizado: escribe su nombre y descripción, y anota el equipo necesario en la sección Equipo.'}else{if(overwrite)desc.value='';desc.readOnly=false;equip.textContent='El equipo sugerido aparecerá al seleccionar un Rasgo.'}if(overwrite)persist()}
- traitSelects.forEach((select,index)=>{const i=index+1;select.addEventListener('change',()=>{syncTrait(i,true);refreshTraitOptions();updateTraitEquipment()});syncTrait(i,false)});
- refreshTraitOptions();
- updateTraitEquipment();
- function persist(){
-  const fieldsData={};fields.forEach(el=>{fieldsData[el.id]=el.type==='checkbox'?el.checked:el.value});
-  const statesData={};document.querySelectorAll('#ficha-personaje input[type="checkbox"][id^="state"]').forEach(el=>{statesData[el.id]=el.checked});
-  try{localStorage.setItem(key,JSON.stringify({maxWill:4,maxEffort:4,fields:fieldsData,states:statesData,approaches:Object.fromEntries([...document.querySelectorAll('[data-approach]')].map(el=>[el.id,el.value])),will,effort,avatarData}))}catch(e){}
- }
- fields.forEach(el=>{el.addEventListener('input',persist);el.addEventListener('change',persist)});
- document.querySelectorAll('#ficha-personaje input[type="checkbox"][id^="state"]').forEach(el=>el.addEventListener('change',persist));
- const approaches=[...document.querySelectorAll('[data-approach]')];
- const archetypeData={
-  "Valiente":{approaches:{approachTenacidad:2}},
-  "Investigador":{approaches:{approachIngenio:2}},
-  "Atlético":{approaches:{approachInstinto:2}},
-  "Sociable":{approaches:{approachIngenio:1,approachDisciplina:1}}
- };
- const classData={
-  "Valiente":["Guardián","Duelista"],
-  "Investigador":["Alquimista","Conjurador"],
-  "Atlético":["Asesino","Señor de las Bestias"],
-  "Sociable":["Clérigo","Bardo"]
- };
- const classSelect=document.getElementById('charClass');
- function updateClassOptions(selected){
-  const options=classData[document.getElementById('charArchetype').value]||[];
-  classSelect.innerHTML='<option value="">— Elige una Clase —</option>'+options.map(name=>'<option value="'+name+'">'+name+'</option>').join('');
-  classSelect.disabled=!options.length;
-  if(selected&&options.includes(selected))classSelect.value=selected;
- }
- let approachBase={};
- if(saved.approaches)approaches.forEach(el=>{if(saved.approaches[el.id]!==undefined)el.value=saved.approaches[el.id]});
- let lastApproachValues=approaches.map(e=>Number(e.value)||0);
- function updateApproaches(changed){
-  approaches.forEach(el=>{const min=approachBase[el.id]||0;el.min=String(min);el.max='2';el.disabled=false;el.value=Math.max(min,Math.min(2,Number(el.value)||0))});
-  let total=approaches.reduce((s,e)=>s+(Number(e.value)||0),0);
-  if(total>4&&changed){
-   changed.value=String(lastApproachValues[approaches.indexOf(changed)]);
-   total=approaches.reduce((s,e)=>s+(Number(e.value)||0),0);
-  }else if(total>4){
-   const previous=approaches.map(el=>({el,extra:Math.max(0,(Number(el.value)||0)-(approachBase[el.id]||0))})).sort((a,b)=>b.extra-a.extra);
-   approaches.forEach(el=>el.value=String(approachBase[el.id]||0));
-   let remaining=2;
-   previous.forEach(({el,extra})=>{const add=Math.min(extra,2-(approachBase[el.id]||0),remaining);if(add>0){el.value=String((approachBase[el.id]||0)+add);remaining-=add}});
-   for(const el of approaches){if(!remaining)break;const add=Math.min(2-(Number(el.value)||0),remaining);if(add>0){el.value=String((Number(el.value)||0)+add);remaining-=add}}
-   total=approaches.reduce((s,e)=>s+(Number(e.value)||0),0);
-  }
-  lastApproachValues=approaches.map(e=>Number(e.value)||0);
-  const fixed=Object.values(approachBase).reduce((s,v)=>s+v,0);
-  document.getElementById('approachTotal').textContent='Puntos asignados: '+total+' / 4 · '+fixed+' del Arquetipo · '+Math.max(0,total-fixed)+' libres'+(total===4?' · Completo':'');
-  document.getElementById('approachTotal').style.color=total===4?'var(--accent)':'var(--accent2)';
-  persist()
- }
- function applyArchetype(reset){
-  const data=archetypeData[document.getElementById('charArchetype').value];
-  const previousClass=reset?'':(saved.fields?.charClass||classSelect.value);
-  updateClassOptions(reset?'':previousClass);
-  approachBase=data?data.approaches:{};
-  if(reset)approaches.forEach(el=>el.value=String(approachBase[el.id]||0));
-  lastApproachValues=approaches.map(e=>Number(e.value)||0);
-  refreshTraitOptions();
-  updateTraitEquipment();
-  updateApproaches()
- }
- approaches.forEach(el=>el.addEventListener('input',()=>updateApproaches(el)));
- document.getElementById('charArchetype').addEventListener('change',()=>applyArchetype(true));
- applyArchetype(false);
- function drawResource(id,max,value,onChange,symbol){const root=document.getElementById(id);root.innerHTML='';for(let i=1;i<=max;i++){const btn=document.createElement('button');btn.type='button';btn.className='resource-dot'+(i<=value?' active':'');btn.setAttribute('aria-label',(i<=value?'Quitar':'Añadir')+' '+symbol+' '+i);btn.innerHTML=symbol==='Voluntad'?'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-8-4.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.5-8 11-8 11z"/></svg>':'✦';btn.addEventListener('click',()=>onChange(i===value?i-1:i));root.appendChild(btn)}document.getElementById(id==='willDots'?'willValue':'effortValue').textContent=value+' / '+max}
- function setWill(v){will=Math.max(0,Math.min(4,v));drawResource('willDots',4,will,setWill,'Voluntad');const status=document.querySelector('#stateAbrumadoStatus small');if(status)status.textContent=will===0?'Activa: el personaje está Abrumado.':'Inactiva: requiere 0 Voluntad.';persist()}
- function setEffort(v){effort=Math.max(0,Math.min(4,v));drawResource('effortDots',4,effort,setEffort,'Esfuerzo');persist()}
- setWill(will);setEffort(effort);
- const avatar=document.getElementById('avatarPreview');if(avatarData)avatar.innerHTML='<img alt="Retrato del personaje" src="'+avatarData+'">';
- document.getElementById('charAvatar').addEventListener('change',e=>{const file=e.target.files&&e.target.files[0];if(!file)return;if(!file.type.startsWith('image/'))return;const reader=new FileReader();reader.onload=()=>{const img=new Image();img.onload=()=>{const canvas=document.createElement('canvas');const scale=Math.min(1,420/Math.max(img.width,img.height));canvas.width=Math.round(img.width*scale);canvas.height=Math.round(img.height*scale);canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);avatarData=canvas.toDataURL('image/jpeg',.78);avatar.innerHTML='<img alt="Retrato del personaje" src="'+avatarData+'">';persist()};img.src=reader.result};reader.readAsDataURL(file)});
-function exportCharacterJSON(){
-   const traits=traitSelects.map(select=>select.value).filter(Boolean).map(trait=>trait==='Conocedor de…'?'Conocedor de...':trait);
-   const approachTotal=approaches.reduce((sum,input)=>sum+(Number(input.value)||0),0);
-   if(!document.getElementById('charName').value.trim()||!document.getElementById('charArchetype').value||!document.getElementById('charClass').value||traits.length!==3||approachTotal!==4){alert('Completa nombre, arquetipo, clase, tres Rasgos y los cuatro puntos de Enfoque antes de exportar.');return;}
-   const inventory=[];
-   let itemId=1;
-   const equipmentLines=equipmentField.value.split('\n').map(line=>line.trim()).filter(Boolean);
-   equipmentLines.forEach(line=>{
-    const separator=line.indexOf(': ');
-    if(line.startsWith('• ')&&separator>2){
-     const rawTrait=line.slice(2,separator).trim();
-     const trait=rawTrait==='Conocedor de…'?'Conocedor de...':rawTrait;
-     line.slice(separator+2).split(';').map(item=>item.trim().replace(/[.]$/,'')).filter(Boolean).forEach(name=>inventory.push({id:itemId++,name,trait}));
-    }else if(!generatedEquipment.includes(line)){
-     inventory.push({id:itemId++,name:line.replace(/^[-•] ?/,''),trait:'Personal'});
-    }
-   });
-   const states=['Mermado','Debilitado','Ansioso','Confundido'].filter((name,index)=>document.getElementById(['stateMermado','stateDebilitado','stateAnsioso','stateConfundido'][index]).checked);
-   const character={
-    name:document.getElementById('charName').value.trim(),
-    archetype:document.getElementById('charArchetype').value,
-    class:document.getElementById('charClass').value,
-    age:document.getElementById('charAge').value,
-    appearance:document.getElementById('charAppearance').value,
-    experience:'',
-    notes:document.getElementById('charNotes').value,
-    portrait:avatarData,
-    approaches:Object.fromEntries(approaches.map(input=>[input.id.replace('approach',''),Number(input.value)||0])),
-    traits,
-    customTraits:Object.fromEntries(traitSelects.map((select,index)=>select.value==='Personalizado'?['Personalizado',document.getElementById('traitDesc'+(index+1)).value.trim()]:null).filter(Boolean)),
-    inventory,
-    will,
-    maxWill:6,
-    created:true
-   };
-   const payload={format:'MIMPROV-character',version:2,source:'MIMPROV-web',sheetVersion:'1.38',character,states};
-   const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
-   const url=URL.createObjectURL(blob);
-   const link=document.createElement('a');
-   link.href=url;
-   link.download=(character.name||'personaje-mimprov').trim().replace(/[^a-z0-9_-]+/gi,'-').toLowerCase()+'.json';
-   document.body.appendChild(link);link.click();link.remove();
-   setTimeout(()=>URL.revokeObjectURL(url),1000);
-  }
-  document.getElementById('sheetExport').addEventListener('click',exportCharacterJSON);
-  document.getElementById('sheetPrint').addEventListener('click',()=>window.print());
- document.getElementById('sheetReset').addEventListener('click',()=>{if(!confirm('¿Limpiar todos los datos de esta ficha?'))return;localStorage.removeItem(key);fields.forEach(el=>{if(el.type==='checkbox')el.checked=false;else el.value=''});document.querySelectorAll('#ficha-personaje input[type="checkbox"][id^="state"]').forEach(el=>el.checked=false);approaches.forEach(el=>el.value=0);avatarData='';avatar.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="3.5"/><path d="M4 21c.5-4.5 3-7 8-7s7.5 2.5 8 7"/></svg>';setWill(6);setEffort(6);updateApproaches();persist()});
-})();
-</script>
-</body></html>
+</div>
+</section>
+</main>
+<footer class="footer">GAIA'S PRISON · EL VIDEOJUEGO ORIGINAL · SYNMIND INTERACTIVE</footer>
+</body>
+</html>
