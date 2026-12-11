@@ -327,6 +327,27 @@ REGLAS ESPECIALES
 - El 20 natural siempre acierta e inflige 3 puntos de daño en
   PV.
 
+TIPOS DE DAÑO
+
+Todo daño pertenece a uno de estos tres tipos:
+- Físico.
+- Mágico.
+- Psíquico.
+
+El tipo de daño identifica la naturaleza del ataque y permite aplicar
+las resistencias e inmunidades específicas de cada monstruo.
+
+RESISTENCIAS E INMUNIDADES
+
+Algunos monstruos tienen resistencia o inmunidad a uno o varios tipos
+de daño. Estas propiedades se indican en su perfil.
+
+- Inmunidad: el monstruo no recibe daño de ese tipo de ataque.
+- Resistencia: el monstruo recibe la mitad del daño de ese tipo,
+  redondeando hacia abajo, con un mínimo de 1 PV.
+
+Estas propiedades se aplican después de determinar el daño del ataque.
+
 El bonificador del arma se suma a la tirada de ataque, no al daño.
 
 Ejemplo:
@@ -446,10 +467,10 @@ Magia arcana ofensiva, utiliza Sabiduría.
 Acólito:
 Magia sagrada y curativa, utiliza Presencia.
 
-El daño mágico se resuelve mediante las mismas reglas de ataque que
-el resto de las clases. Una criatura puede tener rasgos que modifiquen
-el daño que recibe; por ejemplo, una criatura no muerta puede recibir
-más daño de determinados ataques.
+El daño de los ataques puede ser físico, mágico o psíquico. Se
+resuelve mediante las mismas reglas de ataque que el resto de las
+clases. Algunos monstruos tienen resistencias o inmunidades a tipos
+de daño específicos, indicadas en su perfil.
 
 La curación se determina por el rasgo que la permite.
 
@@ -725,8 +746,11 @@ Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
   tiradas.
 - Los monstruos tienen PV y una habilidad automática propia; sus
   efectos especiales se describen individualmente en su perfil.
-- El daño de los ataques reduce los PV del objetivo, salvo que un
-  rasgo de la criatura indique una modificación.
+- Los tipos de daño son físico, mágico y psíquico.
+- Algunos monstruos tienen resistencias o inmunidades indicadas en
+  su perfil: la inmunidad anula el daño de ese tipo y la resistencia
+  reduce el daño a la mitad, redondeando hacia abajo, con un mínimo
+  de 1 PV.
 - El Riesgo se utiliza fuera del combate: bajo 3, medio 5 y alto 9 PV.
 - La dificultad general de las tiradas es 15, también en acciones
   fuera del combate.
