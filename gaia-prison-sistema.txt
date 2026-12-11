@@ -39,17 +39,21 @@ Representa inteligencia y conocimiento.
 PRESENCIA
 Representa carisma, voluntad e influencia.
 
-CREACIÓN:
-Cada personaje recibe 7 puntos para distribuir entre las tres
-características.
-- Valor mínimo: 0.
-- No se ha establecido un máximo inicial.
+CARACTERÍSTICAS INICIALES POR CLASE
 
-Ejemplo:
-Vigor: 3
-Sabiduría: 2
-Presencia: 2
-Total: 7 puntos.
+Cada clase determina la distribución inicial de características.
+Todos los personajes comienzan con una característica en +3, otra
+en +2 y otra en +1.
+
+Espadachín: Vigor +3, Sabiduría +1, Presencia +2.
+Mago: Vigor +1, Sabiduría +3, Presencia +2.
+Arquero: Vigor +3, Sabiduría +2, Presencia +1.
+Mercader: Vigor +1, Sabiduría +2, Presencia +3.
+Ladrón: Vigor +3, Sabiduría +2, Presencia +1.
+Acólito: Vigor +1, Sabiduría +2, Presencia +3.
+
+El linaje añade +1 a una característica, según su rasgo de linaje.
+El aumento de los humanos puede asignarse a elección del jugador.
 
 ======================================================================
 3. SISTEMA DE TIRADAS
@@ -105,12 +109,16 @@ escalar, escapar, forzar puertas o negociar bajo presión.
 
 Los PV representan la resistencia de los personajes y los monstruos.
 
+PV iniciales por clase:
 Espadachín: 10 PV.
 Mago: 6 PV.
 Arquero: 6 PV.
 Mercader: 8 PV.
 Ladrón: 8 PV.
 Acólito: 6 PV.
+
+Los PV máximos aumentan con la progresión de niveles, según las
+reglas de progresión.
 
 Cuando un personaje llega a 0 PV, muere.
 
@@ -463,11 +471,23 @@ Los dos rasgos iniciales de clase son:
 
 Los dos rasgos posteriores pueden cumplir cualquier función.
 
-Los niveles que no entregan un rasgo permiten aumentar una
-característica.
+PROGRESIÓN DE CARACTERÍSTICAS Y PV
 
-De los niveles 2 a 5, dos niveles entregan los dos rasgos restantes
-de clase y los otros dos permiten aumentar una característica.
+Al subir de nivel, el personaje aumenta en +1 una característica y
+en +1 sus PV máximos.
+
+En los niveles que no otorgan un rasgo de clase, el personaje obtiene
+un aumento adicional de +1 a una característica y +1 a sus PV
+máximos. Por tanto, en esos niveles aumenta +2 características y
++2 PV máximos.
+
+Entre los niveles 2 y 5:
+- Dos niveles otorgan un rasgo de clase, además del aumento normal
+  de +1 a una característica y +1 PV máximo.
+- Los otros dos niveles no otorgan rasgo y conceden +2 a
+  características y +2 PV máximos.
+
+Los aumentos de características se asignan a elección del jugador.
 
 ======================================================================
 12. ARMAS
@@ -546,14 +566,13 @@ consumibles, herramientas o equipamiento especial.
 15. CREACIÓN DE PERSONAJE
 ======================================================================
 
-1. Elegir una clase.
-2. Elegir un linaje.
-3. Distribuir 7 puntos entre las tres características.
-4. Recibir los PV correspondientes a la clase.
-5. Obtener el rasgo de linaje.
-6. Obtener los dos rasgos iniciales de clase.
-7. Elegir un arma permitida para la clase.
-8. Registrar el bonificador del arma y el equipo.
+1. Elegir una clase y aplicar su distribución inicial de características.
+2. Elegir un linaje y aplicar su +1 a característica.
+3. Recibir los PV iniciales correspondientes a la clase.
+4. Obtener el rasgo de linaje.
+5. Obtener los dos rasgos iniciales de clase.
+6. Elegir un arma permitida para la clase.
+7. Registrar el bonificador del arma y el equipo.
 
 ======================================================================
 16. HOJA DE PERSONAJE
@@ -594,25 +613,25 @@ están definidas.
 18. REFERENCIA RÁPIDA DE CLASES
 ======================================================================
 
-Espadachín: 10 PV. Combate cuerpo a cuerpo. Vigor.
-Mago: 6 PV. Magia arcana. Sabiduría.
-Arquero: 6 PV. Ataques a distancia. Vigor.
-Mercader: 8 PV. Comercio y recursos.
-Ladrón: 8 PV. Sigilo e infiltración.
-Acólito: 6 PV. Magia sagrada y curación. Presencia.
+Espadachín: 10 PV iniciales. Vigor +3, Sabiduría +1, Presencia +2.
+Mago: 6 PV iniciales. Vigor +1, Sabiduría +3, Presencia +2.
+Arquero: 6 PV iniciales. Vigor +3, Sabiduría +2, Presencia +1.
+Mercader: 8 PV iniciales. Vigor +1, Sabiduría +2, Presencia +3.
+Ladrón: 8 PV iniciales. Vigor +3, Sabiduría +2, Presencia +1.
+Acólito: 6 PV iniciales. Vigor +1, Sabiduría +2, Presencia +3.
 
 ======================================================================
 19. REFERENCIA RÁPIDA DE LINAJES
 ======================================================================
 
-Humanos: Adaptabilidad. Iniciativa 3.
-Elfos: Maestría con el arco. Iniciativa 4.
-Enanos: Constitución pétrea. Iniciativa 2.
-Elementales: Naturaleza elemental. Iniciativa 2.
-Hombres gato: Reflejos felinos. Iniciativa 5.
-Hombres rana: Adaptación anfibia. Iniciativa 3.
-Hombres oso: Fuerza brutal. Iniciativa 2.
-Hombres lobo: Cazador de manada. Iniciativa 4.
+Humanos: Adaptabilidad. +1 a una característica a elección. Iniciativa 3.
+Elfos: Maestría con el arco. +1 Sabiduría. Iniciativa 4.
+Enanos: Constitución pétrea. +1 Vigor. Iniciativa 2.
+Elementales: Naturaleza elemental. +1 Sabiduría. Iniciativa 2.
+Hombres gato: Reflejos felinos. +1 Vigor. Iniciativa 5.
+Hombres rana: Adaptación anfibia. +1 Vigor. Iniciativa 3.
+Hombres oso: Fuerza brutal. +1 Vigor. Iniciativa 2.
+Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
 
 ======================================================================
 20. PUNTOS QUE REQUIEREN REVISIÓN
@@ -625,8 +644,7 @@ Hombres lobo: Cazador de manada. Iniciativa 4.
 5. El Riesgo de los conflictos necesita una regla definitiva de
    escalamiento y distribución del daño automático.
 6. Falta asignar los niveles concretos de los dos rasgos posteriores.
-7. Falta establecer el máximo de características y cuánto aumentan
-   al subir de nivel.
+7. Falta establecer si existe un máximo para las características.
 8. Falta cerrar restricciones y bonificadores de armas.
 9. Faltan las reglas de descanso y recuperación general de PV.
 
@@ -646,7 +664,11 @@ Hombres lobo: Cazador de manada. Iniciativa 4.
 - Los monstruos tienen PV y Riesgo.
 - El daño de los ataques reduce los PV del objetivo, salvo que un
   rasgo de la criatura indique una modificación.
-- Los personajes tienen PV según su clase.
+- Los personajes tienen PV iniciales según su clase y aumentan sus
+  PV máximos al subir de nivel.
+- Cada clase determina la distribución inicial +3, +2 y +1 de sus
+  características.
+- Cada linaje añade +1 a una característica.
 - Un 20 natural causa 3 puntos de daño en PV durante un
   conflicto.
 - Un 1 natural duplica el daño del Riesgo.
