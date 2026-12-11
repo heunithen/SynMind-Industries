@@ -336,6 +336,22 @@ A distancia: Vigor.
 Magia arcana ofensiva: Sabiduría.
 Magia sagrada: Presencia.
 
+ALCANCE Y DISTANCIAS
+
+Las distancias de los ataques se expresan en cuadros, tomando como
+referencia la escala de D&D: cada cuadro equivale a 5 pies.
+
+Cada arma o capacidad a distancia utiliza un único alcance máximo,
+basado en el alcance máximo de su equivalente en D&D. No se utiliza
+un alcance normal y otro largo.
+
+Un ataque realizado dentro del alcance máximo se resuelve normalmente.
+Si el objetivo está más allá del alcance máximo, el ataque se realiza
+con desventaja. No existe una segunda franja de alcance.
+
+Los rasgos que indiquen expresamente que ignoran la distancia o el
+alcance máximo funcionan como excepciones a esta regla.
+
 RESULTADOS DE ATAQUE CONTRA MONSTRUOS
 
 Los resultados de las tiradas de ataque determinan tanto el efecto
@@ -635,6 +651,11 @@ Bastón: cuerpo a cuerpo.
 
 Las armas pueden tener bonificadores que se suman a la tirada de
 ataque.
+
+El alcance de las armas a distancia se expresa en cuadros. Se utiliza
+un único alcance máximo, tomando como referencia el alcance máximo
+de su equivalente en D&D. Cada cuadro equivale a 5 pies. Los ataques
+contra objetivos más allá de ese máximo se realizan con desventaja.
 
 RESTRICCIONES POR CLASE PROPUESTAS
 
@@ -967,6 +988,9 @@ Hombres lobo: Cazador de manada. +1 Presencia. Obtienen +1 al ataque cuando un a
 - Con ventaja se tiran 2d20 y se elige el mayor; con desventaja, el menor.
 - Ventaja y desventaja no se acumulan y se anulan entre sí.
 - Los ataques pueden sumar el bonificador del arma.
+- Las distancias se expresan en cuadros de 5 pies. Cada ataque a
+  distancia tiene un único alcance máximo basado en D&D; más allá
+  de ese alcance, se ataca con desventaja.
 - Cada turno permite dos acciones principales y una acción pequeña.
 - Un personaje puede gastar una acción principal en concentrarse para obtener ventaja en su siguiente ataque. Un monstruo puede mantenerse en posición defensiva, haciendo que los ataques normales contra él tengan desventaja. Concentración y defensa se anulan según las reglas comunes de ventaja y desventaja.
 - Cada acción de movimiento permite avanzar hasta 5 cuadros; las
