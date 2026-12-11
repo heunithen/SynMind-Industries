@@ -28,8 +28,6 @@ Documento de diseño organizado — versión de prueba
 21. Resumen de reglas
 
 ======================================================================
-
-======================================================================
 1. CONCEPTO DEL SISTEMA
 ======================================================================
 
@@ -694,9 +692,9 @@ Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
 1. Maestría con el arco entrega +1 al ataque y debe contrastarse con
    la regla de que los rasgos no entregan bonificadores generales.
 2. Último bastión necesita concretar el umbral de PV y la reducción.
-4. Disparo perforante hace 1 PV de daño al segundo objetivo.
-6. Falta asignar los niveles concretos de los dos rasgos posteriores.
-8. Falta cerrar restricciones y bonificadores de armas.
+3. Disparo perforante hace 1 PV de daño al segundo objetivo.
+4. Falta asignar los niveles concretos de los dos rasgos posteriores.
+5. Falta cerrar restricciones y bonificadores de armas.
 
 ======================================================================
 21. RESUMEN DE REGLAS
