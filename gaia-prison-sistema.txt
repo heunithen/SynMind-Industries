@@ -249,7 +249,12 @@ en su perfil.
 
 Si el monstruo termina una ronda sin haber recibido daño, activa esa
 habilidad y realiza su efecto. La habilidad puede causar daño,
-recuperar PV o producir otro efecto.
+recuperar PV o producir otro efecto, incluidos efectos de estado o
+incapacitación.
+
+Los efectos que un monstruo puede causar son específicos de ese
+monstruo y deben estar descritos en su propia habilidad o perfil.
+No existe una regla universal de efectos para todos los monstruos.
 
 Cada monstruo tiene una sola habilidad automática.
 
@@ -681,7 +686,8 @@ Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
 - La Iniciativa determina el orden de actuación y depende del linaje.
 - Los rasgos y objetos no entregan bonificadores generales a las
   tiradas.
-- Los monstruos tienen PV y Riesgo.
+- Los monstruos tienen PV y una habilidad automática propia; sus
+  efectos especiales se describen individualmente en su perfil.
 - El daño de los ataques reduce los PV del objetivo, salvo que un
   rasgo de la criatura indique una modificación.
 - El Riesgo se utiliza fuera del combate: bajo 3, medio 5 y alto 9 PV.
