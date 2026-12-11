@@ -19,7 +19,7 @@ Principios:
 - Combates basados en ataques, Segmentos y Riesgo.
 - Rasgos que modifican las capacidades de los personajes.
 - Sin clase de armadura.
-- Sin movimiento medido.
+- Movimiento táctico en cuadrícula: hasta 5 cuadros por acción de movimiento.
 - Sin bonificador de competencia.
 - Sin listas independientes de hechizos.
 - Los rasgos y objetos no entregan bonificadores generales a las tiradas.
@@ -118,7 +118,42 @@ La curación se realiza mediante los rasgos u objetos que permitan
 recuperar PV.
 
 ======================================================================
-6. SISTEMA DE COMBATE
+6. MOVIMIENTO Y ACCIONES
+======================================================================
+
+MOVIMIENTO
+
+Cada personaje puede desplazarse hasta 5 cuadros por cada acción de
+movimiento. En una cuadrícula, 5 cuadros representan aproximadamente
+10 metros.
+
+ACCIONES POR TURNO
+
+Cada personaje dispone de dos acciones principales por turno. Puede
+utilizarlas para moverse o atacar, en cualquier combinación:
+- Moverse y atacar.
+- Atacar dos veces.
+- Moverse dos veces.
+
+Además, cada personaje puede realizar una acción pequeña durante su
+turno.
+
+ENGANCHE Y DESENGANCHE
+
+Cuando un personaje está junto a un enemigo, queda enganchado con él.
+Para alejarse sin recibir daño de reacción, debe gastar una acción en
+desengancharse.
+
+Si intenta moverse sin desengancharse, recibe daño de reacción del
+enemigo. Los monstruos también pueden recibir daño de reacción de los
+personajes.
+
+Si otro personaje ya está enganchado con ese mismo enemigo, el
+personaje puede abandonar su alcance sin gastar una acción de
+desenganche y sin recibir daño de reacción.
+
+======================================================================
+7. SISTEMA DE COMBATE
 ======================================================================
 
 Tirada de ataque:
@@ -159,7 +194,7 @@ Vigor +3 y arco +3:
 1d20 + 6.
 
 ======================================================================
-7. ENEMIGOS Y CONFLICTOS
+8. ENEMIGOS Y CONFLICTOS
 ======================================================================
 
 Los enemigos tienen dos valores principales.
@@ -196,7 +231,7 @@ La distribución del daño automático entre personajes no tiene una
 regla establecida.
 
 ======================================================================
-8. CLASES
+9. CLASES
 ======================================================================
 
 Cada clase tiene cuatro rasgos:
@@ -355,7 +390,7 @@ Una vez por aventura, puedes eliminar un efecto negativo mágico o
 sobrenatural que afecte a un personaje.
 
 ======================================================================
-9. LINAJES Y RASGOS
+10. LINAJES Y RASGOS
 ======================================================================
 
 Cada personaje elige un linaje y recibe su rasgo correspondiente.
@@ -391,7 +426,7 @@ Obtienes +1 al ataque cuando un aliado ya ha atacado al mismo enemigo
 durante el conflicto.
 
 ======================================================================
-10. PROGRESIÓN DE NIVELES
+11. PROGRESIÓN DE NIVELES
 ======================================================================
 
 El personaje tiene cinco niveles y acumula como máximo cinco rasgos.
@@ -414,7 +449,7 @@ De los niveles 2 a 5, dos niveles entregan los dos rasgos restantes
 de clase y los otros dos permiten aumentar una característica.
 
 ======================================================================
-11. ARMAS
+12. ARMAS
 ======================================================================
 
 LISTA DE ARMAS
@@ -454,7 +489,7 @@ Ballesta: +2.
 Bastón: +1.
 
 ======================================================================
-12. MAGIA
+13. MAGIA
 ======================================================================
 
 La magia no tiene un sistema independiente de hechizos. Las
@@ -472,7 +507,7 @@ el resto de las clases.
 La curación se determina por el rasgo que la permite.
 
 ======================================================================
-13. OBJETOS Y EQUIPO
+14. OBJETOS Y EQUIPO
 ======================================================================
 
 Los objetos proporcionan beneficios específicos. No añaden
@@ -485,7 +520,7 @@ No hay una tabla general definida para armaduras, objetos
 consumibles, herramientas o equipamiento especial.
 
 ======================================================================
-14. CREACIÓN DE PERSONAJE
+15. CREACIÓN DE PERSONAJE
 ======================================================================
 
 1. Elegir una clase.
@@ -498,7 +533,7 @@ consumibles, herramientas o equipamiento especial.
 8. Registrar el bonificador del arma y el equipo.
 
 ======================================================================
-15. HOJA DE PERSONAJE
+16. HOJA DE PERSONAJE
 ======================================================================
 
 La ficha debe incluir:
@@ -518,7 +553,7 @@ La ficha debe incluir:
 - Objetos y armaduras.
 
 ======================================================================
-16. RECUPERACIÓN
+17. RECUPERACIÓN
 ======================================================================
 
 La curación puede realizarse mediante rasgos y objetos que permitan
@@ -533,7 +568,7 @@ Las reglas generales de descanso y recuperación de PV todavía no
 están definidas.
 
 ======================================================================
-17. REFERENCIA RÁPIDA DE CLASES
+18. REFERENCIA RÁPIDA DE CLASES
 ======================================================================
 
 Espadachín: 10 PV. Combate cuerpo a cuerpo. Vigor.
@@ -544,7 +579,7 @@ Ladrón: 8 PV. Sigilo e infiltración.
 Acólito: 6 PV. Magia sagrada y curación. Presencia.
 
 ======================================================================
-18. REFERENCIA RÁPIDA DE LINAJES
+19. REFERENCIA RÁPIDA DE LINAJES
 ======================================================================
 
 Humanos: Adaptabilidad.
@@ -557,7 +592,7 @@ Hombres oso: Fuerza brutal.
 Hombres lobo: Cazador de manada.
 
 ======================================================================
-19. PUNTOS QUE REQUIEREN REVISIÓN
+20. PUNTOS QUE REQUIEREN REVISIÓN
 ======================================================================
 
 1. Maestría con el arco entrega +1 al ataque y debe contrastarse con
@@ -574,12 +609,15 @@ Hombres lobo: Cazador de manada.
 9. Faltan las reglas de descanso y recuperación general de PV.
 
 ======================================================================
-20. PRINCIPIOS DE REFERENCIA
+21. PRINCIPIOS DE REFERENCIA
 ======================================================================
 
 - La dificultad general es 15.
 - Las tiradas utilizan 1d20 más una característica.
 - Los ataques pueden sumar el bonificador del arma.
+- Cada turno permite dos acciones principales y una acción pequeña.
+- Cada acción de movimiento permite avanzar hasta 5 cuadros.
+- El enganche y el daño de reacción regulan la salida del alcance enemigo.
 - Los rasgos y objetos no entregan bonificadores generales a las
   tiradas.
 - Los enemigos tienen Segmentos y Riesgo.
