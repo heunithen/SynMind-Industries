@@ -1,7 +1,33 @@
 GAIA'S PRISON
 SISTEMA DE JUEGO
-Documento de diseño para revisión
+Documento de diseño organizado — versión de prueba
 11 de diciembre de 2026
+
+ÍNDICE
+
+1. Concepto del sistema
+2. Características
+3. Puntos de vida y muerte
+4. Creación de personaje
+5. Progresión de niveles
+6. Sistema de tiradas
+7. Riesgo fuera de combate
+8. Movimiento y acciones
+9. Sistema de combate
+10. Enemigos y conflictos
+11. Recuperación
+12. Armas
+13. Objetos y equipo
+14. Magia
+15. Clases
+16. Linajes y rasgos
+17. Hoja de personaje
+18. Referencia rápida de clases
+19. Referencia rápida de linajes
+20. Puntos pendientes de revisión
+21. Resumen de reglas
+
+======================================================================
 
 ======================================================================
 1. CONCEPTO DEL SISTEMA
@@ -16,7 +42,7 @@ ventajas mecánicas concretas.
 Principios:
 - Reglas sencillas y fáciles de consultar.
 - Personajes diferenciados por clase y linaje.
-- Combates basados en ataques, PV, Riesgo e Iniciativa por linaje.
+- Combates basados en ataques, PV e Iniciativa por linaje.
 - Rasgos que modifican las capacidades de los personajes.
 - Sin clase de armadura.
 - Movimiento táctico en cuadrícula: hasta 5 cuadros por acción de movimiento.
@@ -59,55 +85,7 @@ No existe un límite máximo para las características. Pueden seguir
 aumentando durante toda la progresión del personaje.
 
 ======================================================================
-3. SISTEMA DE TIRADAS
-======================================================================
-
-Tirada básica:
-1d20 + característica
-
-La dificultad general es 15.
-
-Resultado de 15 o más: éxito.
-Resultado inferior a 15: fallo.
-
-Se utiliza la característica correspondiente a la acción:
-- Vigor: levantar, saltar, escalar o realizar una acción física.
-- Sabiduría: investigar, recordar conocimientos o comprender
-  información.
-- Presencia: convencer, negociar o influir en otros personajes.
-
-Los rasgos y objetos no se suman a la tirada como bonificadores
-generales. Sus beneficios funcionan mediante sus propios efectos.
-
-Fuera de los conflictos, los resultados naturales de 1 y 20 no tienen
-excepciones especiales.
-
-======================================================================
-4. RIESGO FUERA DE COMBATE
-======================================================================
-
-Las acciones peligrosas tienen un valor de Riesgo determinado por el
-narrador.
-
-Riesgo bajo: 3.
-Riesgo medio: 5.
-Riesgo alto: 9.
-
-Procedimiento:
-1. El narrador establece el Riesgo.
-2. El jugador realiza la tirada correspondiente.
-3. Si alcanza 15, tiene éxito.
-4. Si no alcanza 15, falla y recibe daño igual al Riesgo.
-
-Ejemplo:
-Un personaje intenta escalar una pared peligrosa con Riesgo 2. Si
-falla, pierde 2 PV.
-
-Se utiliza en situaciones como investigar lugares peligrosos,
-escalar, escapar, forzar puertas o negociar bajo presión.
-
-======================================================================
-5. PUNTOS DE VIDA Y MUERTE
+3. PUNTOS DE VIDA Y MUERTE
 ======================================================================
 
 Los PV representan la resistencia de los personajes y los monstruos.
@@ -141,7 +119,120 @@ La curación se realiza mediante los rasgos u objetos que permitan
 recuperar PV.
 
 ======================================================================
-6. MOVIMIENTO Y ACCIONES
+4. CREACIÓN DE PERSONAJE
+======================================================================
+
+1. Elegir una clase y aplicar su distribución inicial de características.
+2. Elegir un linaje y aplicar su +1 a característica.
+3. Recibir los PV iniciales correspondientes a la clase.
+4. Obtener el rasgo de linaje.
+5. Obtener los dos rasgos iniciales de clase.
+6. Elegir un arma permitida para la clase.
+7. Registrar el bonificador del arma y el equipo.
+
+======================================================================
+5. PROGRESIÓN DE NIVELES
+======================================================================
+
+EXPERIENCIA
+
+Los monstruos entregan experiencia según su categoría:
+- Monstruo fácil: 1 XP.
+- Monstruo medio: 2 XP.
+- Monstruo MVP: 3 XP.
+
+XP necesarios para subir de nivel:
+- Nivel 1 a nivel 2: 5 XP.
+- Nivel 2 a nivel 3: 7 XP.
+- Nivel 3 a nivel 4: 9 XP.
+- Nivel 4 a nivel 5: 11 XP.
+
+La progresión requiere 32 XP en total para alcanzar el nivel 5.
+Estos valores quedan como propuesta provisional.
+
+
+El personaje tiene cinco niveles y acumula como máximo cinco rasgos.
+
+- 1 rasgo de linaje.
+- 4 rasgos de clase.
+- 2 rasgos de clase en nivel 1.
+- 2 rasgos de clase en niveles posteriores.
+
+Los dos rasgos iniciales de clase son:
+- Un rasgo de soporte.
+- Un rasgo de ataque o daño.
+
+Los dos rasgos posteriores pueden cumplir cualquier función.
+
+PROGRESIÓN DE CARACTERÍSTICAS Y PV
+
+Al subir de nivel, el personaje aumenta en +1 una característica y
+en +1 sus PV máximos.
+
+En los niveles que no otorgan un rasgo de clase, el personaje obtiene
+un aumento adicional de +1 a una característica y +1 a sus PV
+máximos. Por tanto, en esos niveles aumenta +2 características y
++2 PV máximos.
+
+Entre los niveles 2 y 5:
+- Dos niveles otorgan un rasgo de clase, además del aumento normal
+  de +1 a una característica y +1 PV máximo.
+- Los otros dos niveles no otorgan rasgo y conceden +2 a
+  características y +2 PV máximos.
+
+Los aumentos de características se asignan a elección del jugador.
+No existe un límite máximo para ninguna característica.
+
+======================================================================
+6. SISTEMA DE TIRADAS
+======================================================================
+
+Tirada básica:
+1d20 + característica
+
+La dificultad general es 15.
+
+Resultado de 15 o más: éxito.
+Resultado inferior a 15: fallo.
+
+Se utiliza la característica correspondiente a la acción:
+- Vigor: levantar, saltar, escalar o realizar una acción física.
+- Sabiduría: investigar, recordar conocimientos o comprender
+  información.
+- Presencia: convencer, negociar o influir en otros personajes.
+
+Los rasgos y objetos no se suman a la tirada como bonificadores
+generales. Sus beneficios funcionan mediante sus propios efectos.
+
+Fuera de los conflictos, los resultados naturales de 1 y 20 no tienen
+excepciones especiales.
+
+======================================================================
+7. RIESGO FUERA DE COMBATE
+======================================================================
+
+Las acciones peligrosas tienen un valor de Riesgo determinado por el
+narrador.
+
+Riesgo bajo: 3.
+Riesgo medio: 5.
+Riesgo alto: 9.
+
+Procedimiento:
+1. El narrador establece el Riesgo.
+2. El jugador realiza la tirada correspondiente.
+3. Si alcanza 15, tiene éxito.
+4. Si no alcanza 15, falla y recibe daño igual al Riesgo.
+
+Ejemplo:
+Un personaje intenta escalar una pared peligrosa con Riesgo medio.
+Si falla, pierde 5 PV.
+
+Se utiliza en situaciones como investigar lugares peligrosos,
+escalar, escapar, forzar puertas o negociar bajo presión.
+
+======================================================================
+8. MOVIMIENTO Y ACCIONES
 ======================================================================
 
 MOVIMIENTO
@@ -176,7 +267,7 @@ personaje puede abandonar su alcance sin gastar una acción de
 desenganche y sin recibir daño de reacción.
 
 ======================================================================
-7. SISTEMA DE COMBATE
+9. SISTEMA DE COMBATE
 ======================================================================
 
 INICIATIVA
@@ -233,7 +324,7 @@ Vigor +3 y arco +3:
 1d20 + 6.
 
 ======================================================================
-8. ENEMIGOS Y CONFLICTOS
+10. ENEMIGOS Y CONFLICTOS
 ======================================================================
 
 Los monstruos tienen dos valores principales.
@@ -259,7 +350,101 @@ No existe una regla universal de efectos para todos los monstruos.
 Cada monstruo tiene una sola habilidad automática.
 
 ======================================================================
-9. CLASES
+11. RECUPERACIÓN
+======================================================================
+
+DESCANSO CORTO
+
+Dura 1 hora.
+
+El personaje tira 3d6 y recupera una cantidad de PV igual al
+resultado más alto de los tres dados.
+
+Al terminar un descanso corto, recupera los usos de sus rasgos
+obtenidos en nivel 1.
+
+DESCANSO LARGO
+
+Dura 4 horas.
+
+El personaje recupera todos sus PV y todos los usos de sus rasgos,
+sin importar el nivel en que los obtuvo.
+
+======================================================================
+12. ARMAS
+======================================================================
+
+LISTA DE ARMAS
+
+Espada: cuerpo a cuerpo.
+Hacha: cuerpo a cuerpo.
+Martillo: cuerpo a cuerpo.
+Lanza: cuerpo a cuerpo.
+Daga: cuerpo a cuerpo.
+Arco: a distancia.
+Ballesta: a distancia.
+Bastón: cuerpo a cuerpo.
+
+Las armas pueden tener bonificadores que se suman a la tirada de
+ataque.
+
+RESTRICCIONES POR CLASE PROPUESTAS
+
+Espada: Espadachín, Ladrón.
+Hacha: Espadachín.
+Martillo: Espadachín, Acólito.
+Lanza: Espadachín, Arquero.
+Daga: todas las clases.
+Arco: Arquero, Ladrón.
+Ballesta: Arquero, Mercader.
+Bastón: Mago, Acólito.
+
+BONIFICADORES DE ARMAS PROPUESTOS
+
+Espada: +1.
+Hacha: +2.
+Martillo: +2.
+Lanza: +1.
+Daga: +1.
+Arco: +2.
+Ballesta: +2.
+Bastón: +1.
+
+======================================================================
+13. OBJETOS Y EQUIPO
+======================================================================
+
+Los objetos proporcionan beneficios específicos. No añaden
+automáticamente bonificadores a las tiradas.
+
+El equipo y las armaduras deben expresar sus efectos mediante
+beneficios propios.
+
+No hay una tabla general definida para armaduras, objetos
+consumibles, herramientas o equipamiento especial.
+
+======================================================================
+14. MAGIA
+======================================================================
+
+La magia no tiene un sistema independiente de hechizos. Las
+capacidades mágicas se expresan mediante rasgos.
+
+Mago:
+Magia arcana ofensiva, utiliza Sabiduría.
+
+Acólito:
+Magia sagrada y curativa, utiliza Presencia.
+
+El daño mágico se resuelve mediante las mismas reglas de ataque que
+el resto de las clases. Una criatura puede tener rasgos que modifiquen
+el daño que recibe; por ejemplo, una criatura no muerta puede recibir
+más daño de determinados ataques.
+
+La curación se determina por el rasgo que la permite.
+
+======================================================================
+15. CLASES
 ======================================================================
 
 Cada clase tiene cuatro rasgos:
@@ -420,7 +605,7 @@ Una vez por aventura, puedes eliminar un efecto negativo mágico o
 sobrenatural que afecte a un personaje.
 
 ======================================================================
-10. LINAJES Y RASGOS
+16. LINAJES Y RASGOS
 ======================================================================
 
 Cada personaje elige un linaje y recibe su rasgo correspondiente.
@@ -457,145 +642,7 @@ Obtienes +1 al ataque cuando un aliado ya ha atacado al mismo enemigo
 durante el conflicto.
 
 ======================================================================
-11. PROGRESIÓN DE NIVELES
-======================================================================
-
-EXPERIENCIA
-
-Los monstruos entregan experiencia según su categoría:
-- Monstruo fácil: 1 XP.
-- Monstruo medio: 2 XP.
-- Monstruo MVP: 3 XP.
-
-XP necesarios para subir de nivel:
-- Nivel 1 a nivel 2: 5 XP.
-- Nivel 2 a nivel 3: 7 XP.
-- Nivel 3 a nivel 4: 9 XP.
-- Nivel 4 a nivel 5: 11 XP.
-
-La progresión requiere 32 XP en total para alcanzar el nivel 5.
-Estos valores quedan como propuesta provisional.
-
-
-El personaje tiene cinco niveles y acumula como máximo cinco rasgos.
-
-- 1 rasgo de linaje.
-- 4 rasgos de clase.
-- 2 rasgos de clase en nivel 1.
-- 2 rasgos de clase en niveles posteriores.
-
-Los dos rasgos iniciales de clase son:
-- Un rasgo de soporte.
-- Un rasgo de ataque o daño.
-
-Los dos rasgos posteriores pueden cumplir cualquier función.
-
-PROGRESIÓN DE CARACTERÍSTICAS Y PV
-
-Al subir de nivel, el personaje aumenta en +1 una característica y
-en +1 sus PV máximos.
-
-En los niveles que no otorgan un rasgo de clase, el personaje obtiene
-un aumento adicional de +1 a una característica y +1 a sus PV
-máximos. Por tanto, en esos niveles aumenta +2 características y
-+2 PV máximos.
-
-Entre los niveles 2 y 5:
-- Dos niveles otorgan un rasgo de clase, además del aumento normal
-  de +1 a una característica y +1 PV máximo.
-- Los otros dos niveles no otorgan rasgo y conceden +2 a
-  características y +2 PV máximos.
-
-Los aumentos de características se asignan a elección del jugador.
-No existe un límite máximo para ninguna característica.
-
-======================================================================
-12. ARMAS
-======================================================================
-
-LISTA DE ARMAS
-
-Espada: cuerpo a cuerpo.
-Hacha: cuerpo a cuerpo.
-Martillo: cuerpo a cuerpo.
-Lanza: cuerpo a cuerpo.
-Daga: cuerpo a cuerpo.
-Arco: a distancia.
-Ballesta: a distancia.
-Bastón: cuerpo a cuerpo.
-
-Las armas pueden tener bonificadores que se suman a la tirada de
-ataque.
-
-RESTRICCIONES POR CLASE PROPUESTAS
-
-Espada: Espadachín, Ladrón.
-Hacha: Espadachín.
-Martillo: Espadachín, Acólito.
-Lanza: Espadachín, Arquero.
-Daga: todas las clases.
-Arco: Arquero, Ladrón.
-Ballesta: Arquero, Mercader.
-Bastón: Mago, Acólito.
-
-BONIFICADORES DE ARMAS PROPUESTOS
-
-Espada: +1.
-Hacha: +2.
-Martillo: +2.
-Lanza: +1.
-Daga: +1.
-Arco: +2.
-Ballesta: +2.
-Bastón: +1.
-
-======================================================================
-13. MAGIA
-======================================================================
-
-La magia no tiene un sistema independiente de hechizos. Las
-capacidades mágicas se expresan mediante rasgos.
-
-Mago:
-Magia arcana ofensiva, utiliza Sabiduría.
-
-Acólito:
-Magia sagrada y curativa, utiliza Presencia.
-
-El daño mágico se resuelve mediante las mismas reglas de ataque que
-el resto de las clases. Una criatura puede tener rasgos que modifiquen
-el daño que recibe; por ejemplo, una criatura no muerta puede recibir
-más daño de determinados ataques.
-
-La curación se determina por el rasgo que la permite.
-
-======================================================================
-14. OBJETOS Y EQUIPO
-======================================================================
-
-Los objetos proporcionan beneficios específicos. No añaden
-automáticamente bonificadores a las tiradas.
-
-El equipo y las armaduras deben expresar sus efectos mediante
-beneficios propios.
-
-No hay una tabla general definida para armaduras, objetos
-consumibles, herramientas o equipamiento especial.
-
-======================================================================
-15. CREACIÓN DE PERSONAJE
-======================================================================
-
-1. Elegir una clase y aplicar su distribución inicial de características.
-2. Elegir un linaje y aplicar su +1 a característica.
-3. Recibir los PV iniciales correspondientes a la clase.
-4. Obtener el rasgo de linaje.
-5. Obtener los dos rasgos iniciales de clase.
-6. Elegir un arma permitida para la clase.
-7. Registrar el bonificador del arma y el equipo.
-
-======================================================================
-16. HOJA DE PERSONAJE
+17. HOJA DE PERSONAJE
 ======================================================================
 
 La ficha debe incluir:
@@ -615,27 +662,6 @@ La ficha debe incluir:
 - Arma equipada.
 - Bonificador del arma.
 - Objetos y armaduras.
-
-======================================================================
-17. RECUPERACIÓN
-======================================================================
-
-DESCANSO CORTO
-
-Dura 1 hora.
-
-El personaje tira 3d6 y recupera una cantidad de PV igual al
-resultado más alto de los tres dados.
-
-Al terminar un descanso corto, recupera los usos de sus rasgos
-obtenidos en nivel 1.
-
-DESCANSO LARGO
-
-Dura 4 horas.
-
-El personaje recupera todos sus PV y todos los usos de sus rasgos,
-sin importar el nivel en que los obtuvo.
 
 ======================================================================
 18. REFERENCIA RÁPIDA DE CLASES
@@ -662,7 +688,7 @@ Hombres oso: Fuerza brutal. +1 Vigor. Iniciativa 2.
 Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
 
 ======================================================================
-20. PUNTOS QUE REQUIEREN REVISIÓN
+20. PUNTOS PENDIENTES DE REVISIÓN
 ======================================================================
 
 1. Maestría con el arco entrega +1 al ataque y debe contrastarse con
@@ -672,9 +698,8 @@ Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
 6. Falta asignar los niveles concretos de los dos rasgos posteriores.
 8. Falta cerrar restricciones y bonificadores de armas.
 
-
 ======================================================================
-21. PRINCIPIOS DE REFERENCIA
+21. RESUMEN DE REGLAS
 ======================================================================
 
 - La dificultad general es 15.
@@ -718,3 +743,4 @@ Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
 - Los efectos nuevos deben definirse antes de incorporarlos.
 
 FIN DEL DOCUMENTO
+
