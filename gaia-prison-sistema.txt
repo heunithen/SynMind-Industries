@@ -455,6 +455,23 @@ durante el conflicto.
 11. PROGRESIÓN DE NIVELES
 ======================================================================
 
+EXPERIENCIA
+
+Los monstruos entregan experiencia según su categoría:
+- Monstruo fácil: 1 XP.
+- Monstruo medio: 2 XP.
+- Monstruo MVP: 3 XP.
+
+XP necesarios para subir de nivel:
+- Nivel 1 a nivel 2: 5 XP.
+- Nivel 2 a nivel 3: 7 XP.
+- Nivel 3 a nivel 4: 9 XP.
+- Nivel 4 a nivel 5: 11 XP.
+
+La progresión requiere 32 XP en total para alcanzar el nivel 5.
+Estos valores quedan como propuesta provisional.
+
+
 El personaje tiene cinco niveles y acumula como máximo cinco rasgos.
 
 - 1 rasgo de linaje.
@@ -672,6 +689,9 @@ Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
   fuera del combate.
 - Los personajes tienen PV iniciales según su clase y aumentan sus
   PV máximos al subir de nivel.
+- Los monstruos fáciles entregan 1 XP, los medios 2 XP y los MVP 3 XP.
+- La progresión provisional requiere 5, 7, 9 y 11 XP para alcanzar
+  los niveles 2, 3, 4 y 5, respectivamente.
 - Cada personaje comienza con 4 recuerdos. Al morir pierde 1 recuerdo
   y la experiencia acumulada desde que alcanzó su nivel actual.
 - Al perder sus 4 recuerdos, se convierte en un NPC.
