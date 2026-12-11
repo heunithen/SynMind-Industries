@@ -197,11 +197,11 @@ Vigor +3 y arco +3:
 8. ENEMIGOS Y CONFLICTOS
 ======================================================================
 
-Los enemigos tienen dos valores principales.
+Los monstruos tienen dos valores principales.
 
-SEGMENTOS
-Representan su resistencia. Cada punto de daño elimina un PV.
-Cuando llegan a cero, el enemigo es derrotado.
+PUNTOS DE VIDA (PV)
+Representan la resistencia del monstruo. El daño recibido reduce sus
+PV. Cuando llegan a cero, el monstruo es derrotado.
 
 RIESGO
 Representa el daño que el enemigo puede provocar a los personajes.
