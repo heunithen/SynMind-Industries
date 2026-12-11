@@ -580,24 +580,21 @@ MERCADER
 Especialidad: comercio, negociación y recursos.
 PV: 8.
 
-PREPARADO PARA TODO (SOPORTE, NIVEL 1)
-Una vez por aventura, puedes declarar que llevas un objeto común y
-razonable para la situación, que un mercader pudiera transportar.
+MAMMONITE (ATAQUE, NIVEL 1)
+Realizas un ataque cuerpo a cuerpo y puedes gastar monedas para
+aumentar su daño. Por cada moneda gastada, infliges 1 PV adicional,
+hasta un máximo de 3 PV adicionales.
 
-GOLPE OPORTUNISTA (ATAQUE, NIVEL 1)
-Cuando atacas a un enemigo que ya ha perdido al menos un PV
-durante el conflicto, infliges 1 PV adicional si obtienes
-20 o más.
+CART REVOLUTION (ATAQUE, NIVEL 1)
+Golpeas a todos los enemigos que se encuentren en casillas
+adyacentes a ti, incluidas las diagonales. Cada enemigo alcanzado
+recibe 1 PV adicional de daño.
 
-NEGOCIADOR
-Cuando negocias una compra o intercambio, puedes conseguir
-condiciones favorables sin tirada si la petición es razonable y
-existe margen para negociar.
+ITEM APPRAISAL
+Puedes identificar objetos desconocidos.
 
-INVENTARIO ÚTIL
-Una vez por conflicto, puedes utilizar un objeto común de tu
-inventario para resolver una situación inmediata, siempre que su uso
-sea coherente con el objeto.
+NEGOCIAR
+Compras objetos un 20 % más baratos y vendes objetos un 20 % más caros.
 
 ------------------------------
 LADRÓN
