@@ -16,7 +16,7 @@ ventajas mecánicas concretas.
 Principios:
 - Reglas sencillas y fáciles de consultar.
 - Personajes diferenciados por clase y linaje.
-- Combates basados en ataques, Segmentos y Riesgo.
+- Combates basados en ataques, PV y Riesgo.
 - Rasgos que modifican las capacidades de los personajes.
 - Sin clase de armadura.
 - Movimiento táctico en cuadrícula: hasta 5 cuadros por acción de movimiento.
@@ -103,7 +103,7 @@ escalar, escapar, forzar puertas o negociar bajo presión.
 5. PUNTOS DE VIDA
 ======================================================================
 
-Los PV representan la resistencia del personaje.
+Los PV representan la resistencia de los personajes y los monstruos.
 
 Espadachín: 10 PV.
 Mago: 6 PV.
@@ -172,20 +172,20 @@ Menos de 15:
 Fallo.
 
 15 a 19:
-El enemigo pierde 1 Segmento.
+El objetivo pierde 1 PV.
 
 20 o más:
-El enemigo pierde 2 Segmentos.
+El objetivo pierde 2 PV.
 
 20 natural:
-El enemigo pierde 3 Segmentos.
+El objetivo pierde 3 PV.
 
 REGLAS ESPECIALES
 - El 1 natural siempre falla.
 - El 1 natural provoca que el personaje reciba el doble del Riesgo
   actual.
 - El 20 natural siempre acierta e inflige 3 puntos de daño en
-  Segmentos.
+  PV.
 
 El bonificador del arma se suma a la tirada de ataque, no al daño.
 
@@ -200,7 +200,7 @@ Vigor +3 y arco +3:
 Los enemigos tienen dos valores principales.
 
 SEGMENTOS
-Representan su resistencia. Cada punto de daño elimina un Segmento.
+Representan su resistencia. Cada punto de daño elimina un PV.
 Cuando llegan a cero, el enemigo es derrotado.
 
 RIESGO
@@ -255,7 +255,7 @@ daño en su lugar.
 
 GOLPE CONTUNDENTE (ATAQUE, NIVEL 1)
 Cuando obtienes 20 o más en un ataque cuerpo a cuerpo, infliges
-1 Segmento adicional de daño.
+1 PV adicional de daño.
 
 CONTRAATAQUE
 Una vez por ronda, cuando un enemigo te inflige daño, puedes realizar
@@ -283,7 +283,7 @@ daño arcano según el resultado de la tirada.
 
 EXPLOSIÓN ELEMENTAL
 Cuando obtienes un 20 natural en un ataque mágico, puedes repartir
-los 3 Segmentos de daño entre el objetivo y otro enemigo presente.
+los 3 PV de daño entre el objetivo y otro enemigo presente.
 
 CONCENTRACIÓN MÁGICA
 Una vez por conflicto, puedes repetir una tirada de ataque mágico
@@ -304,7 +304,7 @@ de detectarlos.
 
 DISPARO PRECISO (ATAQUE, NIVEL 1)
 Cuando obtienes 20 o más con un ataque a distancia, infliges
-1 Segmento adicional de daño.
+1 PV adicional de daño.
 
 DISPARO PERFORANTE
 Cuando aciertas un ataque a distancia, puedes hacer que el daño
@@ -313,7 +313,7 @@ enemigo recibe 1 punto de daño.
 
 PUNTO DÉBIL
 Una vez por conflicto, estudias a un enemigo antes de atacarlo.
-Tu siguiente ataque contra él inflige 1 Segmento adicional si aciertas.
+Tu siguiente ataque contra él inflige 1 PV adicional si aciertas.
 
 ------------------------------
 MERCADER
@@ -327,8 +327,8 @@ Una vez por aventura, puedes declarar que llevas un objeto común y
 razonable para la situación, que un mercader pudiera transportar.
 
 GOLPE OPORTUNISTA (ATAQUE, NIVEL 1)
-Cuando atacas a un enemigo que ya ha perdido al menos un Segmento
-durante el conflicto, infliges 1 Segmento adicional si obtienes
+Cuando atacas a un enemigo que ya ha perdido al menos un PV
+durante el conflicto, infliges 1 PV adicional si obtienes
 20 o más.
 
 NEGOCIADOR
@@ -355,7 +355,7 @@ un obstáculo real que pueda descubrirte.
 
 ATAQUE FURTIVO (ATAQUE, NIVEL 1)
 Cuando atacas a un enemigo que no te ha detectado o está distraído,
-infliges 1 Segmento adicional si aciertas.
+infliges 1 PV adicional si aciertas.
 
 MANOS RÁPIDAS
 Puedes manipular objetos pequeños, robar o esconder elementos sin
@@ -383,7 +383,7 @@ infliges daño al enemigo mediante energía divina.
 
 BENDICIÓN
 Una vez por conflicto, bendices a un aliado. Su siguiente ataque que
-acierte inflige 1 Segmento adicional.
+acierte inflige 1 PV adicional.
 
 PURIFICACIÓN
 Una vez por aventura, puedes eliminar un efecto negativo mágico o
@@ -419,7 +419,7 @@ Puedes respirar bajo el agua y desplazarte nadando con facilidad.
 
 HOMBRES OSO — FUERZA BRUTAL
 Cuando obtienes un resultado de 15 a 19 en un ataque cuerpo a cuerpo,
-infliges 2 Segmentos en lugar de 1.
+infliges 2 PV en lugar de 1.
 
 HOMBRES LOBO — CAZADOR DE MANADA
 Obtienes +1 al ataque cuando un aliado ya ha atacado al mismo enemigo
@@ -599,7 +599,7 @@ Hombres lobo: Cazador de manada.
    la regla de que los rasgos no entregan bonificadores generales.
 2. Último bastión necesita concretar el umbral de PV y la reducción.
 3. Proyectil arcano y Castigo divino necesitan concretar su daño.
-4. Disparo perforante hace 1 Segmento de daño al segundo objetivo.
+4. Disparo perforante hace 1 PV de daño al segundo objetivo.
 5. El Riesgo de los conflictos necesita una regla definitiva de
    escalamiento y distribución del daño automático.
 6. Falta asignar los niveles concretos de los dos rasgos posteriores.
@@ -620,10 +620,10 @@ Hombres lobo: Cazador de manada.
 - El enganche y el daño de reacción regulan la salida del alcance enemigo.
 - Los rasgos y objetos no entregan bonificadores generales a las
   tiradas.
-- Los enemigos tienen Segmentos y Riesgo.
-- El daño de los ataques se mide quitando Segmentos.
+- Los monstruos tienen PV y Riesgo.
+- El daño de los ataques reduce los PV del objetivo.
 - Los personajes tienen PV según su clase.
-- Un 20 natural causa 3 puntos de daño en Segmentos durante un
+- Un 20 natural causa 3 puntos de daño en PV durante un
   conflicto.
 - Un 1 natural duplica el daño del Riesgo.
 - Cada personaje acumula como máximo cinco rasgos.
