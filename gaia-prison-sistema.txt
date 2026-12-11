@@ -471,6 +471,132 @@ No existe una regla universal de efectos para todos los monstruos.
 
 Cada monstruo tiene una sola habilidad automática.
 
+EJEMPLOS DE MONSTRUOS
+
+Los siguientes perfiles son ejemplos provisionales para mostrar cómo
+se construyen los monstruos. Utilizan las respuestas a las tiradas de
+ataque, el daño de reacción y la habilidad automática descritos en
+esta sección.
+
+MONSTRUOS FÁCILES — 1 XP
+
+LOBO DE CENIZA
+PV: 4.
+Tipo de combate: cuerpo a cuerpo.
+- 1 natural: mordida que causa 2 PV de daño.
+- 2 a 10: mordida que causa 1 PV de daño.
+- 11 a 14: falla; retrocede 2 cuadros sin desengancharse.
+- Daño de reacción: 1 PV.
+- Habilidad automática: si termina una ronda sin recibir daño, aúlla
+  y obtiene +1 a su siguiente respuesta de ataque.
+
+SAQUEADOR GOBLIN
+PV: 4.
+Tipo de combate: cuerpo a cuerpo.
+- 1 natural: ataque sorpresa que causa 2 PV de daño y después se
+  mueve 2 cuadros.
+- 2 a 10: ataque con daga que causa 1 PV de daño.
+- 11 a 14: falla; roba un objeto pequeño que esté a su alcance o se
+  mueve 3 cuadros.
+- Daño de reacción: 1 PV.
+- Habilidad automática: si termina una ronda sin recibir daño, se
+  esconde y obtiene ventaja en su siguiente respuesta de ataque.
+
+ESPORADOR
+PV: 5.
+Tipo de combate: a distancia.
+Alcance: 4 cuadros.
+- 1 natural: nube de esporas que causa 2 PV de daño a los personajes
+  adyacentes.
+- 2 a 10: espora tóxica que causa 1 PV de daño a un objetivo dentro
+  del alcance.
+- 11 a 14: falla; libera una nube que dificulta la visión a su
+  alrededor.
+- Daño de reacción: 1 PV por contacto con sus esporas.
+- Habilidad automática: si termina una ronda sin recibir daño,
+  recupera 1 PV.
+
+MONSTRUOS MEDIOS — 2 XP
+
+GUARDIÁN DE CORTEZA
+PV: 8.
+Tipo de combate: cuerpo a cuerpo.
+Resistencia: daño mágico.
+- 1 natural: golpe de raíz que causa 3 PV de daño.
+- 2 a 10: golpe de rama que causa 2 PV de daño.
+- 11 a 14: falla; las raíces lo desplazan 2 cuadros sin desengancharse.
+- Daño de reacción: 2 PV.
+- Habilidad automática: si termina una ronda sin recibir daño,
+  recupera 2 PV.
+
+CABALLERO DESCOMPUESTO
+PV: 9.
+Tipo de combate: cuerpo a cuerpo.
+- 1 natural: tajo brutal que causa 3 PV de daño.
+- 2 a 10: golpe de espada que causa 2 PV de daño.
+- 11 a 14: falla; adopta una postura defensiva y reduce en 1 el
+  próximo daño que reciba.
+- Daño de reacción: 2 PV.
+- Habilidad automática: si termina una ronda sin recibir daño,
+  recupera 1 PV y se prepara para atacar.
+
+ESPECTRO ERRANTE
+PV: 7.
+Tipo de combate: a distancia.
+Alcance: 5 cuadros.
+Inmunidad: daño físico.
+- 1 natural: descarga espectral que causa 3 PV de daño mágico.
+- 2 a 10: proyectil espectral que causa 2 PV de daño mágico.
+- 11 a 14: falla; se desplaza 3 cuadros ignorando el enganche.
+- Daño de reacción: 1 PV de daño mágico.
+- Habilidad automática: si termina una ronda sin recibir daño,
+  se vuelve intangible hasta el comienzo de su siguiente turno.
+
+MONSTRUOS MVP — 3 XP
+
+MINOTAURO CARMESÍ
+PV: 15.
+Tipo de combate: cuerpo a cuerpo.
+- 1 natural: embestida que causa 4 PV de daño y desplaza al objetivo
+  2 cuadros.
+- 2 a 10: golpe de hacha que causa 3 PV de daño.
+- 11 a 14: falla; embiste y se desplaza hasta 5 cuadros sin
+  desengancharse.
+- Daño de reacción: 3 PV.
+- Habilidad automática: si termina una ronda sin recibir daño,
+  entra en furia y sus siguientes ataques causan +1 PV de daño.
+
+DRAGÓN DEL VACÍO
+PV: 14.
+Tipo de combate: a distancia.
+Alcance: 8 cuadros.
+Resistencia: daño mágico.
+- 1 natural: aliento del vacío que causa 4 PV de daño mágico a todos
+  los personajes situados en una línea de 5 cuadros.
+- 2 a 10: proyectil de energía que causa 3 PV de daño a un objetivo.
+- 11 a 14: falla; vuela hasta 5 cuadros ignorando el enganche.
+- Daño de reacción: 2 PV con sus garras.
+- Habilidad automática: si termina una ronda sin recibir daño,
+  absorbe energía y obtiene 3 PV temporales.
+
+GÓLEM DEL NÚCLEO
+PV: 18.
+Tipo de combate: cuerpo a cuerpo y área.
+Resistencia: daño físico.
+- 1 natural: descarga del núcleo que causa 4 PV de daño mágico a
+  todos los personajes adyacentes.
+- 2 a 10: golpe sísmico que causa 3 PV de daño a un personaje
+  adyacente.
+- 11 a 14: falla; concentra energía y reduce en 1 el próximo daño
+  que reciba.
+- Daño de reacción: 3 PV.
+- Habilidad automática: si termina una ronda sin recibir daño,
+  libera una onda de energía que causa 2 PV de daño mágico a todos
+  los personajes.
+
+Estos perfiles son ejemplos de referencia y no establecen que todos
+los monstruos deban compartir sus ataques, efectos o capacidades.
+
 ======================================================================
 11. RECUPERACIÓN
 ======================================================================
@@ -880,6 +1006,10 @@ Hombres lobo: Cazador de manada. +1 Presencia. Obtienen +1 al ataque cuando un a
 - Los personajes tienen PV iniciales según su clase y aumentan sus
   PV máximos al subir de nivel.
 - Los monstruos fáciles entregan 1 XP, los medios 2 XP y los MVP 3 XP.
+- El documento incluye nueve perfiles de ejemplo: Lobo de ceniza,
+  Saqueador goblin y Esporador (fáciles); Guardián de corteza,
+  Caballero descompuesto y Espectro errante (medios); Minotauro
+  carmesí, Dragón del vacío y Gólem del núcleo (MVP).
 - La progresión provisional requiere 5, 7, 9 y 11 XP para alcanzar
   los niveles 2, 3, 4 y 5, respectivamente.
 - Cada personaje comienza con 4 recuerdos. Al morir pierde 1 recuerdo
