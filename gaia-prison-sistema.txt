@@ -1,0 +1,596 @@
+GAIA'S PRISON
+SISTEMA DE JUEGO
+Documento de diseño para revisión
+11 de diciembre de 2026
+
+======================================================================
+1. CONCEPTO DEL SISTEMA
+======================================================================
+
+Gaia's Prison es un juego de rol de fantasía de cinco niveles, diseñado
+con un enfoque gamista.
+
+El sistema busca que cada personaje tenga una función reconocible y
+ventajas mecánicas concretas.
+
+Principios:
+- Reglas sencillas y fáciles de consultar.
+- Personajes diferenciados por clase y linaje.
+- Combates basados en ataques, Segmentos y Riesgo.
+- Rasgos que modifican las capacidades de los personajes.
+- Sin clase de armadura.
+- Sin movimiento medido.
+- Sin bonificador de competencia.
+- Sin listas independientes de hechizos.
+- Los rasgos y objetos no entregan bonificadores generales a las tiradas.
+
+======================================================================
+2. CARACTERÍSTICAS
+======================================================================
+
+Todos los personajes tienen tres características:
+
+VIGOR
+Representa fuerza, destreza y constitución.
+
+SABIDURÍA
+Representa inteligencia y conocimiento.
+
+PRESENCIA
+Representa carisma, voluntad e influencia.
+
+CREACIÓN:
+Cada personaje recibe 7 puntos para distribuir entre las tres
+características.
+- Valor mínimo: 0.
+- No se ha establecido un máximo inicial.
+
+Ejemplo:
+Vigor: 3
+Sabiduría: 2
+Presencia: 2
+Total: 7 puntos.
+
+======================================================================
+3. SISTEMA DE TIRADAS
+======================================================================
+
+Tirada básica:
+1d20 + característica
+
+La dificultad general es 15.
+
+Resultado de 15 o más: éxito.
+Resultado inferior a 15: fallo.
+
+Se utiliza la característica correspondiente a la acción:
+- Vigor: levantar, saltar, escalar o realizar una acción física.
+- Sabiduría: investigar, recordar conocimientos o comprender
+  información.
+- Presencia: convencer, negociar o influir en otros personajes.
+
+Los rasgos y objetos no se suman a la tirada como bonificadores
+generales. Sus beneficios funcionan mediante sus propios efectos.
+
+Fuera de los conflictos, los resultados naturales de 1 y 20 no tienen
+excepciones especiales.
+
+======================================================================
+4. RIESGO FUERA DE COMBATE
+======================================================================
+
+Las acciones peligrosas tienen un valor de Riesgo determinado por el
+narrador.
+
+Riesgo bajo: 1.
+Riesgo moderado: 2.
+Riesgo alto: 3.
+
+Procedimiento:
+1. El narrador establece el Riesgo.
+2. El jugador realiza la tirada correspondiente.
+3. Si alcanza 15, tiene éxito.
+4. Si no alcanza 15, falla y recibe daño igual al Riesgo.
+
+Ejemplo:
+Un personaje intenta escalar una pared peligrosa con Riesgo 2. Si
+falla, pierde 2 PV.
+
+Se utiliza en situaciones como investigar lugares peligrosos,
+escalar, escapar, forzar puertas o negociar bajo presión.
+
+======================================================================
+5. PUNTOS DE VIDA
+======================================================================
+
+Los PV representan la resistencia del personaje.
+
+Espadachín: 10 PV.
+Mago: 6 PV.
+Arquero: 6 PV.
+Mercader: 8 PV.
+Ladrón: 8 PV.
+Acólito: 6 PV.
+
+Cuando un personaje llega a 0 PV, muere.
+
+La curación se realiza mediante los rasgos u objetos que permitan
+recuperar PV.
+
+======================================================================
+6. SISTEMA DE COMBATE
+======================================================================
+
+Tirada de ataque:
+1d20 + característica + bonificador del arma
+
+CARACTERÍSTICA SEGÚN EL ATAQUE
+
+Cuerpo a cuerpo: Vigor.
+A distancia: Vigor.
+Magia arcana ofensiva: Sabiduría.
+Magia sagrada: Presencia.
+
+RESULTADOS
+
+Menos de 15:
+Fallo.
+
+15 a 19:
+El enemigo pierde 1 Segmento.
+
+20 o más:
+El enemigo pierde 2 Segmentos.
+
+20 natural:
+El enemigo pierde 3 Segmentos.
+
+REGLAS ESPECIALES
+- El 1 natural siempre falla.
+- El 1 natural provoca que el personaje reciba el doble del Riesgo
+  actual.
+- El 20 natural siempre acierta e inflige 3 puntos de daño en
+  Segmentos.
+
+El bonificador del arma se suma a la tirada de ataque, no al daño.
+
+Ejemplo:
+Vigor +3 y arco +3:
+1d20 + 6.
+
+======================================================================
+7. ENEMIGOS Y CONFLICTOS
+======================================================================
+
+Los enemigos tienen dos valores principales.
+
+SEGMENTOS
+Representan su resistencia. Cada punto de daño elimina un Segmento.
+Cuando llegan a cero, el enemigo es derrotado.
+
+RIESGO
+Representa el daño que el enemigo puede provocar a los personajes.
+Su valor inicial puede ser 1, 2 o 3.
+
+EVOLUCIÓN DEL RIESGO
+
+Primera ronda:
+Se utiliza el Riesgo inicial.
+
+Segunda ronda:
+El Riesgo aumenta al finalizar la primera ronda.
+
+Tercera ronda:
+El Riesgo vuelve a aumentar al finalizar la segunda ronda.
+
+Desde la tercera ronda:
+El conflicto provoca daño automático equivalente al Riesgo actual
+al comienzo de cada ronda.
+
+El daño automático se suma al daño recibido por los fallos de los
+personajes.
+
+También se ha considerado sustituir el aumento progresivo del Riesgo
+por habilidades de enemigos que se activen al final de las rondas.
+La distribución del daño automático entre personajes no tiene una
+regla establecida.
+
+======================================================================
+8. CLASES
+======================================================================
+
+Cada clase tiene cuatro rasgos:
+- Dos rasgos iniciales en nivel 1.
+- Dos rasgos adicionales entre los niveles 2 y 5.
+
+El primer rasgo de nivel 1 es de soporte y el segundo se centra en
+ataque o daño.
+
+------------------------------
+ESPADACHÍN
+------------------------------
+
+Especialidad: combate cuerpo a cuerpo y protección.
+PV: 10.
+Característica de ataque: Vigor.
+
+GUARDIA PROTECTORA (SOPORTE, NIVEL 1)
+Una vez por ronda, cuando un aliado recibe daño, puedes recibir ese
+daño en su lugar.
+
+GOLPE CONTUNDENTE (ATAQUE, NIVEL 1)
+Cuando obtienes 20 o más en un ataque cuerpo a cuerpo, infliges
+1 Segmento adicional de daño.
+
+CONTRAATAQUE
+Una vez por ronda, cuando un enemigo te inflige daño, puedes realizar
+inmediatamente un ataque contra él.
+
+ÚLTIMO BASTIÓN
+Cuando tienes pocos PV, reduces el daño recibido. La cantidad exacta
+de PV que activa el efecto y la reducción deben definirse.
+
+------------------------------
+MAGO
+------------------------------
+
+Especialidad: magia arcana y daño mágico.
+PV: 6.
+Característica de ataque: Sabiduría.
+
+BARRERA ARCANA (SOPORTE, NIVEL 1)
+Una vez por conflicto, proteges a un aliado. El siguiente daño que
+reciba se reduce en 2 puntos.
+
+PROYECTIL ARCANO (ATAQUE, NIVEL 1)
+Realizas un ataque mágico utilizando Sabiduría. Si aciertas, infliges
+daño arcano según el resultado de la tirada.
+
+EXPLOSIÓN ELEMENTAL
+Cuando obtienes un 20 natural en un ataque mágico, puedes repartir
+los 3 Segmentos de daño entre el objetivo y otro enemigo presente.
+
+CONCENTRACIÓN MÁGICA
+Una vez por conflicto, puedes repetir una tirada de ataque mágico
+fallida. Debes conservar el segundo resultado.
+
+------------------------------
+ARQUERO
+------------------------------
+
+Especialidad: ataques a distancia y eliminación de objetivos.
+PV: 6.
+Característica de ataque: Vigor.
+
+OJO DE EXPLORADOR (SOPORTE, NIVEL 1)
+Puedes identificar enemigos ocultos, trampas y peligros a distancia
+antes de que el grupo se exponga a ellos, cuando exista la posibilidad
+de detectarlos.
+
+DISPARO PRECISO (ATAQUE, NIVEL 1)
+Cuando obtienes 20 o más con un ataque a distancia, infliges
+1 Segmento adicional de daño.
+
+DISPARO PERFORANTE
+Cuando aciertas un ataque a distancia, puedes hacer que el daño
+afecte también a otro enemigo situado detrás del objetivo. El segundo
+enemigo recibe 1 punto de daño.
+
+PUNTO DÉBIL
+Una vez por conflicto, estudias a un enemigo antes de atacarlo.
+Tu siguiente ataque contra él inflige 1 Segmento adicional si aciertas.
+
+------------------------------
+MERCADER
+------------------------------
+
+Especialidad: comercio, negociación y recursos.
+PV: 8.
+
+PREPARADO PARA TODO (SOPORTE, NIVEL 1)
+Una vez por aventura, puedes declarar que llevas un objeto común y
+razonable para la situación, que un mercader pudiera transportar.
+
+GOLPE OPORTUNISTA (ATAQUE, NIVEL 1)
+Cuando atacas a un enemigo que ya ha perdido al menos un Segmento
+durante el conflicto, infliges 1 Segmento adicional si obtienes
+20 o más.
+
+NEGOCIADOR
+Cuando negocias una compra o intercambio, puedes conseguir
+condiciones favorables sin tirada si la petición es razonable y
+existe margen para negociar.
+
+INVENTARIO ÚTIL
+Una vez por conflicto, puedes utilizar un objeto común de tu
+inventario para resolver una situación inmediata, siempre que su uso
+sea coherente con el objeto.
+
+------------------------------
+LADRÓN
+------------------------------
+
+Especialidad: sigilo, infiltración y acciones discretas.
+PV: 8.
+
+PASO SILENCIOSO (SOPORTE, NIVEL 1)
+Puedes desplazarte e infiltrarte sin llamar la atención cuando la
+situación lo permita. No necesitas realizar una tirada si no existe
+un obstáculo real que pueda descubrirte.
+
+ATAQUE FURTIVO (ATAQUE, NIVEL 1)
+Cuando atacas a un enemigo que no te ha detectado o está distraído,
+infliges 1 Segmento adicional si aciertas.
+
+MANOS RÁPIDAS
+Puedes manipular objetos pequeños, robar o esconder elementos sin
+que los demás lo adviertan, cuando la situación lo permita.
+
+EVASIÓN
+Una vez por conflicto, puedes evitar completamente el daño de un
+ataque que te haya alcanzado.
+
+------------------------------
+ACÓLITO
+------------------------------
+
+Especialidad: magia sagrada, curación y protección.
+PV: 6.
+Característica mágica: Presencia.
+
+CURACIÓN SAGRADA (SOPORTE, NIVEL 1)
+Una vez por conflicto, restauras 2 PV a un aliado mediante magia
+sagrada.
+
+CASTIGO DIVINO (ATAQUE, NIVEL 1)
+Realizas un ataque sagrado utilizando Presencia. Si aciertas,
+infliges daño al enemigo mediante energía divina.
+
+BENDICIÓN
+Una vez por conflicto, bendices a un aliado. Su siguiente ataque que
+acierte inflige 1 Segmento adicional.
+
+PURIFICACIÓN
+Una vez por aventura, puedes eliminar un efecto negativo mágico o
+sobrenatural que afecte a un personaje.
+
+======================================================================
+9. LINAJES Y RASGOS
+======================================================================
+
+Cada personaje elige un linaje y recibe su rasgo correspondiente.
+Este rasgo cuenta dentro del máximo de cinco rasgos del personaje.
+
+HUMANOS — ADAPTABILIDAD
+Una vez por aventura, puedes repetir una tirada de riesgo fallida.
+Debes conservar el segundo resultado.
+
+ELFOS — MAESTRÍA CON EL ARCO
+Obtienes +1 al ataque cuando utilizas un arco.
+
+ENANOS — CONSTITUCIÓN PÉTREA
+Una vez por conflicto, reduces en 2 puntos el daño recibido.
+
+ELEMENTALES — NATURALEZA ELEMENTAL
+Puedes manifestar pequeñas expresiones de tu elemento, como producir
+una llama pequeña, enfriar una superficie o mover una pequeña
+cantidad de agua.
+
+HOMBRES GATO — REFLEJOS FELINOS
+Una vez por conflicto, puedes evitar el daño de un ataque.
+
+HOMBRES RANA — ADAPTACIÓN ANFIBIA
+Puedes respirar bajo el agua y desplazarte nadando con facilidad.
+
+HOMBRES OSO — FUERZA BRUTAL
+Cuando obtienes un resultado de 15 a 19 en un ataque cuerpo a cuerpo,
+infliges 2 Segmentos en lugar de 1.
+
+HOMBRES LOBO — CAZADOR DE MANADA
+Obtienes +1 al ataque cuando un aliado ya ha atacado al mismo enemigo
+durante el conflicto.
+
+======================================================================
+10. PROGRESIÓN DE NIVELES
+======================================================================
+
+El personaje tiene cinco niveles y acumula como máximo cinco rasgos.
+
+- 1 rasgo de linaje.
+- 4 rasgos de clase.
+- 2 rasgos de clase en nivel 1.
+- 2 rasgos de clase en niveles posteriores.
+
+Los dos rasgos iniciales de clase son:
+- Un rasgo de soporte.
+- Un rasgo de ataque o daño.
+
+Los dos rasgos posteriores pueden cumplir cualquier función.
+
+Los niveles que no entregan un rasgo permiten aumentar una
+característica.
+
+De los niveles 2 a 5, dos niveles entregan los dos rasgos restantes
+de clase y los otros dos permiten aumentar una característica.
+
+======================================================================
+11. ARMAS
+======================================================================
+
+LISTA DE ARMAS
+
+Espada: cuerpo a cuerpo.
+Hacha: cuerpo a cuerpo.
+Martillo: cuerpo a cuerpo.
+Lanza: cuerpo a cuerpo.
+Daga: cuerpo a cuerpo.
+Arco: a distancia.
+Ballesta: a distancia.
+Bastón: cuerpo a cuerpo.
+
+Las armas pueden tener bonificadores que se suman a la tirada de
+ataque.
+
+RESTRICCIONES POR CLASE PROPUESTAS
+
+Espada: Espadachín, Ladrón.
+Hacha: Espadachín.
+Martillo: Espadachín, Acólito.
+Lanza: Espadachín, Arquero.
+Daga: todas las clases.
+Arco: Arquero, Ladrón.
+Ballesta: Arquero, Mercader.
+Bastón: Mago, Acólito.
+
+BONIFICADORES DE ARMAS PROPUESTOS
+
+Espada: +1.
+Hacha: +2.
+Martillo: +2.
+Lanza: +1.
+Daga: +1.
+Arco: +2.
+Ballesta: +2.
+Bastón: +1.
+
+======================================================================
+12. MAGIA
+======================================================================
+
+La magia no tiene un sistema independiente de hechizos. Las
+capacidades mágicas se expresan mediante rasgos.
+
+Mago:
+Magia arcana ofensiva, utiliza Sabiduría.
+
+Acólito:
+Magia sagrada y curativa, utiliza Presencia.
+
+El daño mágico se resuelve mediante las mismas reglas de ataque que
+el resto de las clases.
+
+La curación se determina por el rasgo que la permite.
+
+======================================================================
+13. OBJETOS Y EQUIPO
+======================================================================
+
+Los objetos proporcionan beneficios específicos. No añaden
+automáticamente bonificadores a las tiradas.
+
+El equipo y las armaduras deben expresar sus efectos mediante
+beneficios propios.
+
+No hay una tabla general definida para armaduras, objetos
+consumibles, herramientas o equipamiento especial.
+
+======================================================================
+14. CREACIÓN DE PERSONAJE
+======================================================================
+
+1. Elegir una clase.
+2. Elegir un linaje.
+3. Distribuir 7 puntos entre las tres características.
+4. Recibir los PV correspondientes a la clase.
+5. Obtener el rasgo de linaje.
+6. Obtener los dos rasgos iniciales de clase.
+7. Elegir un arma permitida para la clase.
+8. Registrar el bonificador del arma y el equipo.
+
+======================================================================
+15. HOJA DE PERSONAJE
+======================================================================
+
+La ficha debe incluir:
+
+- Nombre del personaje.
+- Linaje.
+- Clase.
+- Nivel (1 a 5).
+- Vigor.
+- Sabiduría.
+- Presencia.
+- PV actuales y máximos.
+- Rasgo de linaje.
+- Hasta cuatro rasgos de clase.
+- Arma equipada.
+- Bonificador del arma.
+- Objetos y armaduras.
+
+======================================================================
+16. RECUPERACIÓN
+======================================================================
+
+La curación puede realizarse mediante rasgos y objetos que permitan
+recuperar PV.
+
+El rasgo Curación sagrada del Acólito recupera 2 PV una vez por
+conflicto.
+
+No hay una lista independiente de hechizos curativos.
+
+Las reglas generales de descanso y recuperación de PV todavía no
+están definidas.
+
+======================================================================
+17. REFERENCIA RÁPIDA DE CLASES
+======================================================================
+
+Espadachín: 10 PV. Combate cuerpo a cuerpo. Vigor.
+Mago: 6 PV. Magia arcana. Sabiduría.
+Arquero: 6 PV. Ataques a distancia. Vigor.
+Mercader: 8 PV. Comercio y recursos.
+Ladrón: 8 PV. Sigilo e infiltración.
+Acólito: 6 PV. Magia sagrada y curación. Presencia.
+
+======================================================================
+18. REFERENCIA RÁPIDA DE LINAJES
+======================================================================
+
+Humanos: Adaptabilidad.
+Elfos: Maestría con el arco.
+Enanos: Constitución pétrea.
+Elementales: Naturaleza elemental.
+Hombres gato: Reflejos felinos.
+Hombres rana: Adaptación anfibia.
+Hombres oso: Fuerza brutal.
+Hombres lobo: Cazador de manada.
+
+======================================================================
+19. PUNTOS QUE REQUIEREN REVISIÓN
+======================================================================
+
+1. Maestría con el arco entrega +1 al ataque y debe contrastarse con
+   la regla de que los rasgos no entregan bonificadores generales.
+2. Último bastión necesita concretar el umbral de PV y la reducción.
+3. Proyectil arcano y Castigo divino necesitan concretar su daño.
+4. Disparo perforante hace 1 Segmento de daño al segundo objetivo.
+5. El Riesgo de los conflictos necesita una regla definitiva de
+   escalamiento y distribución del daño automático.
+6. Falta asignar los niveles concretos de los dos rasgos posteriores.
+7. Falta establecer el máximo de características y cuánto aumentan
+   al subir de nivel.
+8. Falta cerrar restricciones y bonificadores de armas.
+9. Faltan las reglas de descanso y recuperación general de PV.
+
+======================================================================
+20. PRINCIPIOS DE REFERENCIA
+======================================================================
+
+- La dificultad general es 15.
+- Las tiradas utilizan 1d20 más una característica.
+- Los ataques pueden sumar el bonificador del arma.
+- Los rasgos y objetos no entregan bonificadores generales a las
+  tiradas.
+- Los enemigos tienen Segmentos y Riesgo.
+- El daño de los ataques se mide quitando Segmentos.
+- Los personajes tienen PV según su clase.
+- Un 20 natural causa 3 puntos de daño en Segmentos durante un
+  conflicto.
+- Un 1 natural duplica el daño del Riesgo.
+- Cada personaje acumula como máximo cinco rasgos.
+- La magia forma parte de los rasgos de clase.
+- Los rasgos pueden aumentar el daño sin crear una mecánica nueva.
+- Los efectos nuevos deben definirse antes de incorporarlos.
+
+FIN DEL DOCUMENTO
