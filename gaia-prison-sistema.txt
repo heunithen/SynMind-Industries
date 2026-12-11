@@ -232,32 +232,16 @@ PUNTOS DE VIDA (PV)
 Representan la resistencia del monstruo. El daño recibido reduce sus
 PV. Cuando llegan a cero, el monstruo es derrotado.
 
-RIESGO
-Representa el daño que el enemigo puede provocar a los personajes.
-Su valor inicial puede ser 1, 2 o 3.
+HABILIDAD AUTOMÁTICA
 
-EVOLUCIÓN DEL RIESGO
+Cada monstruo tiene una única habilidad automática propia, descrita
+en su perfil.
 
-Primera ronda:
-Se utiliza el Riesgo inicial.
+Si el monstruo termina una ronda sin haber recibido daño, activa esa
+habilidad y realiza su efecto. La habilidad puede causar daño,
+recuperar PV o producir otro efecto.
 
-Segunda ronda:
-El Riesgo aumenta al finalizar la primera ronda.
-
-Tercera ronda:
-El Riesgo vuelve a aumentar al finalizar la segunda ronda.
-
-Desde la tercera ronda:
-El conflicto provoca daño automático equivalente al Riesgo actual
-al comienzo de cada ronda.
-
-El daño automático se suma al daño recibido por los fallos de los
-personajes.
-
-También se ha considerado sustituir el aumento progresivo del Riesgo
-por habilidades de enemigos que se activen al final de las rondas.
-La distribución del daño automático entre personajes no tiene una
-regla establecida.
+Cada monstruo tiene una sola habilidad automática.
 
 ======================================================================
 9. CLASES
