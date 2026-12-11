@@ -150,18 +150,19 @@ La progresión requiere 32 XP en total para alcanzar el nivel 5.
 Estos valores quedan como propuesta provisional.
 
 
-El personaje tiene cinco niveles y acumula como máximo cinco rasgos.
+El personaje tiene cinco niveles. Normalmente acumula un rasgo de linaje y cuatro rasgos de clase. El Mago tiene cinco rasgos de clase por ahora.
 
 - 1 rasgo de linaje.
-- 4 rasgos de clase.
+- 4 rasgos de clase para las clases restantes.
+- 5 rasgos de clase para el Mago.
 - 2 rasgos de clase en nivel 1.
-- 2 rasgos de clase en niveles posteriores.
+- Los rasgos restantes se obtienen en niveles posteriores.
 
 Los dos rasgos iniciales de clase son:
 - Un rasgo de soporte.
 - Un rasgo de ataque o daño.
 
-Los dos rasgos posteriores pueden cumplir cualquier función.
+Los rasgos posteriores pueden cumplir cualquier función.
 
 PROGRESIÓN DE CARACTERÍSTICAS Y PV
 
@@ -478,9 +479,9 @@ La curación se determina por el rasgo que la permite.
 15. CLASES
 ======================================================================
 
-Cada clase tiene cuatro rasgos:
+Cada clase tiene cuatro rasgos, excepto el Mago, que tiene cinco por ahora.
 - Dos rasgos iniciales en nivel 1.
-- Dos rasgos adicionales entre los niveles 2 y 5.
+- Los rasgos restantes se obtienen entre los niveles 2 y 5.
 
 El primer rasgo de nivel 1 es de soporte y el segundo se centra en
 ataque o daño.
@@ -523,22 +524,31 @@ Especialidad: magia arcana y daño mágico.
 PV: 6.
 Característica de ataque: Sabiduría.
 
-BARRERA ARCANA (SOPORTE, NIVEL 1)
-Una vez por conflicto, proteges a un aliado. El siguiente daño que
-reciba se reduce en 2 puntos.
+FIRE WALL (SOPORTE, NIVEL 1)
+Creas una barrera de fuego. Los enemigos que la atraviesen reciben
+2 PV de daño. Si un enemigo queda atrapado y permanece en contacto
+con la barrera hasta su siguiente turno, recibe otros 2 PV de daño.
 
-PROYECTIL ARCANO (ATAQUE, NIVEL 1)
-Realizas un ataque mágico utilizando Sabiduría. Si aciertas, infliges
-el mismo daño que cualquier otro ataque, según el resultado de la
-tirada.
+FIRE BOLT (ATAQUE, NIVEL 1)
+Realizas un ataque mágico de fuego. Si aciertas, el objetivo queda
+afectado por quemaduras y pierde 1 PV adicional al comienzo de su
+siguiente turno.
 
-EXPLOSIÓN ELEMENTAL
-Cuando obtienes un 20 natural en un ataque mágico, puedes repartir
-los 3 PV de daño entre el objetivo y otro enemigo presente.
+COLD BOLT
+Realizas un ataque mágico de hielo. Si aciertas, congelas al enemigo
+hasta el comienzo de su siguiente turno. Mientras esté congelado,
+no puede moverse. Los personajes pueden alejarse de él sin gastar
+una acción para desengancharse ni recibir daño de reacción de su parte.
 
-CONCENTRACIÓN MÁGICA
-Una vez por conflicto, puedes repetir una tirada de ataque mágico
-fallida. Debes conservar el segundo resultado.
+LIGHTNING BOLT
+Realizas un ataque mágico eléctrico. Si aciertas, reduces a la mitad
+el movimiento del monstruo, redondeando hacia abajo, durante su
+siguiente turno.
+
+SIGHT
+Revelas a todos los enemigos que se encuentren a una distancia
+máxima de 2 casillas del mago. El área de detección se desplaza
+junto con él.
 
 ------------------------------
 ARQUERO
@@ -695,7 +705,7 @@ La ficha debe incluir:
 - Presencia.
 - PV actuales y máximos.
 - Rasgo de linaje.
-- Hasta cuatro rasgos de clase.
+- Los rasgos de clase correspondientes a su clase (cuatro; el Mago tiene cinco por ahora).
 - Arma equipada.
 - Bonificador del arma.
 - Objetos y armaduras.
@@ -730,9 +740,8 @@ Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
 
 1. Maestría con el arco entrega +1 al ataque y debe contrastarse con
    la regla de que los rasgos no entregan bonificadores generales.
-2. Último bastión necesita concretar el umbral de PV y la reducción.
 3. Disparo perforante hace 1 PV de daño al segundo objetivo.
-4. Falta asignar los niveles concretos de los dos rasgos posteriores.
+4. Falta asignar los niveles concretos de los rasgos posteriores de cada clase.
 5. Falta cerrar restricciones y bonificadores de armas.
 
 ======================================================================
@@ -779,7 +788,7 @@ Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
 - Un 20 natural causa 3 puntos de daño en PV durante un
   conflicto.
 - El Riesgo se utiliza fuera de combate; no se aplica durante los combates.
-- Cada personaje acumula como máximo cinco rasgos.
+- Cada personaje acumula un rasgo de linaje y cuatro rasgos de clase; el Mago tiene cinco rasgos de clase por ahora.
 - La magia forma parte de los rasgos de clase.
 - Los rasgos pueden aumentar el daño sin crear una mecánica nueva.
 - Los efectos nuevos deben definirse antes de incorporarlos.
