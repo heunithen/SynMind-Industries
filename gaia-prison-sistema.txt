@@ -584,16 +584,22 @@ La ficha debe incluir:
 17. RECUPERACIÓN
 ======================================================================
 
-La curación puede realizarse mediante rasgos y objetos que permitan
-recuperar PV.
+DESCANSO CORTO
 
-El rasgo Curación sagrada del Acólito recupera 2 PV una vez por
-conflicto.
+Dura 1 hora.
 
-No hay una lista independiente de hechizos curativos.
+El personaje tira 3d6 y recupera una cantidad de PV igual al
+resultado más alto de los tres dados.
 
-Las reglas generales de descanso y recuperación de PV todavía no
-están definidas.
+Al terminar un descanso corto, recupera los usos de sus rasgos
+obtenidos en nivel 1.
+
+DESCANSO LARGO
+
+Dura 4 horas.
+
+El personaje recupera todos sus PV y todos los usos de sus rasgos,
+sin importar el nivel en que los obtuvo.
 
 ======================================================================
 18. REFERENCIA RÁPIDA DE CLASES
@@ -629,7 +635,7 @@ Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
 4. Disparo perforante hace 1 PV de daño al segundo objetivo.
 6. Falta asignar los niveles concretos de los dos rasgos posteriores.
 8. Falta cerrar restricciones y bonificadores de armas.
-9. Faltan las reglas de descanso y recuperación general de PV.
+
 
 ======================================================================
 21. PRINCIPIOS DE REFERENCIA
@@ -656,6 +662,10 @@ Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
   características.
 - Cada linaje añade +1 a una característica.
 - Las características no tienen límite máximo.
+- El descanso corto dura 1 hora: se tiran 3d6 y se recupera el resultado
+  más alto en PV; también se recuperan los rasgos de nivel 1.
+- El descanso largo dura 4 horas: se recuperan todos los PV y todos
+  los usos de los rasgos.
 - Un 20 natural causa 3 puntos de daño en PV durante un
   conflicto.
 - El Riesgo se utiliza fuera de combate; no se aplica durante los combates.
