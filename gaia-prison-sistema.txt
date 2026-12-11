@@ -55,6 +55,9 @@ Acólito: Vigor +1, Sabiduría +2, Presencia +3.
 El linaje añade +1 a una característica, según su rasgo de linaje.
 El aumento de los humanos puede asignarse a elección del jugador.
 
+No existe un límite máximo para las características. Pueden seguir
+aumentando durante toda la progresión del personaje.
+
 ======================================================================
 3. SISTEMA DE TIRADAS
 ======================================================================
@@ -488,6 +491,7 @@ Entre los niveles 2 y 5:
   características y +2 PV máximos.
 
 Los aumentos de características se asignan a elección del jugador.
+No existe un límite máximo para ninguna característica.
 
 ======================================================================
 12. ARMAS
@@ -644,7 +648,6 @@ Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
 5. El Riesgo de los conflictos necesita una regla definitiva de
    escalamiento y distribución del daño automático.
 6. Falta asignar los niveles concretos de los dos rasgos posteriores.
-7. Falta establecer si existe un máximo para las características.
 8. Falta cerrar restricciones y bonificadores de armas.
 9. Faltan las reglas de descanso y recuperación general de PV.
 
@@ -669,6 +672,7 @@ Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
 - Cada clase determina la distribución inicial +3, +2 y +1 de sus
   características.
 - Cada linaje añade +1 a una característica.
+- Las características no tienen límite máximo.
 - Un 20 natural causa 3 puntos de daño en PV durante un
   conflicto.
 - Un 1 natural duplica el daño del Riesgo.
