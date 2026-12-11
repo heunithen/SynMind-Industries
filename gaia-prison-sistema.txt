@@ -16,7 +16,7 @@ ventajas mecánicas concretas.
 Principios:
 - Reglas sencillas y fáciles de consultar.
 - Personajes diferenciados por clase y linaje.
-- Combates basados en ataques, PV y Riesgo.
+- Combates basados en ataques, PV, Riesgo e Iniciativa por linaje.
 - Rasgos que modifican las capacidades de los personajes.
 - Sin clase de armadura.
 - Movimiento táctico en cuadrícula: hasta 5 cuadros por acción de movimiento.
@@ -155,6 +155,24 @@ desenganche y sin recibir daño de reacción.
 ======================================================================
 7. SISTEMA DE COMBATE
 ======================================================================
+
+INICIATIVA
+
+La Iniciativa determina el orden de actuación al comenzar un combate
+y depende del linaje del personaje. Cuanto mayor sea el valor, antes
+actúa.
+
+Hombres gato: 5.
+Elfos: 4.
+Hombres lobo: 4.
+Hombres rana: 3.
+Humanos: 3.
+Hombres oso: 2.
+Enanos: 2.
+Elementales: 2.
+
+Los personajes actúan de mayor a menor Iniciativa. Los empates se
+resuelven mediante una tirada de desempate.
 
 Tirada de ataque:
 1d20 + característica + bonificador del arma
@@ -395,6 +413,7 @@ sobrenatural que afecte a un personaje.
 
 Cada personaje elige un linaje y recibe su rasgo correspondiente.
 Este rasgo cuenta dentro del máximo de cinco rasgos del personaje.
+El linaje también determina la Iniciativa del personaje.
 
 HUMANOS — ADAPTABILIDAD
 Una vez por aventura, puedes repetir una tirada de riesgo fallida.
@@ -582,14 +601,14 @@ Acólito: 6 PV. Magia sagrada y curación. Presencia.
 19. REFERENCIA RÁPIDA DE LINAJES
 ======================================================================
 
-Humanos: Adaptabilidad.
-Elfos: Maestría con el arco.
-Enanos: Constitución pétrea.
-Elementales: Naturaleza elemental.
-Hombres gato: Reflejos felinos.
-Hombres rana: Adaptación anfibia.
-Hombres oso: Fuerza brutal.
-Hombres lobo: Cazador de manada.
+Humanos: Adaptabilidad. Iniciativa 3.
+Elfos: Maestría con el arco. Iniciativa 4.
+Enanos: Constitución pétrea. Iniciativa 2.
+Elementales: Naturaleza elemental. Iniciativa 2.
+Hombres gato: Reflejos felinos. Iniciativa 5.
+Hombres rana: Adaptación anfibia. Iniciativa 3.
+Hombres oso: Fuerza brutal. Iniciativa 2.
+Hombres lobo: Cazador de manada. Iniciativa 4.
 
 ======================================================================
 20. PUNTOS QUE REQUIEREN REVISIÓN
@@ -618,6 +637,7 @@ Hombres lobo: Cazador de manada.
 - Cada turno permite dos acciones principales y una acción pequeña.
 - Cada acción de movimiento permite avanzar hasta 5 cuadros.
 - El enganche y el daño de reacción regulan la salida del alcance enemigo.
+- La Iniciativa determina el orden de actuación y depende del linaje.
 - Los rasgos y objetos no entregan bonificadores generales a las
   tiradas.
 - Los monstruos tienen PV y Riesgo.
