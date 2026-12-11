@@ -309,24 +309,50 @@ A distancia: Vigor.
 Magia arcana ofensiva: Sabiduría.
 Magia sagrada: Presencia.
 
-RESULTADOS
+RESULTADOS DE ATAQUE CONTRA MONSTRUOS
 
-Menos de 15:
-Fallo.
+Los resultados de las tiradas de ataque determinan tanto el efecto
+del ataque del personaje como la posible respuesta del monstruo.
+
+1 natural:
+Es un fallo crítico. El monstruo obtiene su mejor respuesta negativa
+prevista para ese resultado.
+
+2 a 10:
+El ataque falla. El monstruo puede ejecutar una respuesta negativa
+de intensidad alta, según las capacidades descritas en su perfil.
+
+11 a 14:
+El ataque falla. El monstruo puede ejecutar una respuesta negativa
+de intensidad menor, según las capacidades descritas en su perfil.
 
 15 a 19:
-El objetivo pierde 1 PV.
+El ataque tiene éxito e inflige el daño base establecido por el
+sistema, más los bonificadores de daño que correspondan.
 
-20 o más:
-El objetivo pierde 2 PV.
+20:
+El ataque tiene éxito e inflige daño mejorado, además de una
+modificación beneficiosa para el personaje, si corresponde.
 
 20 natural:
-El objetivo pierde 3 PV.
+Golpe crítico. Produce el mejor resultado posible para el personaje,
+según las reglas del ataque y los efectos definidos.
+
+Las respuestas negativas del monstruo no tienen que ser siempre
+ataques. Según su perfil, pueden consistir en aprovechar el fallo
+para realizar una acción beneficiosa, como moverse sin desengancharse,
+potenciarse o ejecutar otra capacidad. Si el monstruo puede atacar
+a distancia y tiene un objetivo válido dentro de su alcance, puede
+realizar ese ataque.
+
+El perfil de cada monstruo determina qué respuestas puede ejecutar
+en cada franja de resultados. También puede establecer que un
+resultado simplemente haga fallar el ataque, sin conceder una acción
+al monstruo.
 
 REGLAS ESPECIALES
 - El 1 natural siempre falla.
-- El 20 natural siempre acierta e inflige 3 puntos de daño en
-  PV.
+- El 20 natural siempre acierta y produce un golpe crítico.
 
 TIPOS DE DAÑO
 
@@ -359,11 +385,35 @@ Vigor +3 y arco +3:
 10. ENEMIGOS Y CONFLICTOS
 ======================================================================
 
-Los monstruos tienen dos valores principales.
+DISEÑO DE MONSTRUOS Y RESPUESTAS DE COMBATE
 
-PUNTOS DE VIDA (PV)
-Representan la resistencia del monstruo. El daño recibido reduce sus
-PV. Cuando llegan a cero, el monstruo es derrotado.
+Cada monstruo debe diseñarse con un perfil que indique:
+
+- Puntos de vida (PV).
+- Iniciativa.
+- Respuestas que puede ejecutar ante los resultados de las tiradas
+  de ataque de los personajes: 1 natural, 2 a 10 y 11 a 14.
+- Si puede atacar a distancia, el alcance y las condiciones para
+  hacerlo.
+- Daño de reacción que causa cuando un personaje intenta alejarse
+  sin desengancharse.
+- Una habilidad automática propia.
+
+Las respuestas a las tiradas fallidas se definen individualmente
+para cada monstruo. Pueden causar daño al personaje, potenciar al
+monstruo, permitirle realizar acciones beneficiosas o limitarse a
+hacer fallar el ataque. Por ejemplo, un monstruo puede aprovechar
+el fallo para moverse sin desengancharse. Si puede atacar a distancia
+y tiene un objetivo válido dentro de su alcance, puede hacerlo.
+
+Las respuestas se organizan por intensidad:
+- 1 natural: mejor respuesta negativa del monstruo.
+- 2 a 10: respuesta negativa de intensidad alta.
+- 11 a 14: respuesta negativa de intensidad menor.
+
+No todos los monstruos tienen que responder de la misma manera ni
+ejecutar necesariamente un ataque. Sus respuestas deben respetar
+sus capacidades y estar especificadas en su perfil.
 
 HABILIDAD AUTOMÁTICA
 
@@ -757,8 +807,12 @@ Hombres lobo: Cazador de manada. +1 Presencia. Obtienen +1 al ataque cuando un a
 - La Iniciativa determina el orden de actuación y depende del linaje.
 - Los rasgos y objetos no entregan bonificadores generales a las
   tiradas.
-- Los monstruos tienen PV y una habilidad automática propia; sus
-  efectos especiales se describen individualmente en su perfil.
+- Los monstruos tienen PV, Iniciativa, respuestas propias a los
+  resultados de ataque, daño de reacción, alcance si atacan a distancia
+  y una habilidad automática propia.
+- Ante ataques fallidos, las respuestas del monstruo dependen del
+  resultado: 1 natural, 2–10 o 11–14. Pueden causar daño, potenciarlo,
+  permitir acciones beneficiosas o limitarse a hacer fallar el ataque.
 - Los tipos de daño son físico, mágico y psíquico.
 - Algunos monstruos tienen resistencias o inmunidades indicadas en
   su perfil: la inmunidad anula el daño de ese tipo y la resistencia
