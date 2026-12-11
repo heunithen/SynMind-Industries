@@ -316,6 +316,19 @@ resuelven mediante una tirada de desempate.
 Tirada de ataque:
 1d20 + característica + bonificador del arma
 
+CONCENTRACIÓN Y DEFENSA
+
+Un personaje puede gastar una acción principal en concentrarse. Su
+siguiente ataque se realiza con ventaja.
+
+Un monstruo puede mantenerse en posición defensiva. Mientras esté
+defensivo, los ataques normales de los personajes contra él se
+realizan con desventaja.
+
+La concentración y la posición defensiva se resuelven mediante las
+reglas comunes de ventaja y desventaja. Si ambas afectan a una misma
+tirada, se anulan entre sí.
+
 CARACTERÍSTICA SEGÚN EL ATAQUE
 
 Cuerpo a cuerpo: Vigor.
@@ -829,6 +842,7 @@ Hombres lobo: Cazador de manada. +1 Presencia. Obtienen +1 al ataque cuando un a
 - Ventaja y desventaja no se acumulan y se anulan entre sí.
 - Los ataques pueden sumar el bonificador del arma.
 - Cada turno permite dos acciones principales y una acción pequeña.
+- Un personaje puede gastar una acción principal en concentrarse para obtener ventaja en su siguiente ataque. Un monstruo puede mantenerse en posición defensiva, haciendo que los ataques normales contra él tengan desventaja. Concentración y defensa se anulan según las reglas comunes de ventaja y desventaja.
 - Cada acción de movimiento permite avanzar hasta 5 cuadros; las
   diagonales cuestan lo mismo que los movimientos horizontales y
   verticales.
