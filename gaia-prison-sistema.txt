@@ -107,7 +107,7 @@ Se utiliza en situaciones como investigar lugares peligrosos,
 escalar, escapar, forzar puertas o negociar bajo presión.
 
 ======================================================================
-5. PUNTOS DE VIDA
+5. PUNTOS DE VIDA Y MUERTE
 ======================================================================
 
 Los PV representan la resistencia de los personajes y los monstruos.
@@ -124,6 +124,18 @@ Los PV máximos aumentan con la progresión de niveles, según las
 reglas de progresión.
 
 Cuando un personaje llega a 0 PV, muere.
+
+RECUERDOS Y CONSECUENCIAS DE LA MUERTE
+
+Cada personaje comienza con cuatro recuerdos.
+
+Cuando un personaje muere:
+- Pierde toda la experiencia acumulada desde que alcanzó su nivel
+  actual; conserva el nivel que ya había alcanzado.
+- Pierde uno de sus recuerdos.
+
+Cuando pierde sus cuatro recuerdos, el personaje se convierte en un
+NPC.
 
 La curación se realiza mediante los rasgos u objetos que permitan
 recuperar PV.
@@ -567,6 +579,8 @@ consumibles, herramientas o equipamiento especial.
 La ficha debe incluir:
 
 - Nombre del personaje.
+- Recuerdos restantes (comienza con 4).
+- Experiencia acumulada hacia el siguiente nivel.
 - Linaje.
 - Clase.
 - Nivel (1 a 5).
@@ -658,6 +672,9 @@ Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
   fuera del combate.
 - Los personajes tienen PV iniciales según su clase y aumentan sus
   PV máximos al subir de nivel.
+- Cada personaje comienza con 4 recuerdos. Al morir pierde 1 recuerdo
+  y la experiencia acumulada desde que alcanzó su nivel actual.
+- Al perder sus 4 recuerdos, se convierte en un NPC.
 - Cada clase determina la distribución inicial +3, +2 y +1 de sus
   características.
 - Cada linaje añade +1 a una característica.
