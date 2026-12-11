@@ -506,9 +506,10 @@ Realizas un ataque físico que alcanza a todos los enemigos que ocupen
 una casilla adyacente a la tuya, incluidas las diagonales. Cada enemigo
 alcanzado recibe el daño normal del ataque.
 
-ÚLTIMO BASTIÓN
-Cuando tienes pocos PV, reduces el daño recibido. La cantidad exacta
-de PV que activa el efecto y la reducción deben definirse.
+PROVOKE
+Provocas a un enemigo y lo obligas a concentrar sus ataques en ti
+durante su siguiente turno. Además, el próximo ataque que reciba de
+cualquier personaje le inflige 1 PV adicional.
 
 ------------------------------
 MAGO
