@@ -625,22 +625,22 @@ Especialidad: magia sagrada, curación y protección.
 PV: 6.
 Característica mágica: Presencia.
 
-CURACIÓN SAGRADA (SOPORTE, NIVEL 1)
-Una vez por conflicto, restauras 2 PV a un aliado mediante magia
-sagrada.
+HEAL (SOPORTE, NIVEL 1)
+Tienes 10 PV para recuperar a un personaje que puedas ver. Puedes
+repartir esos 10 PV como quieras.
 
-CASTIGO DIVINO (ATAQUE, NIVEL 1)
-Realizas un ataque sagrado utilizando Presencia. Si aciertas,
-infliges el mismo daño que cualquier otro ataque, según el resultado
-de la tirada.
+BLESSING (SOPORTE, NIVEL 1)
+Aumentas en +1 las tres características de un personaje durante
+10 minutos.
 
-BENDICIÓN
-Una vez por conflicto, bendices a un aliado. Su siguiente ataque que
-acierte inflige 1 PV adicional.
+INCREASE AGI
+Concedes a un compañero o a ti mismo una acción adicional durante
+su próximo turno. Puede utilizarse para atacar o moverse. Lanzar
+Increase AGI cuenta como una acción adicional.
 
-PURIFICACIÓN
-Una vez por aventura, puedes eliminar un efecto negativo mágico o
-sobrenatural que afecte a un personaje.
+TELEPORT
+Puedes teletransportarte a un punto vacío que se encuentre dentro
+de tu rango de visión.
 
 ======================================================================
 16. LINAJES Y RASGOS
