@@ -627,8 +627,6 @@ Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
    la regla de que los rasgos no entregan bonificadores generales.
 2. Último bastión necesita concretar el umbral de PV y la reducción.
 4. Disparo perforante hace 1 PV de daño al segundo objetivo.
-5. El Riesgo de los conflictos necesita una regla definitiva de
-   escalamiento y distribución del daño automático.
 6. Falta asignar los niveles concretos de los dos rasgos posteriores.
 8. Falta cerrar restricciones y bonificadores de armas.
 9. Faltan las reglas de descanso y recuperación general de PV.
@@ -649,6 +647,9 @@ Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
 - Los monstruos tienen PV y Riesgo.
 - El daño de los ataques reduce los PV del objetivo, salvo que un
   rasgo de la criatura indique una modificación.
+- El Riesgo se utiliza fuera del combate: bajo 3, medio 5 y alto 9 PV.
+- La dificultad general de las tiradas es 15, también en acciones
+  fuera del combate.
 - Los personajes tienen PV iniciales según su clase y aumentan sus
   PV máximos al subir de nivel.
 - Cada clase determina la distribución inicial +3, +2 y +1 de sus
