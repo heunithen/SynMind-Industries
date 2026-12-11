@@ -558,23 +558,21 @@ Especialidad: ataques a distancia y eliminación de objetivos.
 PV: 6.
 Característica de ataque: Vigor.
 
-OJO DE EXPLORADOR (SOPORTE, NIVEL 1)
-Puedes identificar enemigos ocultos, trampas y peligros a distancia
-antes de que el grupo se exponga a ellos, cuando exista la posibilidad
-de detectarlos.
+DOUBLE STRAFE (ATAQUE, NIVEL 1)
+Después de ver el resultado de tu tirada de ataque con arco, puedes
+sumar +2 al resultado.
 
-DISPARO PRECISO (ATAQUE, NIVEL 1)
-Cuando obtienes 20 o más con un ataque a distancia, infliges
-1 PV adicional de daño.
+ARROW SHOWER (ATAQUE, NIVEL 1)
+Después de ver el resultado de tu tirada de ataque con arco, puedes
+sumar +2 al resultado. El ataque alcanza un área de 3x3 casillas
+situada hasta a 15 pies de distancia.
 
-DISPARO PERFORANTE
-Cuando aciertas un ataque a distancia, puedes hacer que el daño
-afecte también a otro enemigo situado detrás del objetivo. El segundo
-enemigo recibe 1 punto de daño.
+OWL'S EYE
+Realizas un único disparo con ventaja contra un objetivo que puedas
+ver, sin importar la distancia.
 
-PUNTO DÉBIL
-Una vez por conflicto, estudias a un enemigo antes de atacarlo.
-Tu siguiente ataque contra él inflige 1 PV adicional si aciertas.
+VULTURE'S EYE (PASIVO)
+Aumenta las distancias de alcance de tus ataques con arco.
 
 ------------------------------
 MERCADER
