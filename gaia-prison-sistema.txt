@@ -497,9 +497,9 @@ GUARDIA PROTECTORA (SOPORTE, NIVEL 1)
 Una vez por ronda, cuando un aliado recibe daño, puedes recibir ese
 daño en su lugar.
 
-GOLPE CONTUNDENTE (ATAQUE, NIVEL 1)
-Cuando obtienes 20 o más en un ataque cuerpo a cuerpo, infliges
-1 PV adicional de daño.
+BASH (ATAQUE, NIVEL 1)
+Realizas un ataque físico más potente que uno normal. Si aciertas,
+infliges 1 PV adicional de daño.
 
 CONTRAATAQUE
 Una vez por ronda, cuando un enemigo te inflige daño, puedes realizar
