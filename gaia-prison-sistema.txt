@@ -89,9 +89,9 @@ excepciones especiales.
 Las acciones peligrosas tienen un valor de Riesgo determinado por el
 narrador.
 
-Riesgo bajo: 1.
-Riesgo moderado: 2.
-Riesgo alto: 3.
+Riesgo bajo: 3.
+Riesgo medio: 5.
+Riesgo alto: 9.
 
 Procedimiento:
 1. El narrador establece el Riesgo.
@@ -211,8 +211,6 @@ El objetivo pierde 3 PV.
 
 REGLAS ESPECIALES
 - El 1 natural siempre falla.
-- El 1 natural provoca que el personaje reciba el doble del Riesgo
-  actual.
 - El 20 natural siempre acierta e inflige 3 puntos de daño en
   PV.
 
@@ -659,7 +657,7 @@ Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
 - Las características no tienen límite máximo.
 - Un 20 natural causa 3 puntos de daño en PV durante un
   conflicto.
-- Un 1 natural duplica el daño del Riesgo.
+- El Riesgo se utiliza fuera de combate; no se aplica durante los combates.
 - Cada personaje acumula como máximo cinco rasgos.
 - La magia forma parte de los rasgos de clase.
 - Los rasgos pueden aumentar el daño sin crear una mecánica nueva.
