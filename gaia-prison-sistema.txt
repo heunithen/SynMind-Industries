@@ -511,6 +511,10 @@ Provocas a un enemigo y lo obligas a concentrar sus ataques en ti
 durante su siguiente turno. Además, el próximo ataque que reciba de
 cualquier personaje le inflige 1 PV adicional.
 
+ENDURE
+Obtienes 5 PV temporales durante 10 minutos. Estos PV se consumen
+antes que tus PV normales.
+
 ------------------------------
 MAGO
 ------------------------------
