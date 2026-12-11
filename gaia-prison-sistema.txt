@@ -501,9 +501,10 @@ BASH (ATAQUE, NIVEL 1)
 Realizas un ataque físico más potente que uno normal. Si aciertas,
 infliges 1 PV adicional de daño.
 
-CONTRAATAQUE
-Una vez por ronda, cuando un enemigo te inflige daño, puedes realizar
-inmediatamente un ataque contra él.
+MAGNUM BREAK
+Realizas un ataque físico que alcanza a todos los enemigos que ocupen
+una casilla adyacente a la tuya, incluidas las diagonales. Cada enemigo
+alcanzado recibe el daño normal del ataque.
 
 ÚLTIMO BASTIÓN
 Cuando tienes pocos PV, reduces el daño recibido. La cantidad exacta
