@@ -297,7 +297,8 @@ reciba se reduce en 2 puntos.
 
 PROYECTIL ARCANO (ATAQUE, NIVEL 1)
 Realizas un ataque mágico utilizando Sabiduría. Si aciertas, infliges
-daño arcano según el resultado de la tirada.
+el mismo daño que cualquier otro ataque, según el resultado de la
+tirada.
 
 EXPLOSIÓN ELEMENTAL
 Cuando obtienes un 20 natural en un ataque mágico, puedes repartir
@@ -397,7 +398,8 @@ sagrada.
 
 CASTIGO DIVINO (ATAQUE, NIVEL 1)
 Realizas un ataque sagrado utilizando Presencia. Si aciertas,
-infliges daño al enemigo mediante energía divina.
+infliges el mismo daño que cualquier otro ataque, según el resultado
+de la tirada.
 
 BENDICIÓN
 Una vez por conflicto, bendices a un aliado. Su siguiente ataque que
@@ -521,7 +523,9 @@ Acólito:
 Magia sagrada y curativa, utiliza Presencia.
 
 El daño mágico se resuelve mediante las mismas reglas de ataque que
-el resto de las clases.
+el resto de las clases. Una criatura puede tener rasgos que modifiquen
+el daño que recibe; por ejemplo, una criatura no muerta puede recibir
+más daño de determinados ataques.
 
 La curación se determina por el rasgo que la permite.
 
@@ -617,7 +621,6 @@ Hombres lobo: Cazador de manada. Iniciativa 4.
 1. Maestría con el arco entrega +1 al ataque y debe contrastarse con
    la regla de que los rasgos no entregan bonificadores generales.
 2. Último bastión necesita concretar el umbral de PV y la reducción.
-3. Proyectil arcano y Castigo divino necesitan concretar su daño.
 4. Disparo perforante hace 1 PV de daño al segundo objetivo.
 5. El Riesgo de los conflictos necesita una regla definitiva de
    escalamiento y distribución del daño automático.
@@ -641,7 +644,8 @@ Hombres lobo: Cazador de manada. Iniciativa 4.
 - Los rasgos y objetos no entregan bonificadores generales a las
   tiradas.
 - Los monstruos tienen PV y Riesgo.
-- El daño de los ataques reduce los PV del objetivo.
+- El daño de los ataques reduce los PV del objetivo, salvo que un
+  rasgo de la criatura indique una modificación.
 - Los personajes tienen PV según su clase.
 - Un 20 natural causa 3 puntos de daño en PV durante un
   conflicto.
