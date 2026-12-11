@@ -603,22 +603,19 @@ LADRÓN
 Especialidad: sigilo, infiltración y acciones discretas.
 PV: 8.
 
-PASO SILENCIOSO (SOPORTE, NIVEL 1)
-Puedes desplazarte e infiltrarte sin llamar la atención cuando la
-situación lo permita. No necesitas realizar una tirada si no existe
-un obstáculo real que pueda descubrirte.
+DETOXIFY (SOPORTE, NIVEL 1)
+Eliminas el envenenamiento de un personaje.
 
-ATAQUE FURTIVO (ATAQUE, NIVEL 1)
-Cuando atacas a un enemigo que no te ha detectado o está distraído,
-infliges 1 PV adicional si aciertas.
+DOUBLE ATTACK (ATAQUE, NIVEL 1)
+Cuando atacas con dagas, puedes realizar un segundo ataque.
 
-MANOS RÁPIDAS
-Puedes manipular objetos pequeños, robar o esconder elementos sin
-que los demás lo adviertan, cuando la situación lo permita.
+IMPROVE DODGE
+Cuando una tirada de Riesgo dependa de tus reflejos, reduces su valor
+en 1. El Riesgo puede reducirse hasta 0.
 
-EVASIÓN
-Una vez por conflicto, puedes evitar completamente el daño de un
-ataque que te haya alcanzado.
+BACK SLIDE
+Puedes desengancharte gratuitamente o realizar una acción de
+movimiento gratuita.
 
 ------------------------------
 ACÓLITO
