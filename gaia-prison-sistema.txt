@@ -252,6 +252,12 @@ Cada personaje puede desplazarse hasta 5 cuadros por cada acción de
 movimiento. En una cuadrícula, 5 cuadros representan aproximadamente
 10 metros.
 
+El movimiento diagonal cuesta lo mismo que el movimiento horizontal
+o vertical: cada casilla recorrida cuenta como 1 cuadro.
+
+Las casillas ocupadas por otros combatientes no se pueden atravesar.
+Para pasar al otro lado de un combatiente, hay que rodearlo.
+
 ACCIONES POR TURNO
 
 Cada personaje dispone de dos acciones principales por turno. Puede
@@ -265,13 +271,15 @@ turno.
 
 ENGANCHE Y DESENGANCHE
 
-Cuando un personaje está junto a un enemigo, queda enganchado con él.
-Para alejarse sin recibir daño de reacción, debe gastar una acción en
-desengancharse.
+Cuando un personaje o monstruo está junto a un enemigo, queda
+enganchado con él.
+
+Para abandonar el contacto sin recibir daño de reacción, debe gastar
+una acción en desengancharse. Desengancharse es una acción
+independiente y no incluye movimiento.
 
 Si intenta moverse sin desengancharse, recibe daño de reacción del
-enemigo. Los monstruos también pueden recibir daño de reacción de los
-personajes.
+enemigo. Esta regla se aplica tanto a personajes como a monstruos.
 
 Si otro personaje ya está enganchado con ese mismo enemigo, el
 personaje puede abandonar su alcance sin gastar una acción de
@@ -281,11 +289,17 @@ desenganche y sin recibir daño de reacción.
 9. SISTEMA DE COMBATE
 ======================================================================
 
-INICIATIVA
+ORDEN DE ACTUACIÓN E INICIATIVA
 
-La Iniciativa determina el orden de actuación al comenzar un combate
-y depende del linaje del personaje. Cuanto mayor sea el valor, antes
-actúa.
+Los monstruos siempre actúan primero al comenzar cada ronda.
+
+Después de que hayan actuado todos los monstruos, actúan los
+personajes. La Iniciativa se utiliza únicamente para determinar el
+orden de actuación entre los personajes; no se utiliza para ordenar
+a los monstruos.
+
+La Iniciativa de los personajes depende de su linaje. Cuanto mayor
+sea el valor, antes actúa el personaje.
 
 Hombres gato: 5.
 Elfos: 4.
@@ -390,7 +404,6 @@ DISEÑO DE MONSTRUOS Y RESPUESTAS DE COMBATE
 Cada monstruo debe diseñarse con un perfil que indique:
 
 - Puntos de vida (PV).
-- Iniciativa.
 - Respuestas que puede ejecutar ante los resultados de las tiradas
   de ataque de los personajes: 1 natural, 2 a 10 y 11 a 14.
 - Si puede atacar a distancia, el alcance y las condiciones para
@@ -398,6 +411,20 @@ Cada monstruo debe diseñarse con un perfil que indique:
 - Daño de reacción que causa cuando un personaje intenta alejarse
   sin desengancharse.
 - Una habilidad automática propia.
+
+TURNO DE LOS MONSTRUOS
+
+Los monstruos actúan antes que los personajes en cada ronda. Cada
+monstruo dispone de dos acciones por turno y ambas se utilizan para
+moverse o desengancharse. Los monstruos no realizan ataques durante
+su propio turno.
+
+Los monstruos deben respetar las reglas de movimiento, las casillas
+ocupadas, el enganche y el desenganche igual que los personajes.
+Cada acción de movimiento permite desplazarse hasta 5 cuadros. Si
+están enganchados, deben gastar una acción para desengancharse antes
+de alejarse sin recibir daño de reacción. Desengancharse no incluye
+movimiento.
 
 Las respuestas a las tiradas fallidas se definen individualmente
 para cada monstruo. Pueden causar daño al personaje, potenciar al
@@ -802,9 +829,24 @@ Hombres lobo: Cazador de manada. +1 Presencia. Obtienen +1 al ataque cuando un a
 - Ventaja y desventaja no se acumulan y se anulan entre sí.
 - Los ataques pueden sumar el bonificador del arma.
 - Cada turno permite dos acciones principales y una acción pequeña.
-- Cada acción de movimiento permite avanzar hasta 5 cuadros.
-- El enganche y el daño de reacción regulan la salida del alcance enemigo.
-- La Iniciativa determina el orden de actuación y depende del linaje.
+- Cada acción de movimiento permite avanzar hasta 5 cuadros; las
+  diagonales cuestan lo mismo que los movimientos horizontales y
+  verticales.
+- Las casillas ocupadas no se pueden atravesar: hay que rodear a los
+  combatientes.
+- Personajes y monstruos quedan enganchados al estar adyacentes a un
+  enemigo. Desengancharse requiere una acción independiente y no
+  incluye movimiento; moverse sin desengancharse provoca daño de
+  reacción.
+- Los monstruos actúan primero en cada ronda y disponen de dos
+  acciones por turno, utilizadas para moverse o desengancharse. No
+  atacan durante su propio turno.
+- Después actúan los personajes, ordenados por Iniciativa. La
+  Iniciativa se resuelve únicamente entre personajes.
+- Los monstruos actúan primero en cada ronda; después actúan los
+  personajes, ordenados por Iniciativa.
+- La Iniciativa se resuelve únicamente entre los personajes y depende
+  del linaje.
 - Los rasgos y objetos no entregan bonificadores generales a las
   tiradas.
 - Los monstruos tienen PV, Iniciativa, respuestas propias a los
