@@ -47,7 +47,7 @@ Principios:
 - Sin bonificador de competencia.
 - Sin listas independientes de hechizos.
 - Los rasgos y objetos no entregan bonificadores generales a las tiradas.
-- El sistema utiliza ventaja y desventaja; la magia siempre concede ventaja.
+- El sistema utiliza ventaja y desventaja.
 
 ======================================================================
 2. CARACTERÍSTICAS
@@ -213,9 +213,6 @@ ventaja o desventaja no añade más dados. Se tiran siempre como máximo
 2d20 y se conserva el resultado correspondiente.
 
 Una fuente de ventaja y una de desventaja se anulan entre sí.
-Sin embargo, si uno de los efectos enfrentados es de origen mágico,
-prevalece el efecto mágico sobre el no mágico. La magia siempre
-proporciona ventaja.
 
 Fuera de los conflictos, los resultados naturales de 1 y 20 no tienen
 excepciones especiales.
@@ -305,8 +302,6 @@ Tirada de ataque:
 1d20 + característica + bonificador del arma
 
 CARACTERÍSTICA SEGÚN EL ATAQUE
-
-La magia siempre proporciona ventaja en las tiradas mágicas.
 
 Cuerpo a cuerpo: Vigor.
 A distancia: Vigor.
@@ -720,9 +715,7 @@ Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
 - La dificultad general es 15.
 - Las tiradas utilizan 1d20 más una característica.
 - Con ventaja se tiran 2d20 y se elige el mayor; con desventaja, el menor.
-- Ventaja y desventaja no se acumulan. Se anulan entre sí, salvo que
-  uno de los efectos enfrentados sea mágico, en cuyo caso prevalece
-  el efecto mágico. La magia siempre proporciona ventaja.
+- Ventaja y desventaja no se acumulan y se anulan entre sí.
 - Los ataques pueden sumar el bonificador del arma.
 - Cada turno permite dos acciones principales y una acción pequeña.
 - Cada acción de movimiento permite avanzar hasta 5 cuadros.
