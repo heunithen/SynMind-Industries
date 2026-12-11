@@ -651,7 +651,7 @@ Este rasgo cuenta dentro del máximo de cinco rasgos del personaje.
 El linaje también determina la Iniciativa del personaje.
 
 HUMANOS — ADAPTABILIDAD
-Una vez por aventura, puedes repetir una tirada de riesgo fallida.
+Una vez por sesión, puedes repetir una tirada de Riesgo fallida.
 Debes conservar el segundo resultado.
 
 ELFOS — MAESTRÍA CON EL ARCO
@@ -663,21 +663,28 @@ Una vez por conflicto, reduces en 2 puntos el daño recibido.
 ELEMENTALES — NATURALEZA ELEMENTAL
 Puedes manifestar pequeñas expresiones de tu elemento, como producir
 una llama pequeña, enfriar una superficie o mover una pequeña
-cantidad de agua.
+cantidad de agua. Además, tienes afinidad con la magia y obtienes +1
+a las tiradas de conjuro arcano.
 
 HOMBRES GATO — REFLEJOS FELINOS
-Una vez por conflicto, puedes evitar el daño de un ataque.
+Puedes evitar el daño de un ataque una vez por conflicto. Además,
+tu movimiento aumenta en 2 cuadros de forma permanente.
 
 HOMBRES RANA — ADAPTACIÓN ANFIBIA
 Puedes respirar bajo el agua y desplazarte nadando con facilidad.
+Puedes escalar casi cualquier superficie, no tienes Riesgo por
+ahogamiento y tienes ventaja en las tiradas para nadar o saltar.
 
 HOMBRES OSO — FUERZA BRUTAL
-Cuando obtienes un resultado de 15 a 19 en un ataque cuerpo a cuerpo,
-infliges 2 PV en lugar de 1.
+Infliges siempre 1 PV de daño físico adicional. Tus garras son armas
+naturales con bonificador +1.
 
 HOMBRES LOBO — CAZADOR DE MANADA
 Obtienes +1 al ataque cuando un aliado ya ha atacado al mismo enemigo
-durante el conflicto.
+durante el conflicto. No tienes Riesgo cuando puedes oler un peligro
+con antelación. Si el Riesgo depende de que te descubran mediante el
+olfato, no te afecta. Tus garras son armas naturales con bonificador
++1.
 
 ======================================================================
 17. HOJA DE PERSONAJE
@@ -716,14 +723,14 @@ Acólito: 6 PV iniciales. Vigor +1, Sabiduría +2, Presencia +3.
 19. REFERENCIA RÁPIDA DE LINAJES
 ======================================================================
 
-Humanos: Adaptabilidad. +1 a una característica a elección. Iniciativa 3.
-Elfos: Maestría con el arco. +1 Sabiduría. Iniciativa 4.
-Enanos: Constitución pétrea. +1 Vigor. Iniciativa 2.
-Elementales: Naturaleza elemental. +1 Sabiduría. Iniciativa 2.
-Hombres gato: Reflejos felinos. +1 Vigor. Iniciativa 5.
-Hombres rana: Adaptación anfibia. +1 Vigor. Iniciativa 3.
-Hombres oso: Fuerza brutal. +1 Vigor. Iniciativa 2.
-Hombres lobo: Cazador de manada. +1 Presencia. Iniciativa 4.
+Humanos: Adaptabilidad. +1 a una característica a elección. Repetir una tirada de Riesgo fallida una vez por sesión. Iniciativa 3.
+Elfos: Maestría con el arco. +1 Sabiduría. +1 al ataque con arco. Iniciativa 4.
+Enanos: Constitución pétrea. +1 Vigor. Una vez por conflicto, reduce en 2 el daño recibido. Iniciativa 2.
+Elementales: Naturaleza elemental. +1 Sabiduría. Manifestaciones elementales menores y +1 a las tiradas de conjuro arcano. Iniciativa 2.
+Hombres gato: Reflejos felinos. +1 Vigor. Evitan el daño de un ataque una vez por conflicto y se mueven 2 cuadros adicionales. Iniciativa 5.
+Hombres rana: Adaptación anfibia. +1 Vigor. Respiran bajo el agua, escalan casi cualquier superficie, no tienen Riesgo por ahogamiento y tienen ventaja al nadar o saltar. Iniciativa 3.
+Hombres oso: Fuerza brutal. +1 Vigor. Infligen 1 PV de daño físico adicional y sus garras son armas naturales +1. Iniciativa 2.
+Hombres lobo: Cazador de manada. +1 Presencia. Obtienen +1 al ataque cuando un aliado ya atacó al mismo enemigo; no tienen Riesgo ante peligros que puedan oler con antelación ni por ser descubiertos mediante el olfato. Sus garras son armas naturales +1. Iniciativa 4.
 
 ======================================================================
 20. PUNTOS PENDIENTES DE REVISIÓN
