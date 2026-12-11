@@ -563,8 +563,7 @@ Después de ver el resultado de tu tirada de ataque con arco, puedes
 sumar +2 al resultado.
 
 ARROW SHOWER (ATAQUE, NIVEL 1)
-Después de ver el resultado de tu tirada de ataque con arco, puedes
-sumar +2 al resultado. El ataque alcanza un área de 3x3 casillas
+Realizas un ataque con arco que alcanza un área de 3x3 casillas
 situada hasta a 15 pies de distancia.
 
 OWL'S EYE
