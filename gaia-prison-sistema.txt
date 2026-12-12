@@ -346,7 +346,7 @@ Anuros: 3.
 Humanos: 3.
 Ursaros: 2.
 Enanos: 2.
-Elementales: 2.
+Elemantis: 2.
 
 se lanza un d20 y suma la iniciativa, para determinar el orden. Los empates se resuelven relanzando 1d20 entre los que empataron o acordandolo en el grupo. El resultado más alto actúa primero. Si vuelve a haber empate, se repite la tirada.
 
