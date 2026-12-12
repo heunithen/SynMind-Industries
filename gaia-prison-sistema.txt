@@ -891,7 +891,7 @@ La curación se determina por el rasgo que la permite.
 REGLAS GENERALES DE LOS RASGOS
 
 Cada rasgo indica su efecto y, cuando corresponda, su alcance,
-duración, objetivo y condición de uso.
+duración, objetivo, acción necesaria y condición de uso.
 
 - Un rasgo pasivo está activo continuamente y no requiere acción.
 - Un rasgo que modifica un ataque forma parte de ese ataque y no
@@ -899,10 +899,9 @@ duración, objetivo y condición de uso.
 - Un rasgo que se activa como reacción se utiliza cuando ocurre la
   condición que lo dispara y no consume una acción del turno.
 - Un rasgo activo que no esté ligado a otra acción consume una
-  acción principal, salvo que su descripción indique que utiliza
-  una acción pequeña o que concede una acción adicional.
+  acción principal, salvo que su descripción indique otra cosa.
 - Si un rasgo permite realizar un ataque adicional, ese ataque se
-  resuelve como parte del efecto descrito.
+  resuelve según el procedimiento indicado por el propio rasgo.
 - Los rasgos obtenidos en nivel 1 pueden utilizarse sin límite,
   salvo que su descripción indique otra cosa.
 - Los rasgos activos obtenidos después del nivel 1 pueden utilizarse
@@ -910,8 +909,11 @@ duración, objetivo y condición de uso.
   cosa.
 - Los rasgos pasivos permanecen activos continuamente y no tienen
   límite de usos, salvo que su descripción indique otra cosa.
-- El descanso corto recupera los usos de todos los rasgos con límite
-  de uso. El descanso largo también recupera todos esos usos.
+- Los límites y recuperaciones expresamente indicados en cada rasgo
+  prevalecen sobre estas reglas generales.
+- El descanso corto recupera los usos de los rasgos que indiquen esa
+  recuperación. El descanso largo también recupera los usos que
+  indiquen recuperación por descanso largo.
 
 La declaración de un rasgo depende de su efecto: los rasgos que
 modifican una tirada deben declararse en el momento indicado por
@@ -939,30 +941,31 @@ Nivel 4: Endure.
 Nivel 5: aumento de características y PV, sin rasgo nuevo.
 
 GUARDIA PROTECTORA (SOPORTE, NIVEL 1)
-Una vez por ronda, cuando un aliado va a recibir daño, puedes
-recibir ese daño en su lugar. Se activa como reacción antes de
-calcular resistencias, inmunidades y PV temporales. Después, esos
-cálculos se aplican al daño que recibes tú.
+Cuando un aliado adyacente va a recibir daño, puedes recibirlo en su
+lugar. Se activa como reacción antes de calcular resistencias,
+inmunidades y PV temporales. Después, esos cálculos se aplican al
+daño que recibes tú. Puedes utilizar este rasgo una vez por ronda.
 
 BASH (ATAQUE, NIVEL 1)
-Realizas un ataque físico más potente que uno normal. Si aciertas,
-infliges 1 PV adicional de daño.
+Realizas un ataque físico. Consume una acción. Si aciertas, infliges
+1 PV adicional de daño.
 
-MAGNUM BREAK
-Realizas un ataque físico que alcanza a todos los enemigos que ocupen
-una casilla adyacente a la tuya, incluidas las diagonales. Cada enemigo
-alcanzado recibe el daño normal del ataque. Alcance: adyacente.
+MAGNUM BREAK (ATAQUE, NIVEL 1)
+Realizas un ataque físico contra todos los enemigos que ocupen una
+casilla adyacente a la tuya, incluidas las diagonales. Cada enemigo
+alcanzado recibe el daño normal del ataque. Consume dos acciones.
 
-PROVOKE
+PROVOKE (NIVEL 3)
 Provocas a un enemigo. Durante su siguiente turno, no puede utilizar
 sus acciones para moverse. Puede emplearlas en otras acciones
 permitidas, como desengancharse o adoptar o renovar su posición
-defensiva. Además, el próximo ataque que reciba de cualquier
-personaje le inflige 1 PV adicional.
+defensiva. El próximo ataque que reciba de cualquier personaje le
+inflige 1 PV adicional. Activarlo consume una acción.
 
-ENDURE
+ENDURE (NIVEL 4)
 Obtienes 5 PV temporales durante 10 minutos. Estos PV se consumen
 antes que tus PV normales y no se acumulan con otros PV temporales.
+Puedes utilizar este rasgo una vez por descanso corto.
 
 ------------------------------
 MAGO
@@ -978,35 +981,38 @@ Nivel 3: aumento de características y PV, sin rasgo nuevo.
 Nivel 4: Sight.
 Nivel 5: aumento de características y PV, sin rasgo nuevo.
 
-FIRE BOLT (ATAQUE, NIVEL 1)
+FIRE BOLT (ATAQUE, NIVEL 1, CONJURO ARCANO)
 Realizas un ataque mágico de fuego a un objetivo dentro de 24 cuadros.
-Si aciertas, el objetivo queda afectado por quemaduras y pierde 1 PV
-adicional al comienzo de su siguiente turno.
+Consume una acción. Si aciertas, el objetivo queda afectado por
+quemaduras y pierde 1 PV adicional al comienzo de su siguiente turno.
 
-COLD BOLT (ATAQUE, NIVEL 1)
+COLD BOLT (ATAQUE, NIVEL 1, CONJURO ARCANO)
 Realizas un ataque mágico de hielo a un objetivo dentro de 24 cuadros.
-Si aciertas, congelas al enemigo hasta el comienzo de su siguiente
-turno. Mientras esté congelado, no puede moverse. Los personajes
-pueden alejarse de él sin gastar una acción para desengancharse ni
-recibir daño de reacción de su parte.
+Consume una acción. Si aciertas, congelas al enemigo hasta el
+comienzo de su siguiente turno. Mientras esté congelado, no puede
+moverse. Los personajes pueden alejarse de él sin gastar una acción
+para desengancharse ni recibir daño de reacción de su parte.
 
-LIGHTNING BOLT (ATAQUE, NIVEL 1)
+LIGHTNING BOLT (ATAQUE, NIVEL 1, CONJURO ARCANO)
 Realizas un ataque mágico eléctrico a un objetivo dentro de 24 cuadros.
-Si aciertas, reduces a la mitad el movimiento del monstruo,
-redondeando hacia abajo, durante su siguiente turno.
+Consume una acción. Si aciertas, reduces a la mitad el movimiento
+del monstruo, redondeando hacia abajo, durante su siguiente turno.
 
-FIRE WALL (SOPORTE, NIVEL 2)
+FIRE WALL (SOPORTE, NIVEL 2, CONJURO ARCANO)
 Creas una barrera de fuego de hasta 4 cuadros de largo, situada a un
 máximo de 6 cuadros de ti. Cada vez que una criatura toca o atraviesa
 la barrera, recibe 2 PV de daño. Si permanece en contacto con ella,
 el efecto se aplica de nuevo al comienzo de su siguiente turno.
+La barrera dura 10 minutos y puedes quitarla cuando quieras.
+Puedes utilizar este rasgo una vez por descanso corto.
 
-SIGHT (NIVEL 4)
-Revelas a todos los enemigos que se encuentren a una distancia
-máxima de 2 cuadros del mago. Los enemigos revelados se vuelven
-visibles para todos los personajes. El área de detección se desplaza
-junto con el mago. Los detalles adicionales de este efecto quedan
-pendientes de ampliación.
+SIGHT (NIVEL 4, CONJURO ARCANO)
+Consume una acción para revelar a todos los enemigos que se
+encuentren a un máximo de 2 cuadros del Mago. Los enemigos
+revelados se vuelven visibles para todos los personajes. El área de
+detección se desplaza junto con el Mago. El efecto dura una ronda.
+Como mejora, puedes gastar tus dos acciones para ampliar la
+detección a 4 cuadros en todas las direcciones.
 
 ------------------------------
 ARQUERO
@@ -1023,26 +1029,33 @@ Nivel 4: Owl's Eye.
 Nivel 5: aumento de características y PV, sin rasgo nuevo.
 
 VULTURE'S EYE (SOPORTE, NIVEL 1, PASIVO)
-Aumenta en la mitad, redondeando hacia arriba, el rango típico y el
-rango máximo de tus ataques con arco. El arco pasa de un rango típico
-de 32 cuadros y un rango máximo de 64 cuadros a un rango típico de
-48 cuadros y un rango máximo de 96 cuadros.
+Aumenta en un 50 %, redondeando hacia arriba, el rango típico y el
+rango máximo de tus ataques con arco.
+
+Rango del arco       Normal       Con Vulture's Eye
+Típico                32 cuadros   48 cuadros
+Máximo                64 cuadros   96 cuadros
+
+El rasgo es permanente y no tiene límite de usos.
 
 DOUBLE STRAFE (ATAQUE, NIVEL 1)
 Después de ver el resultado de tu tirada de ataque con arco, puedes
-sumar +2 al resultado. Se declara después de conocer el resultado y
-antes de resolver el impacto o la respuesta del monstruo.
+sumar +2 al resultado. Debes declararlo después de conocer la tirada
+y antes de resolver el impacto o la respuesta del monstruo. Gasta
+una acción.
 
 ARROW SHOWER (ATAQUE, NIVEL 2)
-Realizas un ataque con arco que alcanza un área de 3 por 3 cuadros,
-situada a un máximo de 3 cuadros de distancia. Afecta a todas las
-criaturas dentro del área, incluidos aliados.
+Realizas un ataque con arco que afecta un área de 3 por 3 cuadros,
+situada a un máximo de 10 cuadros en cualquier dirección. Afecta a
+todas las criaturas dentro del área, incluidos aliados. Se utiliza
+una sola tirada para todas las criaturas afectadas. Consume dos
+acciones.
 
 OWL'S EYE (NIVEL 4)
 Realizas un único disparo con ventaja contra un objetivo que puedas
-ver, sin importar la distancia. Este rasgo ignora únicamente la
-distancia: no ignora obstáculos, cobertura ni la necesidad de tener
-línea de visión.
+ver, sin importar la distancia. Ignora la distancia, pero no los
+obstáculos, la cobertura ni la necesidad de línea de visión. Consume
+dos acciones.
 
 ------------------------------
 MERCADER
@@ -1060,26 +1073,37 @@ Nivel 5: aumento de características y PV, sin rasgo nuevo.
 
 MAMMONITE (ATAQUE, NIVEL 1)
 Realizas un ataque cuerpo a cuerpo y puedes gastar monedas para
-aumentar su daño. Por cada moneda gastada, infliges 1 PV adicional,
-hasta un máximo de 3 PV adicionales.
+aumentar su daño. Cada moneda gastada añade 1 PV de daño, hasta un
+máximo de 3 PV adicionales. El gasto de monedas se produce al
+utilizarlo. El efecto se aplica a ese ataque.
 
 CART REVOLUTION (ATAQUE, NIVEL 1)
 Golpeas a todos los enemigos que se encuentren en casillas
 adyacentes a ti, incluidas las diagonales. Cada enemigo alcanzado
-recibe 1 PV adicional de daño.
-
-ITEM APPRAISAL (NIVEL 2)
-Puedes identificar objetos desconocidos.
-
-NEGOCIAR (NIVEL 4)
-Compras objetos un 20 % más baratos y vendes objetos un 20 % más caros.
+recibe 1 PV adicional de daño. Se utiliza la misma tirada para todos
+los monstruos afectados.
 
 HERRERÍA (SOPORTE, NIVEL 1)
-Puedes refinar armas en una forja utilizando los componentes adecuados.
-Cada refinamiento aumenta en +1 el bonificador de ataque del arma.
-Cada intento tiene un porcentaje de probabilidad de destruir el arma.
-El porcentaje de rotura, los componentes necesarios y cualquier otro
-límite del refinamiento quedan pendientes de definir.
+Puedes refinar armas en una forja utilizando metales y pagando
+10 monedas de oro por cada intento. Cada refinamiento aumenta en
++1 el bonificador de ataque del arma. Las probabilidades de éxito
+indicadas para cada paso son:
+- De +1 a +2: 50 %.
+- De +2 a +3: 25 %.
+- De +3 a +4: 5 %.
+- De +4 a +5: 1 %.
+- Los refinamientos posteriores siguen la progresión descendente
+  indicada, hasta un máximo de +10.
+Cada intento tiene una probabilidad de destruir el arma.
+
+ITEM APPRAISAL (NIVEL 2)
+Puedes identificar objetos desconocidos. No puedes utilizar este
+rasgo durante un combate. Cada uso cuesta 5 monedas de oro.
+Se recupera una vez por descanso corto.
+
+NEGOCIAR (NIVEL 4)
+Compras objetos un 20 % más baratos y vendes objetos un 20 % más
+caros. Es un beneficio permanente y no tiene límite de usos.
 
 ------------------------------
 LADRÓN
@@ -1096,23 +1120,25 @@ Nivel 4: Back Slide.
 Nivel 5: aumento de características y PV, sin rasgo nuevo.
 
 DETOXIFY (SOPORTE, NIVEL 1)
-Eliminas el envenenamiento de un personaje que puedas tocar.
+Eliminas el envenenamiento que te afecte. Consume una acción.
 
 DOUBLE ATTACK (ATAQUE, NIVEL 1)
-Cuando atacas con dagas, puedes realizar un segundo ataque. El
-segundo ataque se resuelve por separado y no genera otro uso de
-Double Attack durante el mismo turno. Si falla, provoca la respuesta
-del monstruo correspondiente, igual que cualquier otro ataque. Si falla, provoca la respuesta
-del monstruo correspondiente, igual que cualquier otro ataque.
+Cuando atacas con dagas, realizas un segundo ataque rápido y
+automático. El segundo ataque se resuelve en la misma tirada que
+el primero. Si falla, provoca una sola respuesta correspondiente
+del monstruo, igual que cualquier otro ataque.
 
 IMPROVE DODGE (NIVEL 2, PASIVO)
-Cuando una tirada de Riesgo dependa de tus reflejos, reduces su valor
-en 1. El Riesgo puede reducirse hasta 0.
+Cuando una tirada de Riesgo depende de tus reflejos, reduces su valor
+en 1. El Riesgo puede reducirse hasta 0. Es permanente y no tiene
+límite de usos.
 
 BACK SLIDE (NIVEL 4)
-Puedes desengancharte gratuitamente o realizar una acción de
-movimiento gratuita. Solo puedes elegir una de las dos opciones
-cuando activas este rasgo.
+Puedes elegir una de estas dos opciones cuando activas el rasgo:
+1. Desengancharte gratuitamente.
+2. Realizar una acción de movimiento gratuita.
+Solo puedes elegir una opción. Se recupera una vez por descanso
+corto.
 
 ------------------------------
 ACÓLITO
@@ -1128,25 +1154,29 @@ Nivel 3: aumento de características y PV, sin rasgo nuevo.
 Nivel 4: Teleport.
 Nivel 5: aumento de características y PV, sin rasgo nuevo.
 
-HEAL (SOPORTE, NIVEL 1)
-Tienes 10 PV para repartir entre todos los personajes que puedas
-alcanzar y ver. Puedes distribuirlos como quieras, desde 1 PV hasta
-los 10 PV en un solo objetivo. Ningún personaje puede superar sus
-PV máximos. El alcance máximo es de 6 cuadros.
+HEAL (SOPORTE, NIVEL 1, CONJURO)
+Tienes 10 PV para repartir entre los personajes que puedas alcanzar
+y ver. Puedes distribuirlos como quieras, desde 1 PV hasta los 10 PV
+en un solo objetivo. Ningún personaje puede superar sus PV máximos.
+El alcance máximo es de 6 cuadros. Los puntos de curación se
+recuperan tras un descanso corto.
 
-BLESSING (SOPORTE, NIVEL 1)
-Aumentas en +1 las tres características de un personaje durante
-10 minutos. El objetivo debe estar a un máximo de 6 cuadros.
+BLESSING (SOPORTE, NIVEL 1, CONJURO)
+Aumentas en +1 las tres características de un personaje situado
+a un máximo de 6 cuadros. Dura 10 minutos. Se recupera tras un
+descanso largo.
 
-INCREASE AGI
+INCREASE AGI (NIVEL 2, CONJURO)
 Concedes a un compañero o a ti mismo una acción adicional durante
-su próximo turno. Puede utilizarse para atacar o moverse. Lanzar
-Increase AGI consume una acción principal y no es una acción pequeña.
+su próximo turno. Puede utilizarse para atacar o moverse. Activarlo
+consume una acción menor; esta no es una acción pequeña. Se
+recupera tras un descanso corto.
 
-TELEPORT
-Puedes teletransportarte a un punto vacío que puedas ver, situado
-a un máximo de 6 cuadros. El teletransporte no provoca daño de
-reacción y no requiere desengancharse.
+TELEPORT (NIVEL 4, CONJURO)
+Te teletransportas a un punto vacío que puedas ver, situado a un
+máximo de 6 cuadros. No provoca daño de reacción y no requiere
+desengancharse. Puedes utilizarlo tres veces; después necesitas
+un descanso largo para recuperarlo.
 
 ======================================================================
 16. LINAJES Y RASGOS
@@ -1155,46 +1185,61 @@ reacción y no requiere desengancharse.
 Cada personaje elige un linaje y recibe su rasgo correspondiente.
 El rasgo de linaje cuenta dentro del máximo general de cinco rasgos
 del personaje. Las excepciones indicadas en la progresión de cada
-clase prevalecen sobre este máximo general. El Mago y el Espadachín pueden tener cinco rasgos de clase además
-de su rasgo de linaje.
+clase prevalecen sobre este máximo general: el Mago y el Espadachín
+pueden tener cinco rasgos de clase además de su rasgo de linaje.
 El linaje también determina la Iniciativa del personaje.
+
+Linaje             Iniciativa    Característica
+Humanos            3             +1 a elección
+Elfos              4             +1 Sabiduría
+Enanos             2             +1 Vigor
+Elementales        2             +1 Sabiduría
+Hombres gato       5             +1 Vigor
+Hombres rana       3             +1 Vigor
+Hombres oso        2             +1 Vigor
+Hombres lobo       4             +1 Presencia
 
 HUMANOS — ADAPTABILIDAD
 Una vez por sesión, puedes repetir una tirada de Riesgo fallida.
-Debes conservar el segundo resultado.
+Debes conservar el segundo resultado. La recuperación también
+aparece indicada como una vez por descanso largo.
 
 ELFOS — MAESTRÍA CON EL ARCO
-Obtienes +1 al ataque cuando utilizas un arco.
+Obtienes +1 al ataque cuando utilizas un arco. El beneficio es
+permanente y no tiene límite de usos.
 
 ENANOS — CONSTITUCIÓN PÉTREA
 Una vez por conflicto, reduces en 2 puntos el daño recibido.
+También se indica que se recupera una vez por descanso corto.
 
 ELEMENTALES — NATURALEZA ELEMENTAL
 Puedes manifestar pequeñas expresiones de tu elemento, como producir
 una llama pequeña, enfriar una superficie o mover una pequeña
-cantidad de agua. Además, tienes afinidad con la magia y obtienes +1
-a las tiradas de conjuro arcano.
+cantidad de agua. Además, obtienes +1 a las tiradas de ataque con
+rasgos de conjuro arcano. Las manifestaciones menores no tienen una
+duración ni un límite de uso especificados. El +1 es permanente.
 
 HOMBRES GATO — REFLEJOS FELINOS
-Puedes evitar el daño de un ataque una vez por conflicto. Además,
-tu movimiento aumenta en 2 cuadros de forma permanente.
+Puedes evitar el daño de un ataque una vez por descanso largo.
+Además, tu movimiento aumenta permanentemente en 2 cuadros.
 
 HOMBRES RANA — ADAPTACIÓN ANFIBIA
 Puedes respirar bajo el agua y desplazarte nadando con facilidad.
 Puedes escalar casi cualquier superficie, no tienes Riesgo por
 ahogamiento y tienes ventaja en las tiradas para nadar o saltar.
+Estas capacidades son permanentes.
 
 HOMBRES OSO — FUERZA BRUTAL
-Infliges siempre 1 PV de daño físico adicional. Tus garras son armas
-naturales con bonificador +1.
+Infliges siempre 1 PV de daño físico adicional en combate cuerpo a
+cuerpo. Tus garras son armas naturales con bonificador +1. Ambos
+beneficios son permanentes.
 
 HOMBRES LOBO — CAZADOR DE MANADA
-Obtienes +1 al ataque cuando un aliado ya ha atacado al mismo enemigo
-durante el conflicto. No tienes Riesgo cuando puedes oler un peligro
-con antelación. Si el Riesgo depende de que te descubran mediante el
-olfato, no te afecta. Tus garras son armas naturales con bonificador
-+1.
+Tu olfato reduce en 1 el Riesgo de emboscada cuando corresponda.
+Tus garras son armas naturales con bonificador +1. Los beneficios
+son permanentes mientras se cumplan sus condiciones.
 
+======================================================================
 ======================================================================
 17. HOJA DE PERSONAJE
 ======================================================================
@@ -1212,7 +1257,7 @@ La ficha debe incluir:
 - Presencia.
 - PV actuales y máximos.
 - Rasgo de linaje.
-- Los rasgos de clase correspondientes a su clase, según su progresión. El Mago tiene cinco rasgos de clase.
+- Los rasgos de clase correspondientes a su clase, según su progresión. El Mago y el Espadachín tienen cinco rasgos de clase.
 - Arma equipada.
 - Bonificador del arma.
 - Objetos y armaduras.
@@ -1232,14 +1277,29 @@ Acólito: 6 PV iniciales. Vigor +1, Sabiduría +2, Presencia +3.
 19. REFERENCIA RÁPIDA DE LINAJES
 ======================================================================
 
-Humanos: Adaptabilidad. +1 a una característica a elección. Repetir una tirada de Riesgo fallida una vez por sesión. Iniciativa 3.
-Elfos: Maestría con el arco. +1 Sabiduría. +1 al ataque con arco. Iniciativa 4.
-Enanos: Constitución pétrea. +1 Vigor. Una vez por conflicto, reduce en 2 el daño recibido. Iniciativa 2.
-Elementales: Naturaleza elemental. +1 Sabiduría. Manifestaciones elementales menores y +1 a las tiradas de conjuro arcano. Iniciativa 2.
-Hombres gato: Reflejos felinos. +1 Vigor. Evitan el daño de un ataque una vez por conflicto y se mueven 2 cuadros adicionales. Iniciativa 5.
-Hombres rana: Adaptación anfibia. +1 Vigor. Respiran bajo el agua, escalan casi cualquier superficie, no tienen Riesgo por ahogamiento y tienen ventaja al nadar o saltar. Iniciativa 3.
-Hombres oso: Fuerza brutal. +1 Vigor. Infligen 1 PV de daño físico adicional y sus garras son armas naturales +1. Iniciativa 2.
-Hombres lobo: Cazador de manada. +1 Presencia. Obtienen +1 al ataque cuando un aliado ya atacó al mismo enemigo; no tienen Riesgo ante peligros que puedan oler con antelación ni por ser descubiertos mediante el olfato. Sus garras son armas naturales +1. Iniciativa 4.
+Humanos: Adaptabilidad. +1 a una característica a elección. Repetir
+una tirada de Riesgo fallida una vez por sesión; también figura una
+recuperación por descanso largo. Iniciativa 3.
+Elfos: Maestría con el arco. +1 Sabiduría. +1 al ataque con arco.
+Iniciativa 4.
+Enanos: Constitución pétrea. +1 Vigor. Reducen en 2 el daño recibido
+una vez por conflicto; también figura recuperación por descanso
+corto. Iniciativa 2.
+Elementales: Naturaleza elemental. +1 Sabiduría. Manifestaciones
+elementales menores y +1 a las tiradas de ataque con rasgos de
+conjuro arcano. Iniciativa 2.
+Hombres gato: Reflejos felinos. +1 Vigor. Evitan el daño de un ataque
+una vez por descanso largo y se mueven 2 cuadros adicionales.
+Iniciativa 5.
+Hombres rana: Adaptación anfibia. +1 Vigor. Respiran bajo el agua,
+escalan casi cualquier superficie, no tienen Riesgo por ahogamiento
+y tienen ventaja al nadar o saltar. Iniciativa 3.
+Hombres oso: Fuerza brutal. +1 Vigor. Infligen 1 PV de daño físico
+adicional en combate cuerpo a cuerpo y sus garras son armas
+naturales +1. Iniciativa 2.
+Hombres lobo: Cazador de manada. +1 Presencia. Su olfato reduce en 1
+el Riesgo de emboscada cuando corresponda. Sus garras son armas
+naturales +1. Iniciativa 4.
 
 ======================================================================
 20. PUNTOS PENDIENTES DE REVISIÓN
@@ -1255,6 +1315,26 @@ Hombres lobo: Cazador de manada. +1 Presencia. Obtienen +1 al ataque cuando un a
    consumibles cuando se incorporen al sistema.
 5. Completar los efectos particulares de los objetos que todavía no
    tengan una descripción propia.
+6. Humanos: aclarar si Adaptabilidad se recupera una vez por sesión
+   o una vez por descanso largo.
+7. Enanos: aclarar cómo se combinan el límite de una vez por conflicto
+   y la recuperación indicada por descanso corto.
+8. Increase AGI: definir qué significa "acción menor" y cómo se
+   diferencia de una acción principal y una acción pequeña.
+9. Herrería: aclarar si los porcentajes indicados son probabilidades
+   de éxito o de destrucción, y especificar la probabilidad de rotura
+   para cada refinamiento. Definir también los metales necesarios.
+10. Herrería: especificar la probabilidad de éxito de los refinamientos
+    posteriores a +4, ya que "y así sucesivamente" no determina valores.
+11. Double Attack: confirmar que ambos ataques comparten la misma
+    tirada y aclarar cómo se aplica el daño a cada uno.
+12. Sight: precisar si el alcance mejorado de 4 cuadros es un radio
+    desde el Mago y cómo se mide en la cuadrícula.
+13. Arrow Shower: precisar desde qué punto se miden los 10 cuadros
+    hasta el área de 3 por 3.
+14. Confirmar si los rasgos activos de nivel 1 que tienen recuperación
+    explícita (por ejemplo Fire Wall y Endure) mantienen ese límite
+    aunque la regla general permita usos ilimitados en nivel 1.
 
 ======================================================================
 21. RESUMEN DE REGLAS
@@ -1318,7 +1398,7 @@ Hombres lobo: Cazador de manada. +1 Presencia. Obtienen +1 al ataque cuando un a
   un recuerdo y la experiencia acumulada desde su nivel actual.
 - Al perder sus 4 recuerdos, el personaje se convierte en un NPC.
 - La progresión de niveles requiere provisionalmente 5, 7, 9 y 11 XP.
-- Cada clase tiene su progresión de rasgos detallada en la sección 15.
+- Cada clase tiene su progresión de rasgos detallada en la sección 15. Los rasgos pueden tener costes de acciones y recuperaciones específicas indicadas en su descripción.
 - El descanso corto dura 1 hora: se tiran 3d6 y se recupera en PV una cantidad igual al resultado más alto. También se recuperan los usos de todos los rasgos que tengan un límite de uso por descanso corto.
 - El descanso largo dura 4 horas: se recuperan todos los PV y todos
   los usos de los rasgos.
