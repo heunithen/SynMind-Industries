@@ -130,7 +130,7 @@ recuperar PV.
 2. Elegir un linaje y aplicar su +1 a característica.
 3. Recibir los PV iniciales correspondientes a la clase.
 4. Obtener el rasgo de linaje.
-5. Obtener los rasgos iniciales de clase indicados por la progresión de cada clase. El Mago comienza con tres rasgos de nivel 1; esta excepción específica prevalece sobre la regla general.
+5. Obtener los rasgos iniciales de clase indicados por la progresión de cada clase. El Mago y el Espadachín comienzan con tres rasgos de nivel 1; estas excepciones específicas prevalecen sobre la regla general.
 6. Elegir un arma permitida para la clase.
 7. Registrar el bonificador del arma y el equipo.
 
@@ -329,7 +329,7 @@ desengancharse.
 
 ORDEN DE ACTUACIÓN E INICIATIVA
 
-Los monstruos siempre actúan primero al comenzar cada ronda.
+Los monstruos siempre actúan primero al comenzar cada ronda. Cuando hay varios monstruos, el narrador determina el orden en que actúan.
 
 Después de que hayan actuado todos los monstruos, actúan los
 personajes. La Iniciativa se utiliza únicamente para determinar el
@@ -347,8 +347,7 @@ Hombres oso: 2.
 Enanos: 2.
 Elementales: 2.
 
-Los personajes actúan de mayor a menor Iniciativa. Los empates se
-resuelven mediante una tirada de desempate.
+Los personajes actúan de mayor a menor Iniciativa. Los empates se resuelven relanzando 1d20. El resultado más alto actúa primero. Si vuelve a haber empate, se repite la tirada.
 
 TIRADAS DE ATAQUE Y DAÑO
 
@@ -407,15 +406,17 @@ Las distancias se expresan en cuadros. Cada cuadro equivale a 5 pies.
 Cada arma o capacidad tiene un alcance máximo indicado en su
 descripción o en la tabla de alcances.
 
-Un ataque realizado dentro de su alcance máximo se resuelve
-normalmente. Si el objetivo está más allá del alcance máximo, el
-ataque se realiza con desventaja. No existe una segunda franja de
-alcance.
+Las armas a distancia tienen un rango típico y un rango máximo.
+Dentro del rango típico, el ataque se resuelve normalmente. Si el
+objetivo está más allá del rango típico, pero dentro del rango máximo,
+el ataque se realiza con desventaja. Más allá del rango máximo no se
+puede realizar el ataque.
 
 Los rasgos que indiquen expresamente que ignoran la distancia o el
-alcance máximo funcionan como excepciones a esta regla. Ignorar la
+rango máximo funcionan como excepciones a esta regla. Ignorar la
 distancia no permite ignorar obstáculos ni la línea de visión, salvo
-que el rasgo lo indique expresamente.
+que el rasgo lo indique expresamente. Cuando un rasgo modifica el
+rango de un arma, modifica ambos rangos en la proporción indicada.
 
 RESPUESTAS DE LOS MONSTRUOS
 
@@ -425,7 +426,9 @@ su perfil.
 
 Las respuestas no consumen acciones del monstruo. Se resuelven
 inmediatamente durante el turno del personaje cuyo ataque provocó
-la respuesta, bajo la dirección del narrador.
+la respuesta, bajo la dirección del narrador. Si un ataque afecta a
+varios monstruos, todos los monstruos afectados pueden ejecutar la
+respuesta que les corresponda, siempre que se cumplan sus condiciones.
 
 Cada perfil indica qué respuesta corresponde a cada resultado y
 qué objetivos puede afectar. Si la respuesta requiere un objetivo
@@ -459,14 +462,21 @@ Se utilizan dos situaciones de cobertura:
   proporcione cobertura.
 
 Una criatura situada en línea directa entre el atacante y el objetivo
-proporciona cobertura a la criatura que está detrás. La cobertura
-no convierte a una criatura en un objetivo imposible, pero impone
-desventaja al ataque.
+proporciona cobertura a la criatura que está detrás. Para determinar
+la línea directa en la cuadrícula, se traza una línea desde un
+segmento del borde de la casilla del atacante hasta el segmento
+contrario del borde de la casilla del objetivo, o desde un vértice
+hasta el vértice contrario. Si esa línea atraviesa una criatura u
+obstáculo que proporcione cobertura, el objetivo está a cubierto.
+La cobertura no convierte a una criatura en un objetivo imposible,
+pero impone desventaja al ataque.
 
 ATAQUES DE ÁREA
 
 Los ataques de área afectan a todas las criaturas que estén dentro
 del área indicada, sean aliadas o enemigas. Existe fuego amigo.
+Se realiza una sola tirada de ataque para toda el área; el resultado
+se aplica a todas las criaturas afectadas.
 
 La forma, tamaño, alcance y punto de origen del área se indican en
 el rasgo o ataque que la produce.
@@ -501,6 +511,12 @@ Estas propiedades se aplican después de determinar el daño y sumar
 los bonificadores correspondientes.
 
 El bonificador del arma se suma a la tirada de ataque, no al daño.
+Por defecto, las armas causan daño físico. Los rasgos y capacidades
+mágicas o psíquicas causan el tipo de daño que indique su descripción.
+Los ataques de los monstruos siguen la misma clasificación: son de
+daño físico salvo que su perfil o efecto indique daño mágico o
+psíquico. El perfil del monstruo debe especificar el tipo de daño de
+su daño de reacción.
 
 Ejemplo:
 Vigor +3 y arco +2:
@@ -515,7 +531,9 @@ que determine los efectos concretos de todos los estados. La descripción de cad
 
 Si el efecto indica una duración o un momento de finalización, se
 utiliza esa indicación. Si no especifica duración, termina al
-comienzo del siguiente turno de la criatura afectada.
+comienzo del siguiente turno de la criatura afectada. Los efectos
+que deban resolverse al comienzo de ese turno, como el daño periódico,
+se aplican antes de que el estado o efecto termine.
 
 Un mismo estado no se acumula consigo mismo, salvo que su
 descripción indique expresamente lo contrario. Si vuelve a aplicarse,
@@ -554,6 +572,11 @@ TURNO DE LOS MONSTRUOS
 Los monstruos actúan antes que los personajes en cada ronda. Cada monstruo dispone de dos acciones por turno. Puede utilizar cada
 una para moverse, desengancharse o adoptar o renovar su posición
 defensiva. Los monstruos no realizan ataques durante su propio turno.
+
+Cuando un monstruo está afectado por Provoke, no puede utilizar sus
+acciones para moverse durante su siguiente turno. Puede emplearlas
+en otras acciones permitidas, como desengancharse o adoptar o renovar
+su posición defensiva.
 
 Los monstruos respetan las reglas de movimiento, las casillas
 ocupadas, el enganche y el desenganche igual que los personajes.
@@ -756,8 +779,10 @@ Hacha: cuerpo a cuerpo, alcance 1 cuadro, bonificador +2.
 Martillo: cuerpo a cuerpo, alcance 1 cuadro, bonificador +2.
 Lanza: cuerpo a cuerpo, alcance 2 cuadros, bonificador +1.
 Daga: cuerpo a cuerpo, alcance 1 cuadro, bonificador +1.
-Arco: a distancia, alcance máximo 64 cuadros, bonificador +2.
-Ballesta: a distancia, alcance máximo 64 cuadros, bonificador +2.
+Arco: a distancia, rango típico 32 cuadros, rango máximo 64 cuadros,
+bonificador +2.
+Ballesta: a distancia, rango típico 32 cuadros, rango máximo 64 cuadros,
+bonificador +2.
 Bastón: cuerpo a cuerpo, alcance 1 cuadro, bonificador +1.
 
 RESTRICCIONES POR CLASE
@@ -773,8 +798,9 @@ Bastón: Mago, Acólito.
 
 El bonificador del arma se suma a la tirada de ataque, no al daño.
 
-Los alcances de armas y capacidades son máximos. No se utiliza una
-segunda categoría de alcance largo.
+Para las armas a distancia se utiliza un rango típico y un rango
+máximo. Las capacidades indican su alcance o rango en su propia
+descripción.
 
 ======================================================================
 13. OBJETOS Y EQUIPO
@@ -791,16 +817,46 @@ INVENTARIO Y ESPACIOS
 Cada personaje dispone de 7 espacios de inventario. El Mercader
 dispone de 10 espacios.
 
-Los objetos que están equipados no ocupan espacios de inventario,
-como las armas y armaduras equipadas. Los objetos que pueden
-utilizarse durante un combate ocupan 1 espacio cada uno. Los objetos
-pequeños pueden agruparse en lotes de hasta 10 unidades por espacio.
+Cada objeto ocupa 1 espacio, incluso si está equipado pero no se
+está utilizando. Los objetos muy pequeños pueden agruparse en lotes
+de hasta 10 unidades por espacio. Las armas y armaduras equipadas
+siguen ocupando su espacio correspondiente.
 
-ARMADURAS Y CONSUMIBLES
+ARMADURAS
 
-Las armaduras aumentan los PV del personaje. Las pociones recuperan
-PV. Las armas tienen un bonificador que se suma a la tirada de ataque.
+Las armaduras aumentan los PV máximos del personaje mientras las
+lleva equipadas. Cada personaje puede llevar una sola armadura
+ equipada a la vez. Los valores iniciales propuestos son:
+- Armadura ligera: +2 PV máximos.
+- Armadura media: +4 PV máximos.
+- Armadura pesada: +6 PV máximos.
+
+Estos valores son provisionales y se revisarán durante las pruebas.
+Al equipar o retirar una armadura, se ajustan los PV máximos. Los PV
+actuales no pueden superar el nuevo máximo.
+
+POCIONES
+
+Las pociones son consumibles y se gastan al utilizarlas. Su uso rápido
+consume una acción pequeña.
+- Poción pequeña: recupera 3 PV.
+- Poción mediana: recupera 6 PV.
+- Poción grande: recupera 10 PV.
+
+Una poción nunca permite superar los PV máximos del personaje. No
+existe un límite adicional de uso por descanso: el límite depende
+de las pociones que el personaje tenga en su inventario.
+
+ARMAS Y OTROS OBJETOS
+
+Las armas tienen un bonificador que se suma a la tirada de ataque.
 Los efectos de los demás objetos se definirán individualmente.
+
+ORO
+
+La única moneda del sistema es el oro. Al crear el personaje, cada
+personaje comienza con 2d20 monedas de oro. El Mercader comienza
+con 3d20 monedas de oro.
 
 ======================================================================
 14. MAGIA
@@ -867,15 +923,17 @@ Especialidad: combate cuerpo a cuerpo y protección.
 PV: 10.
 Característica de ataque: Vigor.
 
-Nivel 1: Guardia protectora y Bash.
-Nivel 2: Magnum Break.
+Nivel 1: Guardia protectora, Bash y Magnum Break.
+Nivel 2: aumento de características y PV, sin rasgo nuevo.
 Nivel 3: Provoke.
 Nivel 4: Endure.
 Nivel 5: aumento de características y PV, sin rasgo nuevo.
 
 GUARDIA PROTECTORA (SOPORTE, NIVEL 1)
-Una vez por ronda, cuando un aliado recibe daño, puedes recibir ese
-daño en su lugar. Se activa como reacción.
+Una vez por ronda, cuando un aliado va a recibir daño, puedes
+recibir ese daño en su lugar. Se activa como reacción antes de
+calcular resistencias, inmunidades y PV temporales. Después, esos
+cálculos se aplican al daño que recibes tú.
 
 BASH (ATAQUE, NIVEL 1)
 Realizas un ataque físico más potente que uno normal. Si aciertas,
@@ -887,9 +945,11 @@ una casilla adyacente a la tuya, incluidas las diagonales. Cada enemigo
 alcanzado recibe el daño normal del ataque. Alcance: adyacente.
 
 PROVOKE
-Provocas a un enemigo y lo obligas a concentrar sus ataques en ti
-durante su siguiente turno. Además, el próximo ataque que reciba de
-cualquier personaje le inflige 1 PV adicional.
+Provocas a un enemigo. Durante su siguiente turno, no puede utilizar
+sus acciones para moverse. Puede emplearlas en otras acciones
+permitidas, como desengancharse o adoptar o renovar su posición
+defensiva. Además, el próximo ataque que reciba de cualquier
+personaje le inflige 1 PV adicional.
 
 ENDURE
 Obtienes 5 PV temporales durante 10 minutos. Estos PV se consumen
@@ -927,15 +987,17 @@ Si aciertas, reduces a la mitad el movimiento del monstruo,
 redondeando hacia abajo, durante su siguiente turno.
 
 FIRE WALL (SOPORTE, NIVEL 2)
-Creas una barrera de fuego de hasta 3 cuadros de largo, situada a un
-máximo de 6 cuadros de ti. Los enemigos que la atraviesen reciben
-2 PV de daño. Si un enemigo queda atrapado y permanece en contacto
-con la barrera hasta su siguiente turno, recibe otros 2 PV de daño.
+Creas una barrera de fuego de hasta 4 cuadros de largo, situada a un
+máximo de 6 cuadros de ti. Cada vez que una criatura toca o atraviesa
+la barrera, recibe 2 PV de daño. Si permanece en contacto con ella,
+el efecto se aplica de nuevo al comienzo de su siguiente turno.
 
 SIGHT (NIVEL 4)
 Revelas a todos los enemigos que se encuentren a una distancia
-máxima de 2 cuadros del mago. El área de detección se desplaza
-junto con él.
+máxima de 2 cuadros del mago. Los enemigos revelados se vuelven
+visibles para todos los personajes. El área de detección se desplaza
+junto con el mago. Los detalles adicionales de este efecto quedan
+pendientes de ampliación.
 
 ------------------------------
 ARQUERO
@@ -1048,8 +1110,10 @@ Nivel 4: Teleport.
 Nivel 5: aumento de características y PV, sin rasgo nuevo.
 
 HEAL (SOPORTE, NIVEL 1)
-Tienes 10 PV para recuperar a un personaje que puedas ver. Puedes
-repartir esos 10 PV como quieras. El alcance máximo es de 6 cuadros.
+Tienes 10 PV para repartir entre todos los personajes que puedas
+alcanzar y ver. Puedes distribuirlos como quieras, desde 1 PV hasta
+los 10 PV en un solo objetivo. Ningún personaje puede superar sus
+PV máximos. El alcance máximo es de 6 cuadros.
 
 BLESSING (SOPORTE, NIVEL 1)
 Aumentas en +1 las tres características de un personaje durante
@@ -1058,7 +1122,7 @@ Aumentas en +1 las tres características de un personaje durante
 INCREASE AGI
 Concedes a un compañero o a ti mismo una acción adicional durante
 su próximo turno. Puede utilizarse para atacar o moverse. Lanzar
-Increase AGI cuenta como una acción adicional.
+Increase AGI consume una acción principal y no es una acción pequeña.
 
 TELEPORT
 Puedes teletransportarte a un punto vacío que puedas ver, situado
@@ -1072,8 +1136,8 @@ reacción y no requiere desengancharse.
 Cada personaje elige un linaje y recibe su rasgo correspondiente.
 El rasgo de linaje cuenta dentro del máximo general de cinco rasgos
 del personaje. Las excepciones indicadas en la progresión de cada
-clase prevalecen sobre este máximo general. El Mago puede tener cinco
-rasgos de clase además de su rasgo de linaje.
+clase prevalecen sobre este máximo general. El Mago y el Espadachín pueden tener cinco rasgos de clase además
+de su rasgo de linaje.
 El linaje también determina la Iniciativa del personaje.
 
 HUMANOS — ADAPTABILIDAD
