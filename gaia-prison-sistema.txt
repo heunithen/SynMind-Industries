@@ -108,8 +108,7 @@ teletransportado a una ciudad y pierde uno de sus recuerdos.
 RECUERDOS Y CONSECUENCIAS DE LA MUERTE
 
 Cada personaje comienza con cuatro recuerdos, que debe crear durante
-la creación del personaje. Además, comienza con 2d20 monedas de oro.
-El Mercader comienza con 3d20 monedas de oro.
+la creación del personaje.
 
 Cuando un personaje muere:
 - Pierde toda la experiencia acumulada desde que alcanzó su nivel
@@ -134,6 +133,8 @@ recuperar PV.
 5. Obtener los rasgos iniciales de clase indicados por la progresión de cada clase. El Mago y el Espadachín comienzan con tres rasgos de nivel 1; estas excepciones específicas prevalecen sobre la regla general.
 6. Elegir un arma permitida para la clase.
 7. Registrar el bonificador del arma y el equipo.
+8. Recibir el oro inicial: 2d20 monedas de oro. El Mercader recibe
+   3d20 monedas de oro.
 
 ======================================================================
 5. PROGRESIÓN DE NIVELES
@@ -772,8 +773,10 @@ conflicto. No es posible descansar durante un conflicto.
 
 LISTA DE ARMAS Y ALCANCES
 
-Los alcances se expresan en cuadros de 5 pies. Si el objetivo está
-más allá del alcance máximo, el ataque se realiza con desventaja.
+Los alcances se expresan en cuadros de 5 pies. Para las armas a
+distancia, los ataques dentro del rango típico se realizan normalmente;
+entre el rango típico y el máximo se realizan con desventaja. Más allá
+del rango máximo no se puede atacar.
 
 Espada: cuerpo a cuerpo, alcance 1 cuadro, bonificador +1.
 Hacha: cuerpo a cuerpo, alcance 1 cuadro, bonificador +2.
@@ -1099,6 +1102,7 @@ DOUBLE ATTACK (ATAQUE, NIVEL 1)
 Cuando atacas con dagas, puedes realizar un segundo ataque. El
 segundo ataque se resuelve por separado y no genera otro uso de
 Double Attack durante el mismo turno. Si falla, provoca la respuesta
+del monstruo correspondiente, igual que cualquier otro ataque. Si falla, provoca la respuesta
 del monstruo correspondiente, igual que cualquier otro ataque.
 
 IMPROVE DODGE (NIVEL 2, PASIVO)
@@ -1291,8 +1295,9 @@ Hombres lobo: Cazador de manada. +1 Presencia. Obtienen +1 al ataque cuando un a
 - Las respuestas de monstruos no consumen acciones y se resuelven
   inmediatamente durante el turno que las provoca. Si no hay un
   objetivo válido, se pierden.
-- Las distancias se expresan en cuadros de 5 pies. Más allá del
-  alcance máximo, los ataques se realizan con desventaja.
+- Las distancias se expresan en cuadros de 5 pies. Las armas a
+  distancia tienen un rango típico y un rango máximo: entre ambos
+  rangos se ataca con desventaja; más allá del máximo no se puede atacar.
 - Los ataques contra objetivos a cubierto se realizan con desventaja.
   Una criatura en línea recta puede dar cobertura a otra.
 - Los ataques de área afectan a aliados y enemigos dentro del área:
@@ -1317,5 +1322,9 @@ Hombres lobo: Cazador de manada. +1 Presencia. Obtienen +1 al ataque cuando un a
 - El descanso corto dura 1 hora: se tiran 3d6 y se recupera en PV una cantidad igual al resultado más alto. También se recuperan los usos de todos los rasgos que tengan un límite de uso por descanso corto.
 - El descanso largo dura 4 horas: se recuperan todos los PV y todos
   los usos de los rasgos.
+- Cada personaje comienza con 2d20 monedas de oro; el Mercader, con 3d20.
+- Las armaduras aumentan los PV máximos: ligera +2, media +4 y pesada +6.
+- Las pociones recuperan 3, 6 o 10 PV según su tamaño; nunca superan
+  los PV máximos.
 
 FIN DEL DOCUMENTO
