@@ -340,11 +340,11 @@ a los monstruos.
 
 La Iniciativa de cada personaje está determinada por su linaje. Cuanto mayor sea su valor, antes actúa.
 
-Hombres gato: 5.
+Felidios: 5.
 Elfos: 4.
-Hombres rana: 3.
+Anuros: 3.
 Humanos: 3.
-Hombres oso: 2.
+Ursaros: 2.
 Enanos: 2.
 Elementales: 2.
 
@@ -1339,10 +1339,10 @@ Linaje             Iniciativa    Característica
 Humanos            3             +1 a elección
 Elfos              4             +1 Sabiduría
 Enanos             2             +1 Vigor
-Elementales        2             +1 Sabiduría
-Hombres gato       5             +1 Vigor
-Hombres rana       3             +1 Vigor
-Hombres oso        2             +1 Vigor
+Elemantis           2             +1 Sabiduría
+Felidios       5             +1 Vigor
+Anuros       3             +1 Vigor
+Ursaros        2             +1 Vigor
 
 HUMANOS — ADAPTABILIDAD
 Una vez por descanso largo, puedes repetir una tirada de Riesgo
@@ -1355,8 +1355,8 @@ permanente y no tiene límite de usos.
 ENANOS — CONSTITUCIÓN PÉTREA
 Una vez por descanso corto, reduces en 2 puntos el daño recibido.
 
-ELEMENTALES — NATURALEZA ELEMENTAL
-Eres un constructo animado por la energía combinada de los cuatro
+ELEMANTIS — NATURALEZA ELEMENTAL
+Eres un autómata elemental animado por la energía combinada de los cuatro
 elementos: tierra, agua, aire y fuego. Esa energía mantiene tu cuerpo
 activo y te da vida. Puedes manifestar pequeñas expresiones de la
 energía elemental, como producir una llama pequeña, enfriar una
@@ -1427,18 +1427,18 @@ Elfos: Maestría con el arco. +1 Sabiduría. +1 al ataque con arco.
 Iniciativa 4.
 Enanos: Constitución pétrea. +1 Vigor. Reducen en 2 el daño recibido
 una vez por descanso corto. Iniciativa 2.
-Elementales: Constructos animados por la energía combinada de tierra,
+Elemantis: Autómatas elementales animados por la energía combinada de tierra,
 agua, aire y fuego. Naturaleza elemental. +1 Sabiduría. Manifestaciones
 elementales menores y +1 a las tiradas de ataque con rasgos de
 conjuro arcano. Iniciativa 2.
-Hombres gato: Reflejos felinos. +1 Vigor. Evitan el daño de un ataque
+Felidios: Reflejos felinos. +1 Vigor. Evitan el daño de un ataque
 una vez por descanso largo y se mueven 2 cuadros adicionales.
 Iniciativa 5.
-Hombres rana: Adaptación anfibia. +1 Vigor. Respiran bajo el agua,
+Anuros: Adaptación anfibia. +1 Vigor. Respiran bajo el agua,
 escalan paredes y techos como terreno difícil sin realizar pruebas,
 no tienen Riesgo por ahogamiento y tienen ventaja al nadar o saltar.
 Iniciativa 3.
-Hombres oso: Fuerza brutal. +1 Vigor. Infligen 1 PV de daño físico
+Ursaros: Fuerza brutal. +1 Vigor. Infligen 1 PV de daño físico
 adicional en combate cuerpo a cuerpo y sus garras son armas
 naturales +1. Iniciativa 2.
 
