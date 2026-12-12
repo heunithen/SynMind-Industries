@@ -1747,5 +1747,32 @@ creación indica elegir un arma y recibir oro, pero no especifica
 expresamente si el arma inicial es gratuita o debe comprarse.
 Esta interpretación queda pendiente de confirmación.
 
-FIN DEL DOCUMENTO
+======================================================================
+23. CONSIDERACIONES PENDIENTES DE RESOLUCIÓN
+======================================================================
 
+1. RESPUESTAS DE MONSTRUOS: RESULTADO NATURAL O TOTAL FINAL
+Durante una simulación contra cuatro Ogros de Guerra se utilizó el
+resultado natural del d20 para determinar las franjas de respuesta,
+porque el perfil distingue expresamente «1 natural» y después
+«2 a 10» y «11 a 14». Sin embargo, la regla general de respuestas
+habla del resultado de la tirada y no especifica si las franjas se
+comparan con el dado natural o con el total final después de sumar
+características y bonificadores. Confirmar qué valor debe utilizarse.
+
+2. DESPLAZAMIENTO FORZADO CUANDO EL OBJETIVO MUERE
+La respuesta de 2 a 10 del Ogro de Guerra causa 2 PV de daño y
+desplaza al personaje 3 cuadros. Durante la simulación, un personaje
+con 2 PV recibió ese daño y llegó a 0 PV. No está especificado si,
+al morir por el daño de una respuesta que también incluye
+desplazamiento, se aplica igualmente el desplazamiento forzado o si
+la muerte interrumpe los efectos restantes de la respuesta.
+
+3. DISTANCIA DE «CERCA» Y «LEJOS» EN EL OGRO DE GUERRA
+El perfil del Ogro de Guerra utiliza «cerca» y «lejos» para determinar
+si una respuesta golpea con el garrote o provoca miedo, y también
+utiliza «un personaje que tenga cerca» en la respuesta de 11 a 14.
+No existe una distancia en cuadros que defina esos términos. Debe
+establecerse cómo determinar cuándo un personaje está cerca o lejos.
+
+FIN DEL DOCUMENTO
