@@ -108,7 +108,8 @@ teletransportado a una ciudad y pierde uno de sus recuerdos.
 RECUERDOS Y CONSECUENCIAS DE LA MUERTE
 
 Cada personaje comienza con cuatro recuerdos, que debe crear durante
-la creación del personaje.
+la creación del personaje. Además, comienza con 2d20 monedas de oro.
+El Mercader comienza con 3d20 monedas de oro.
 
 Cuando un personaje muere:
 - Pierde toda la experiencia acumulada desde que alcanzó su nivel
@@ -826,7 +827,7 @@ ARMADURAS
 
 Las armaduras aumentan los PV máximos del personaje mientras las
 lleva equipadas. Cada personaje puede llevar una sola armadura
- equipada a la vez. Los valores iniciales propuestos son:
+equipada a la vez. Los valores iniciales propuestos son:
 - Armadura ligera: +2 PV máximos.
 - Armadura media: +4 PV máximos.
 - Armadura pesada: +6 PV máximos.
@@ -871,9 +872,11 @@ Magia arcana ofensiva, utiliza Sabiduría.
 Acólito:
 Magia sagrada y curativa, utiliza Presencia.
 
-El daño de los ataques puede ser físico, mágico o psíquico. Se
-resuelve mediante las mismas reglas de ataque que el resto de las
-clases. Algunos monstruos tienen resistencias o inmunidades a tipos
+El daño de los ataques puede ser físico, mágico o psíquico. Las armas
+causan daño físico por defecto. Los ataques de los monstruos utilizan
+los mismos tipos de daño que los ataques de los personajes y deben
+indicar en su perfil cualquier daño mágico o psíquico. Se resuelve
+mediante las mismas reglas de ataque que el resto de las clases. Algunos monstruos tienen resistencias o inmunidades a tipos
 de daño específicos, indicadas en su perfil.
 
 La curación se determina por el rasgo que la permite.
@@ -899,8 +902,11 @@ duración, objetivo y condición de uso.
   resuelve como parte del efecto descrito.
 - Los rasgos obtenidos en nivel 1 pueden utilizarse sin límite,
   salvo que su descripción indique otra cosa.
-- Los rasgos obtenidos después del nivel 1 pueden utilizarse una vez
-  por descanso corto, salvo que su descripción indique otra cosa.
+- Los rasgos activos obtenidos después del nivel 1 pueden utilizarse
+  una vez por descanso corto, salvo que su descripción indique otra
+  cosa.
+- Los rasgos pasivos permanecen activos continuamente y no tienen
+  límite de usos, salvo que su descripción indique otra cosa.
 - El descanso corto recupera los usos de todos los rasgos con límite
   de uso. El descanso largo también recupera todos esos usos.
 
@@ -1014,9 +1020,10 @@ Nivel 4: Owl's Eye.
 Nivel 5: aumento de características y PV, sin rasgo nuevo.
 
 VULTURE'S EYE (SOPORTE, NIVEL 1, PASIVO)
-Aumenta en la mitad, redondeando hacia arriba, el alcance máximo de
-tus ataques con arco. Con el alcance base del arco de 64 cuadros,
-tu alcance máximo pasa a ser 96 cuadros.
+Aumenta en la mitad, redondeando hacia arriba, el rango típico y el
+rango máximo de tus ataques con arco. El arco pasa de un rango típico
+de 32 cuadros y un rango máximo de 64 cuadros a un rango típico de
+48 cuadros y un rango máximo de 96 cuadros.
 
 DOUBLE STRAFE (ATAQUE, NIVEL 1)
 Después de ver el resultado de tu tirada de ataque con arco, puedes
@@ -1042,7 +1049,7 @@ Especialidad: comercio, negociación y recursos.
 PV: 8.
 Característica de ataque: según el arma utilizada.
 
-Nivel 1: Mammonite y Cart Revolution.
+Nivel 1: Mammonite, Cart Revolution y Herrería.
 Nivel 2: Item Appraisal.
 Nivel 3: aumento de características y PV, sin rasgo nuevo.
 Nivel 4: Negociar.
@@ -1064,6 +1071,13 @@ Puedes identificar objetos desconocidos.
 NEGOCIAR (NIVEL 4)
 Compras objetos un 20 % más baratos y vendes objetos un 20 % más caros.
 
+HERRERÍA (SOPORTE, NIVEL 1)
+Puedes refinar armas en una forja utilizando los componentes adecuados.
+Cada refinamiento aumenta en +1 el bonificador de ataque del arma.
+Cada intento tiene un porcentaje de probabilidad de destruir el arma.
+El porcentaje de rotura, los componentes necesarios y cualquier otro
+límite del refinamiento quedan pendientes de definir.
+
 ------------------------------
 LADRÓN
 ------------------------------
@@ -1084,7 +1098,8 @@ Eliminas el envenenamiento de un personaje que puedas tocar.
 DOUBLE ATTACK (ATAQUE, NIVEL 1)
 Cuando atacas con dagas, puedes realizar un segundo ataque. El
 segundo ataque se resuelve por separado y no genera otro uso de
-Double Attack durante el mismo turno.
+Double Attack durante el mismo turno. Si falla, provoca la respuesta
+del monstruo correspondiente, igual que cualquier otro ataque.
 
 IMPROVE DODGE (NIVEL 2, PASIVO)
 Cuando una tirada de Riesgo dependa de tus reflejos, reduces su valor
