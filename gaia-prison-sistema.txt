@@ -1,6 +1,6 @@
 GAIA'S PRISON
 SISTEMA DE JUEGO
-Documento de diseño organizado — versión de prueba
+Documento de diseño — versión de prueba
 11 de diciembre de 2026
 
 ÍNDICE
@@ -145,12 +145,7 @@ Los monstruos entregan experiencia según su categoría:
 - Monstruo medio: 2 XP.
 - Monstruo MVP: 3 XP.
 
-La experiencia se entrega cuando la criatura muere. Se considera que
-un personaje participó si intentó atacar al menos a una criatura del
-conflicto. Todos los participantes que sigan vivos cuando la criatura
-muera reciben la cantidad completa de XP indicada; la experiencia no
-se divide entre los personajes. Un personaje que muera antes de que
-la criatura sea derrotada no recibe la XP de esa criatura.
+La experiencia de cada criatura se entrega cuando esta muere. Un personaje cuenta como participante si intentó atacarla, aunque haya fallado. Todos los participantes que sigan vivos cuando esa criatura sea derrotada reciben la cantidad completa de XP indicada; la experiencia no se divide. Un personaje que muera antes de que la criatura sea derrotada no recibe la XP correspondiente.
 
 XP necesarios para subir de nivel:
 - Nivel 1 a nivel 2: 5 XP.
@@ -293,8 +288,7 @@ turno. Una acción pequeña permite, por ejemplo:
 - Entregar un objeto a un compañero que esté a su alcance.
 - Interactuar brevemente con un objeto o elemento del entorno.
 
-Una acción que requiera tiempo, esfuerzo o una resolución propia puede
-necesitar una acción principal, según lo determine el narrador.
+Las interacciones que requieran tiempo, esfuerzo o una resolución propia pueden consumir una acción principal. El narrador determina qué acciones pequeñas pueden resolverse sin gastar una acción principal.
 
 ENGANCHE Y DESENGANCHE
 
@@ -320,9 +314,7 @@ desenganche y sin recibir daño de reacción.
 
 MOVIMIENTO ESPECIAL
 
-El vuelo, la escalada, la natación, el teletransporte y otras formas
-especiales de movimiento siguen las reglas equivalentes de D&D y las
-condiciones indicadas por el rasgo que las concede.
+El vuelo, la escalada, la natación, el teletransporte y otras formas especiales de movimiento siguen como referencia las reglas de D&D 2024 y las condiciones indicadas por el rasgo que las concede.
 
 Un movimiento especial no elimina por sí mismo el enganche. Si el
 efecto permite desplazarse fuera del alcance de un enemigo sin
@@ -339,17 +331,12 @@ ORDEN DE ACTUACIÓN E INICIATIVA
 
 Los monstruos siempre actúan primero al comenzar cada ronda.
 
-El sistema utiliza como referencia las reglas de D&D 2024 para
-movimiento, tamaños de criaturas, terreno, cobertura y movimiento
-especial, salvo cuando este documento establezca una regla propia.
-
 Después de que hayan actuado todos los monstruos, actúan los
 personajes. La Iniciativa se utiliza únicamente para determinar el
 orden de actuación entre los personajes; no se utiliza para ordenar
 a los monstruos.
 
-La Iniciativa de los personajes depende de su linaje. Cuanto mayor
-sea el valor, antes actúa el personaje.
+La Iniciativa de cada personaje está determinada por su linaje. Cuanto mayor sea su valor, antes actúa.
 
 Hombres gato: 5.
 Elfos: 4.
@@ -524,8 +511,7 @@ EFECTOS Y ESTADOS
 Los estados y efectos se aplican inmediatamente cuando un rasgo,
 ataque o respuesta los provoca. Cada estado se define en la descripción
 del monstruo, objeto o rasgo que lo causa; no existe una regla general
-que determine los efectos concretos de todos los estados. La descripción de cada efecto
-determina sus consecuencias y su duración.
+que determine los efectos concretos de todos los estados. La descripción de cada efecto determina sus consecuencias y su duración.
 
 Si el efecto indica una duración o un momento de finalización, se
 utiliza esa indicación. Si no especifica duración, termina al
@@ -743,8 +729,7 @@ DESCANSO CORTO
 
 Dura 1 hora.
 
-El personaje tira 3d6 y recupera una cantidad de PV igual al
-resultado más alto de los tres dados.
+El personaje tira 3d6 y recupera una cantidad de PV igual al resultado más alto de los tres dados, sin superar sus PV máximos.
 
 Al terminar un descanso corto, recupera los usos de todos los rasgos
 que tengan un límite de uso por descanso corto.
@@ -1244,16 +1229,15 @@ Hombres lobo: Cazador de manada. +1 Presencia. Obtienen +1 al ataque cuando un a
   su descripción. Si no se indica duración, terminan al comienzo
   del siguiente turno de la criatura afectada.
 - Los monstruos fáciles entregan 1 XP, los medios 2 XP y los MVP
-  3 XP al morir. Todos los personajes participantes reciben la
-  cantidad completa; no se divide.
+  3 XP al morir. Reciben esa XP los personajes que hayan intentado
+  atacar a esa criatura y sigan vivos cuando sea derrotada; no se divide.
 - Los personajes comienzan con 4 recuerdos, que deben crear al
   principio. Al morir son teletransportados a una ciudad y pierden
   un recuerdo y la experiencia acumulada desde su nivel actual.
 - Al perder sus 4 recuerdos, el personaje se convierte en un NPC.
 - La progresión de niveles requiere provisionalmente 5, 7, 9 y 11 XP.
 - Cada clase tiene su progresión de rasgos detallada en la sección 15.
-- El descanso corto dura 1 hora: se tiran 3d6 y se recupera el
-  resultado más alto en PV; también se recuperan los rasgos de nivel 1.
+- El descanso corto dura 1 hora: se tiran 3d6 y se recupera en PV una cantidad igual al resultado más alto. También se recuperan los usos de todos los rasgos que tengan un límite de uso por descanso corto.
 - El descanso largo dura 4 horas: se recuperan todos los PV y todos
   los usos de los rasgos.
 
