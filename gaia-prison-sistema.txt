@@ -445,11 +445,13 @@ qué objetivos puede afectar. Si la respuesta requiere un objetivo
 y no existe ningún objetivo válido, la respuesta se pierde y no
 produce efecto.
 
-Una respuesta puede consistir en daño, desplazamiento, movimiento
-del monstruo, recuperación de PV, una mejora temporal u otro efecto
-indicado en su perfil. El monstruo puede aprovechar la respuesta
-para moverse sin desengancharse si así lo indica la descripción de
-esa respuesta.
+Una respuesta puede consistir en uno o varios efectos, como daño,
+desplazamiento, movimiento del monstruo, recuperación de PV, una
+mejora temporal u otro efecto indicado en su perfil. Todos los efectos
+que aparezcan en la respuesta se aplican automáticamente, tal como
+están escritos, sin realizar tiradas adicionales. El monstruo puede
+aprovechar la respuesta para moverse sin desengancharse si así lo
+indica la descripción de esa respuesta.
 
 La respuesta no concede automáticamente un ataque: solo puede
 hacerlo si el perfil del monstruo describe ese efecto y se cumplen
