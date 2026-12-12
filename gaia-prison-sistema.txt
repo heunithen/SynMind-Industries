@@ -283,7 +283,10 @@ utilizarlas para moverse o atacar, en cualquier combinación:
 - Atacar dos veces.
 - Moverse dos veces.
 
-Además, cada personaje dispone de una acción menor por turno. Una acción menor permite, por ejemplo:
+Además, cada personaje dispone de una única acción menor por turno.
+La acción menor es independiente de las dos acciones principales:
+no las sustituye ni se convierte en una acción principal. Puede
+utilizarse, por ejemplo, para:
 - Utilizar un objeto que pueda activarse rápidamente.
 - Cambiar el arma equipada.
 - Entregar un objeto a un compañero que esté a su alcance.
@@ -425,9 +428,11 @@ Las respuestas de los monstruos se activan cuando un personaje falla
 un ataque y el resultado corresponde a una franja de respuesta de
 su perfil.
 
-Las respuestas no consumen acciones del monstruo. Se resuelven
-inmediatamente durante el turno del personaje cuyo ataque provocó
-la respuesta, bajo la dirección del narrador. Si un ataque afecta a
+Las respuestas no consumen acciones ni la reacción del monstruo. Se
+resuelven inmediatamente durante el turno del personaje cuyo ataque
+provocó la respuesta, bajo la dirección del narrador. Son efectos
+propios de los perfiles y se activan por fallar un ataque; no son el
+daño de reacción por abandonar el contacto sin desengancharse. Si un ataque afecta a
 varios monstruos, todos los monstruos afectados pueden ejecutar la
 respuesta que les corresponda, siempre que se cumplan sus condiciones.
 
@@ -1152,8 +1157,10 @@ indicadas para cada paso son:
 - De +4 a +5: 1 %.
 - Desde +5 en adelante, cada refinamiento tiene un 1 % de
   probabilidad de éxito, hasta un máximo de +10.
-Cualquier resultado distinto al porcentaje de éxito indicado es
-un fallo: el arma no aumenta su bonificador.
+Cada intento consume el metal correspondiente y 10 monedas de oro.
+Cualquier resultado distinto al porcentaje de éxito indicado es un
+fallo y destruye el arma. Los metales y sus precios se detallan en
+la sección 13.
 
 ITEM APPRAISAL (NIVEL 2)
 Puedes identificar objetos desconocidos. No puedes utilizar este
@@ -1257,7 +1264,6 @@ Elementales        2             +1 Sabiduría
 Hombres gato       5             +1 Vigor
 Hombres rana       3             +1 Vigor
 Hombres oso        2             +1 Vigor
-Hombres lobo       4             +1 Presencia
 
 HUMANOS — ADAPTABILIDAD
 Una vez por descanso largo, puedes repetir una tirada de Riesgo
