@@ -902,8 +902,6 @@ duración, objetivo, acción necesaria y condición de uso.
   acción principal, salvo que su descripción indique otra cosa.
 - Si un rasgo permite realizar un ataque adicional, ese ataque se
   resuelve según el procedimiento indicado por el propio rasgo.
-- Los rasgos obtenidos en nivel 1 pueden utilizarse sin límite,
-  salvo que su descripción indique otra cosa.
 - Los rasgos activos obtenidos después del nivel 1 pueden utilizarse
   una vez por descanso corto, salvo que su descripción indique otra
   cosa.
@@ -1012,7 +1010,8 @@ encuentren a un máximo de 2 cuadros del Mago. Los enemigos
 revelados se vuelven visibles para todos los personajes. El área de
 detección se desplaza junto con el Mago. El efecto dura una ronda.
 Como mejora, puedes gastar tus dos acciones para ampliar la
-detección a 4 cuadros en todas las direcciones.
+detección a un área cuadrada de 5 por 5 cuadros, con el Mago en
+el cuadro central.
 
 ------------------------------
 ARQUERO
@@ -1046,10 +1045,10 @@ una acción.
 
 ARROW SHOWER (ATAQUE, NIVEL 2)
 Realizas un ataque con arco que afecta un área de 3 por 3 cuadros,
-situada a un máximo de 10 cuadros en cualquier dirección. Afecta a
-todas las criaturas dentro del área, incluidos aliados. Se utiliza
-una sola tirada para todas las criaturas afectadas. Consume dos
-acciones.
+que puedes situar a un máximo de 10 cuadros de distancia, medida
+desde el Arquero. Afecta a todas las criaturas dentro del área,
+incluidos aliados. Se utiliza una sola tirada para todas las
+criaturas afectadas. Consume dos acciones.
 
 OWL'S EYE (NIVEL 4)
 Realizas un único disparo con ventaja contra un objetivo que puedas
@@ -1092,9 +1091,10 @@ indicadas para cada paso son:
 - De +2 a +3: 25 %.
 - De +3 a +4: 5 %.
 - De +4 a +5: 1 %.
-- Los refinamientos posteriores siguen la progresión descendente
-  indicada, hasta un máximo de +10.
-Cada intento tiene una probabilidad de destruir el arma.
+- Desde +5 en adelante, cada refinamiento tiene un 1 % de
+  probabilidad de éxito, hasta un máximo de +10.
+Cualquier resultado distinto al porcentaje de éxito indicado es
+un fallo: el arma no aumenta su bonificador.
 
 ITEM APPRAISAL (NIVEL 2)
 Puedes identificar objetos desconocidos. No puedes utilizar este
@@ -1124,9 +1124,10 @@ Eliminas el envenenamiento que te afecte. Consume una acción.
 
 DOUBLE ATTACK (ATAQUE, NIVEL 1)
 Cuando atacas con dagas, realizas un segundo ataque rápido y
-automático. El segundo ataque se resuelve en la misma tirada que
-el primero. Si falla, provoca una sola respuesta correspondiente
-del monstruo, igual que cualquier otro ataque.
+automático. Ambos ataques se resuelven con la misma tirada y se
+consideran un único impacto: el daño de ambos ataques se suma.
+Si falla, provoca una sola respuesta correspondiente del monstruo,
+igual que cualquier otro ataque.
 
 IMPROVE DODGE (NIVEL 2, PASIVO)
 Cuando una tirada de Riesgo depende de tus reflejos, reduces su valor
@@ -1169,8 +1170,7 @@ descanso largo.
 INCREASE AGI (NIVEL 2, CONJURO)
 Concedes a un compañero o a ti mismo una acción adicional durante
 su próximo turno. Puede utilizarse para atacar o moverse. Activarlo
-consume una acción menor; esta no es una acción pequeña. Se
-recupera tras un descanso corto.
+consume una acción menor. Se recupera tras un descanso corto.
 
 TELEPORT (NIVEL 4, CONJURO)
 Te teletransportas a un punto vacío que puedas ver, situado a un
@@ -1200,17 +1200,15 @@ Hombres oso        2             +1 Vigor
 Hombres lobo       4             +1 Presencia
 
 HUMANOS — ADAPTABILIDAD
-Una vez por sesión, puedes repetir una tirada de Riesgo fallida.
-Debes conservar el segundo resultado. La recuperación también
-aparece indicada como una vez por descanso largo.
+Una vez por descanso largo, puedes repetir una tirada de Riesgo
+fallida. Debes conservar el segundo resultado.
 
 ELFOS — MAESTRÍA CON EL ARCO
 Obtienes +1 al ataque cuando utilizas un arco. El beneficio es
 permanente y no tiene límite de usos.
 
 ENANOS — CONSTITUCIÓN PÉTREA
-Una vez por conflicto, reduces en 2 puntos el daño recibido.
-También se indica que se recupera una vez por descanso corto.
+Una vez por descanso corto, reduces en 2 puntos el daño recibido.
 
 ELEMENTALES — NATURALEZA ELEMENTAL
 Puedes manifestar pequeñas expresiones de tu elemento, como producir
@@ -1277,14 +1275,13 @@ Acólito: 6 PV iniciales. Vigor +1, Sabiduría +2, Presencia +3.
 19. REFERENCIA RÁPIDA DE LINAJES
 ======================================================================
 
-Humanos: Adaptabilidad. +1 a una característica a elección. Repetir
-una tirada de Riesgo fallida una vez por sesión; también figura una
-recuperación por descanso largo. Iniciativa 3.
+Humanos: Adaptabilidad. +1 a una característica a elección. Pueden
+repetir una tirada de Riesgo fallida una vez por descanso largo.
+Iniciativa 3.
 Elfos: Maestría con el arco. +1 Sabiduría. +1 al ataque con arco.
 Iniciativa 4.
 Enanos: Constitución pétrea. +1 Vigor. Reducen en 2 el daño recibido
-una vez por conflicto; también figura recuperación por descanso
-corto. Iniciativa 2.
+una vez por descanso corto. Iniciativa 2.
 Elementales: Naturaleza elemental. +1 Sabiduría. Manifestaciones
 elementales menores y +1 a las tiradas de ataque con rasgos de
 conjuro arcano. Iniciativa 2.
@@ -1315,26 +1312,8 @@ naturales +1. Iniciativa 4.
    consumibles cuando se incorporen al sistema.
 5. Completar los efectos particulares de los objetos que todavía no
    tengan una descripción propia.
-6. Humanos: aclarar si Adaptabilidad se recupera una vez por sesión
-   o una vez por descanso largo.
-7. Enanos: aclarar cómo se combinan el límite de una vez por conflicto
-   y la recuperación indicada por descanso corto.
-8. Increase AGI: definir qué significa "acción menor" y cómo se
-   diferencia de una acción principal y una acción pequeña.
-9. Herrería: aclarar si los porcentajes indicados son probabilidades
-   de éxito o de destrucción, y especificar la probabilidad de rotura
-   para cada refinamiento. Definir también los metales necesarios.
-10. Herrería: especificar la probabilidad de éxito de los refinamientos
-    posteriores a +4, ya que "y así sucesivamente" no determina valores.
-11. Double Attack: confirmar que ambos ataques comparten la misma
-    tirada y aclarar cómo se aplica el daño a cada uno.
-12. Sight: precisar si el alcance mejorado de 4 cuadros es un radio
-    desde el Mago y cómo se mide en la cuadrícula.
-13. Arrow Shower: precisar desde qué punto se miden los 10 cuadros
-    hasta el área de 3 por 3.
-14. Confirmar si los rasgos activos de nivel 1 que tienen recuperación
-    explícita (por ejemplo Fire Wall y Endure) mantienen ese límite
-    aunque la regla general permita usos ilimitados en nivel 1.
+6. Herrería: definir qué metales se necesitan para cada
+   refinamiento y si un intento fallido puede destruir el arma.
 
 ======================================================================
 21. RESUMEN DE REGLAS
