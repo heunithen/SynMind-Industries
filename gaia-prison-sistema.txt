@@ -1589,8 +1589,10 @@ RASGOS DE CLASE
 ARMA EQUIPADA
 Bastón: bonificador +1, alcance cuerpo a cuerpo de 1 cuadro.
 Ataques con rasgos de conjuro arcano: 1d20 + 5 (Sabiduría +4 y
-bonificador +1 del linaje Elemental). El bonificador del bastón no
-se suma a estos ataques de conjuro.
+bonificador +1 del linaje Elemental). El documento no especifica
+expresamente si el bonificador del bastón se suma a los ataques de
+conjuro; por eso no se ha incluido en este cálculo y queda pendiente
+de confirmar.
 
 EQUIPO E INVENTARIO
 Armadura: ninguna.
@@ -1731,7 +1733,9 @@ Los cuatro personajes cumplen las reglas de creación de nivel 1:
 - Las armas elegidas están permitidas para sus clases y sus
   bonificadores coinciden con la sección 12.
 - Los bonificadores de ataque se calculan sumando característica,
-  arma y, cuando corresponde, el bonificador de linaje.
+  arma y, cuando corresponde, el bonificador de linaje. En el Mago
+  queda pendiente confirmar si el bonificador del bastón se suma
+  también a los ataques de conjuro.
 - No se han añadido aumentos de niveles posteriores.
 - Ninguno lleva armadura ni objetos adicionales.
 
