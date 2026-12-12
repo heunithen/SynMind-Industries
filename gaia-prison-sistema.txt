@@ -719,6 +719,29 @@ Inmunidad: daño físico.
 - Habilidad automática: si termina una ronda sin recibir daño,
   se vuelve intangible hasta el comienzo de su siguiente turno.
 
+
+OGRO DE GUERRA
+PV: 12.
+Movimiento: 5 cuadros por acción.
+Tipo de combate: cuerpo a cuerpo.
+Daño de reacción: 2 PV de daño físico.
+Resistencias: ninguna.
+Inmunidades: ninguna.
+- 1 natural: si el personaje que falló el ataque está cerca, el ogro
+  lo golpea con su garrote y le causa 4 PV de daño físico. Si está
+  lejos, el ogro ruge en su dirección y el personaje queda asustado
+  durante todo el combate. Mientras esté asustado, realiza sus
+  tiradas con desventaja.
+- 2 a 10: el ogro golpea al personaje con su cuerpo, le causa 2 PV
+  de daño y lo desplaza 3 cuadros en cualquier dirección. Si no
+  puede desplazarse, recibe 1 PV de daño adicional.
+- 11 a 14: el ogro golpea por 1 PV de daño a un personaje que tenga
+  cerca y después retrocede 2 cuadros sin necesidad de desengancharse.
+- Habilidad automática: si termina una ronda sin recibir daño,
+  entra en furia al comienzo de la siguiente ronda. Mientras está
+  enfurecido, sus respuestas que causan daño infligen 1 PV adicional.
+  El efecto dura hasta el principio de su siguiente turno.
+
 MONSTRUOS MVP — 3 XP
 
 MINOTAURO CARMESÍ
