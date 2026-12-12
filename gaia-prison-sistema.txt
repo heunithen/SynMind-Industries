@@ -1356,11 +1356,14 @@ ENANOS — CONSTITUCIÓN PÉTREA
 Una vez por descanso corto, reduces en 2 puntos el daño recibido.
 
 ELEMENTALES — NATURALEZA ELEMENTAL
-Puedes manifestar pequeñas expresiones de tu elemento, como producir
-una llama pequeña, enfriar una superficie o mover una pequeña
-cantidad de agua. Además, obtienes +1 a las tiradas de ataque con
-rasgos de conjuro arcano. Las manifestaciones menores no tienen una
-duración ni un límite de uso especificados. El +1 es permanente.
+Eres un constructo animado por la energía combinada de los cuatro
+elementos: tierra, agua, aire y fuego. Esa energía mantiene tu cuerpo
+activo y te da vida. Puedes manifestar pequeñas expresiones de la
+energía elemental, como producir una llama pequeña, enfriar una
+superficie o mover una pequeña cantidad de agua. Además, obtienes
++1 a las tiradas de ataque con rasgos de conjuro arcano. Las
+manifestaciones menores no tienen una duración ni un límite de uso
+especificados. El +1 es permanente.
 
 HOMBRES GATO — REFLEJOS FELINOS
 Puedes evitar el daño de un ataque una vez por descanso largo.
@@ -1424,7 +1427,8 @@ Elfos: Maestría con el arco. +1 Sabiduría. +1 al ataque con arco.
 Iniciativa 4.
 Enanos: Constitución pétrea. +1 Vigor. Reducen en 2 el daño recibido
 una vez por descanso corto. Iniciativa 2.
-Elementales: Naturaleza elemental. +1 Sabiduría. Manifestaciones
+Elementales: Constructos animados por la energía combinada de tierra,
+agua, aire y fuego. Naturaleza elemental. +1 Sabiduría. Manifestaciones
 elementales menores y +1 a las tiradas de ataque con rasgos de
 conjuro arcano. Iniciativa 2.
 Hombres gato: Reflejos felinos. +1 Vigor. Evitan el daño de un ataque
