@@ -26,6 +26,7 @@ Documento de diseño — versión de prueba
 19. Referencia rápida de linajes
 20. Puntos pendientes de revisión
 21. Resumen de reglas
+22. Personajes de ejemplo
 
 ======================================================================
 1. CONCEPTO DEL SISTEMA
@@ -1487,4 +1488,260 @@ naturales +1. Iniciativa 2.
   Existen además antídotos, tónicos, pociones de rapidez y concentración,
   y bombas de humo, con los efectos y precios indicados en la sección 13.
 
+======================================================================
+22. PERSONAJES DE EJEMPLO
+======================================================================
+
+Los siguientes personajes son ejemplos completos de creación en nivel
+1. Cada uno utiliza una clase y un linaje diferentes. Las tiradas de
+oro son resultados de ejemplo de 2d20. Para calcular el saldo, se ha
+descontado el precio del arma elegida del oro inicial.
+
+PERSONAJE 1: DORAN PIEDRAFRÍA
+----------------------------------------
+
+Clase: Espadachín.
+Linaje: Enano.
+Nivel: 1.
+Experiencia: 0 XP.
+Iniciativa: 2.
+Recuerdos: 4 de 4.
+
+CARACTERÍSTICAS
+Vigor: +4 (clase +3, linaje +1).
+Sabiduría: +1.
+Presencia: +2.
+
+PUNTOS DE VIDA
+PV actuales: 10.
+PV máximos: 10.
+
+RASGO DE LINAJE
+Constitución pétrea: una vez por descanso corto, reduce en 2 puntos
+el daño recibido.
+
+RASGOS DE CLASE
+- Guardia protectora: una vez por ronda, puede recibir en su lugar
+  el daño que iba a recibir un aliado adyacente. Se activa como
+  reacción antes de aplicar resistencias, inmunidades y PV temporales.
+- Bash: ataque físico que consume una acción. Si acierta, causa
+  1 PV adicional de daño.
+- Magnum Break: ataque físico contra todos los enemigos adyacentes,
+  incluidas las diagonales. Cada enemigo recibe el daño normal del
+  ataque. Consume dos acciones.
+
+ARMA EQUIPADA
+Espada: bonificador +1, alcance 1 cuadro.
+Ataque cuerpo a cuerpo: 1d20 + 5 (Vigor +4 y espada +1).
+
+EQUIPO E INVENTARIO
+Armadura: ninguna.
+Objetos: ninguno.
+Espacios de inventario: 1 de 7 ocupado por la espada.
+Oro inicial: 17 + 9 = 26.
+Compra de espada: 25 oro.
+Oro disponible: 1.
+
+RECUERDOS
+1. Recuerda el sonido de un martillo golpeando el metal en la forja
+   de su familia.
+2. Recuerda haber jurado proteger a su hermana menor.
+3. Recuerda una puerta de piedra que nunca consiguió abrir.
+4. Recuerda el rostro de alguien que lo llamó cobarde antes de partir.
+
+PERSONAJE 2: NAIRA BRASA AZUL
+----------------------------------------
+
+Clase: Mago.
+Linaje: Elemental.
+Nivel: 1.
+Experiencia: 0 XP.
+Iniciativa: 2.
+Recuerdos: 4 de 4.
+
+CARACTERÍSTICAS
+Vigor: +1.
+Sabiduría: +4 (clase +3, linaje +1).
+Presencia: +2.
+
+PUNTOS DE VIDA
+PV actuales: 6.
+PV máximos: 6.
+
+RASGO DE LINAJE
+Naturaleza elemental: puede manifestar pequeñas expresiones de su
+elemento, como producir una llama pequeña, enfriar una superficie
+o mover una pequeña cantidad de agua. Además, obtiene +1 a las
+tiradas de ataque con rasgos de conjuro arcano. Este bonificador
+se aplica a sus ataques arcanos.
+
+RASGOS DE CLASE
+- Fire Bolt: ataque mágico de fuego contra un objetivo a un máximo
+  de 24 cuadros. Si acierta, causa 1 PV adicional al comienzo del
+  siguiente turno del objetivo.
+- Cold Bolt: ataque mágico de hielo contra un objetivo a un máximo
+  de 24 cuadros. Si acierta, lo congela hasta el comienzo de su
+  siguiente turno; mientras está congelado no puede moverse.
+- Lightning Bolt: ataque mágico eléctrico contra un objetivo a un
+  máximo de 24 cuadros. Si acierta, reduce a la mitad el movimiento
+  del monstruo durante su siguiente turno, redondeando hacia abajo.
+
+ARMA EQUIPADA
+Bastón: bonificador +1, alcance cuerpo a cuerpo de 1 cuadro.
+Ataques con rasgos de conjuro arcano: 1d20 + 5 (Sabiduría +4 y
+bonificador +1 del linaje Elemental). El bonificador del bastón no
+se suma a estos ataques de conjuro.
+
+EQUIPO E INVENTARIO
+Armadura: ninguna.
+Objetos: ninguno.
+Espacios de inventario: 1 de 7 ocupado por el bastón.
+Oro inicial: 8 + 20 = 28.
+Compra de bastón: 15 oro.
+Oro disponible: 13.
+
+RECUERDOS
+1. Recuerda haber despertado junto a una hoguera que no se consumía.
+2. Recuerda una voz que le enseñó a controlar una pequeña llama.
+3. Recuerda el olor de la lluvia sobre la piedra caliente.
+4. Recuerda que alguien le pidió que nunca utilizara su poder para
+   dominar a otros.
+
+PERSONAJE 3: ELIAN VIENTOALTO
+----------------------------------------
+
+Clase: Arquero.
+Linaje: Elfo.
+Nivel: 1.
+Experiencia: 0 XP.
+Iniciativa: 4.
+Recuerdos: 4 de 4.
+
+CARACTERÍSTICAS
+Vigor: +3.
+Sabiduría: +3 (clase +2, linaje +1).
+Presencia: +1.
+
+PUNTOS DE VIDA
+PV actuales: 6.
+PV máximos: 6.
+
+RASGO DE LINAJE
+Maestría con el arco: obtiene +1 al ataque cuando utiliza un arco.
+El beneficio es permanente.
+
+RASGOS DE CLASE
+- Vulture's Eye: aumenta en un 50 %, redondeando hacia arriba,
+  el rango típico y máximo de sus ataques con arco. Su rango típico
+  es 48 cuadros y su rango máximo es 96 cuadros.
+- Double Strafe: después de ver el resultado de una tirada de ataque
+  con arco, puede sumar +2 al resultado antes de resolver el impacto
+  o la respuesta del monstruo. Consume una acción.
+
+ARMA EQUIPADA
+Arco: bonificador +2.
+Rango típico: 48 cuadros.
+Rango máximo: 96 cuadros.
+Ataque con arco: 1d20 + 6 (Vigor +3, arco +2 y linaje +1).
+Puede utilizar Double Strafe para sumar +2 al resultado, pagando
+una acción.
+
+EQUIPO E INVENTARIO
+Armadura: ninguna.
+Objetos: ninguno.
+Espacios de inventario: 1 de 7 ocupado por el arco.
+Oro inicial: 19 + 20 = 39.
+Compra de arco: 35 oro.
+Oro disponible: 4.
+
+RECUERDOS
+1. Recuerda una canción que su madre cantaba al amanecer.
+2. Recuerda haber seguido durante días las huellas de un ciervo blanco.
+3. Recuerda el primer arco que fabricó con sus propias manos.
+4. Recuerda una promesa de regresar a un bosque que ya no puede
+   encontrar.
+
+PERSONAJE 4: SIRA ZARPALUZ
+----------------------------------------
+
+Clase: Ladrón.
+Linaje: Hombre gato.
+Nivel: 1.
+Experiencia: 0 XP.
+Iniciativa: 5.
+Recuerdos: 4 de 4.
+
+CARACTERÍSTICAS
+Vigor: +4 (clase +3, linaje +1).
+Sabiduría: +2.
+Presencia: +1.
+
+PUNTOS DE VIDA
+PV actuales: 8.
+PV máximos: 8.
+
+RASGO DE LINAJE
+Reflejos felinos: puede evitar el daño de un ataque una vez por
+descanso largo. Su movimiento aumenta permanentemente en 2 cuadros,
+por lo que dispone de 7 cuadros por acción de movimiento.
+
+RASGOS DE CLASE
+- Detoxify: elimina el envenenamiento que la afecte. Consume una
+  acción.
+- Double Attack: cuando ataca con dagas a un monstruo que está
+  enganchado con otro personaje, realiza un segundo ataque rápido
+  y automático. Ambos ataques utilizan la misma tirada y se
+  consideran un único impacto. Duplica el daño que corresponda
+  al resultado, incluidos los bonificadores de daño. Si falla,
+  provoca una sola respuesta del monstruo.
+
+ARMA EQUIPADA
+Daga: bonificador +1, alcance 1 cuadro.
+Ataque con daga: 1d20 + 5 (Vigor +4 y daga +1).
+Double Attack solo se activa cuando el monstruo está enganchado
+con otro personaje.
+
+EQUIPO E INVENTARIO
+Armadura: ninguna.
+Objetos: ninguno.
+Espacios de inventario: 1 de 7 ocupado por la daga.
+Oro inicial: 1 + 9 = 10.
+Compra de daga: 10 oro.
+Oro disponible: 0.
+
+RECUERDOS
+1. Recuerda haber robado una llave sin saber qué puerta abría.
+2. Recuerda una persecución por los tejados de una ciudad.
+3. Recuerda a un compañero que decidió confiar en ella.
+4. Recuerda el sonido de una campana que siempre anunciaba problemas.
+
+VERIFICACIÓN DE LOS PERSONAJES
+
+Los cuatro personajes cumplen las reglas de creación de nivel 1:
+- Cada uno tiene una clase y un linaje diferentes.
+- Las características parten de la distribución indicada por la clase
+  y reciben el +1 correspondiente al linaje.
+- Los PV iniciales coinciden con los de su clase.
+- Cada uno tiene cuatro recuerdos y 0 XP acumulada.
+- Todos reciben los rasgos de nivel 1 que corresponden a su clase.
+- Ninguno supera el máximo general de cinco rasgos contando el
+  rasgo de linaje. El Espadachín y el Mago tienen tres rasgos de
+  clase y uno de linaje; el Arquero y el Ladrón tienen dos rasgos
+  de clase y uno de linaje.
+- Las armas elegidas están permitidas para sus clases y sus
+  bonificadores coinciden con la sección 12.
+- Los bonificadores de ataque se calculan sumando característica,
+  arma y, cuando corresponde, el bonificador de linaje.
+- No se han añadido aumentos de niveles posteriores.
+- Ninguno lleva armadura ni objetos adicionales.
+
+NOTA SOBRE EL EQUIPO INICIAL
+
+Para estos ejemplos se ha interpretado que el personaje compra el
+arma elegida con su oro inicial, descontando su precio. La regla de
+creación indica elegir un arma y recibir oro, pero no especifica
+expresamente si el arma inicial es gratuita o debe comprarse.
+Esta interpretación queda pendiente de confirmación.
+
 FIN DEL DOCUMENTO
+
