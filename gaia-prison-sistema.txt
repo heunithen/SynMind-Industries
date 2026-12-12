@@ -145,10 +145,12 @@ Los monstruos entregan experiencia según su categoría:
 - Monstruo medio: 2 XP.
 - Monstruo MVP: 3 XP.
 
-La experiencia se entrega cuando la criatura muere. Todos los
-personajes que participan en el conflicto reciben la cantidad completa
-de XP indicada para esa criatura. La experiencia no se divide entre
-los personajes.
+La experiencia se entrega cuando la criatura muere. Se considera que
+un personaje participó si intentó atacar al menos a una criatura del
+conflicto. Todos los participantes que sigan vivos cuando la criatura
+muera reciben la cantidad completa de XP indicada; la experiencia no
+se divide entre los personajes. Un personaje que muera antes de que
+la criatura sea derrotada no recibe la XP de esa criatura.
 
 XP necesarios para subir de nivel:
 - Nivel 1 a nivel 2: 5 XP.
@@ -257,7 +259,11 @@ adyacencia.
 
 OBSTÁCULOS Y TERRENO
 
-Se utilizan las reglas de terreno y movimiento de D&D:
+Se utilizan como referencia las reglas de D&D 2024 para terreno,
+tamaños de criaturas, cobertura y movimiento especial, salvo cuando
+este documento establezca una regla propia.
+
+Reglas de terreno y movimiento:
 - Una casilla bloqueada por una pared u obstáculo sólido no puede
   atravesarse ni ocuparse.
 - El terreno difícil cuesta el doble de movimiento: cada cuadro
@@ -592,8 +598,8 @@ HABILIDAD AUTOMÁTICA
 Cada monstruo tiene una única habilidad automática propia, descrita
 en su perfil.
 
-Si el monstruo termina una ronda sin haber recibido daño, activa esa
-habilidad y realiza su efecto. La habilidad puede causar daño,
+Si el monstruo no recibe daño durante una ronda, activa esa habilidad
+al comienzo de la siguiente ronda y realiza su efecto. La habilidad puede causar daño,
 recuperar PV o producir otro efecto, incluidos efectos de estado o
 incapacitación.
 
@@ -738,8 +744,8 @@ Dura 1 hora.
 El personaje tira 3d6 y recupera una cantidad de PV igual al
 resultado más alto de los tres dados.
 
-Al terminar un descanso corto, recupera los usos de sus rasgos
-obtenidos en nivel 1.
+Al terminar un descanso corto, recupera los usos de todos los rasgos
+que tengan un límite de uso por descanso corto.
 
 DESCANSO LARGO
 
@@ -747,6 +753,9 @@ Dura 4 horas.
 
 El personaje recupera todos sus PV y todos los usos de sus rasgos,
 sin importar el nivel en que los obtuvo.
+
+Los descansos pueden realizarse en cualquier lugar fuera de un
+conflicto. No es posible descansar durante un conflicto.
 
 ======================================================================
 12. ARMAS
@@ -851,8 +860,8 @@ duración, objetivo y condición de uso.
   salvo que su descripción indique otra cosa.
 - Los rasgos obtenidos después del nivel 1 pueden utilizarse una vez
   por descanso corto, salvo que su descripción indique otra cosa.
-- El descanso corto recupera los usos de los rasgos con límite de uso.
-  El descanso largo también recupera todos esos usos.
+- El descanso corto recupera los usos de todos los rasgos con límite
+  de uso. El descanso largo también recupera todos esos usos.
 
 La declaración de un rasgo depende de su efecto: los rasgos que
 modifican una tirada deben declararse en el momento indicado por
