@@ -130,7 +130,7 @@ recuperar PV.
 2. Elegir un linaje y aplicar su +1 a característica.
 3. Recibir los PV iniciales correspondientes a la clase.
 4. Obtener el rasgo de linaje.
-5. Obtener los dos rasgos iniciales de clase.
+5. Obtener los rasgos iniciales de clase indicados por la progresión de cada clase. El Mago comienza con tres rasgos de nivel 1; esta excepción específica prevalece sobre la regla general.
 6. Elegir un arma permitida para la clase.
 7. Registrar el bonificador del arma y el equipo.
 
@@ -157,8 +157,10 @@ XP necesarios para subir de nivel:
 - Nivel 4 a nivel 5: 11 XP.
 
 Estos valores son provisionales. La experiencia necesaria se acumula
-desde el nivel actual. Cuando el personaje muere, pierde la experiencia
-acumulada desde que alcanzó ese nivel, pero conserva el nivel.
+desde el nivel actual. Al subir de nivel, cualquier XP sobrante se
+pierde y el contador comienza desde cero para el siguiente nivel.
+Cuando el personaje muere, pierde la experiencia acumulada desde que
+alcanzó ese nivel, pero conserva el nivel.
 
 PROGRESIÓN DE NIVELES
 
@@ -262,7 +264,8 @@ Se utilizan las reglas de terreno y movimiento de D&D:
   recorrido en ese terreno consume 2 cuadros de movimiento.
 - El movimiento diagonal mantiene su coste normal, salvo que el
   terreno sea difícil.
-- Las criaturas ocupan el espacio que corresponda a su tamaño.
+- Las criaturas ocupan el espacio que corresponda a su tamaño,
+  utilizando las dimensiones y reglas de tamaño de D&D 2024.
   No se puede atravesar una casilla ocupada por otra criatura.
 - Una criatura puede intentar pasar por un espacio demasiado estrecho
   para su tamaño si el espacio permite físicamente hacerlo. Cada
@@ -329,6 +332,10 @@ desengancharse.
 ORDEN DE ACTUACIÓN E INICIATIVA
 
 Los monstruos siempre actúan primero al comenzar cada ronda.
+
+El sistema utiliza como referencia las reglas de D&D 2024 para
+movimiento, tamaños de criaturas, terreno, cobertura y movimiento
+especial, salvo cuando este documento establezca una regla propia.
 
 Después de que hayan actuado todos los monstruos, actúan los
 personajes. La Iniciativa se utiliza únicamente para determinar el
@@ -456,7 +463,7 @@ Se utilizan dos situaciones de cobertura:
 - Al descubierto: no hay un obstáculo ni una criatura que le
   proporcione cobertura.
 
-Una criatura situada en línea recta entre el atacante y el objetivo
+Una criatura situada en línea directa entre el atacante y el objetivo
 proporciona cobertura a la criatura que está detrás. La cobertura
 no convierte a una criatura en un objetivo imposible, pero impone
 desventaja al ataque.
@@ -507,7 +514,9 @@ Vigor +3 y arco +2:
 EFECTOS Y ESTADOS
 
 Los estados y efectos se aplican inmediatamente cuando un rasgo,
-ataque o respuesta los provoca. La descripción de cada efecto
+ataque o respuesta los provoca. Cada estado se define en la descripción
+del monstruo, objeto o rasgo que lo causa; no existe una regla general
+que determine los efectos concretos de todos los estados. La descripción de cada efecto
 determina sus consecuencias y su duración.
 
 Si el efecto indica una duración o un momento de finalización, se
@@ -783,8 +792,21 @@ automáticamente bonificadores a las tiradas.
 El equipo y las armaduras deben expresar sus efectos mediante
 beneficios propios.
 
-No hay una tabla general definida para armaduras, objetos
-consumibles, herramientas o equipamiento especial.
+INVENTARIO Y ESPACIOS
+
+Cada personaje dispone de 7 espacios de inventario. El Mercader
+dispone de 10 espacios.
+
+Los objetos que están equipados no ocupan espacios de inventario,
+como las armas y armaduras equipadas. Los objetos que pueden
+utilizarse durante un combate ocupan 1 espacio cada uno. Los objetos
+pequeños pueden agruparse en lotes de hasta 10 unidades por espacio.
+
+ARMADURAS Y CONSUMIBLES
+
+Las armaduras aumentan los PV del personaje. Las pociones recuperan
+PV. Las armas tienen un bonificador que se suma a la tirada de ataque.
+Los efectos de los demás objetos se definirán individualmente.
 
 ======================================================================
 14. MAGIA
@@ -825,10 +847,12 @@ duración, objetivo y condición de uso.
   una acción pequeña o que concede una acción adicional.
 - Si un rasgo permite realizar un ataque adicional, ese ataque se
   resuelve como parte del efecto descrito.
-- Si un rasgo no indica un límite de usos, puede utilizarse una vez
-  por turno. Los rasgos pasivos no tienen límite de activación.
-- El descanso corto recupera los usos de los rasgos obtenidos en
-  nivel 1. El descanso largo recupera los usos de todos los rasgos.
+- Los rasgos obtenidos en nivel 1 pueden utilizarse sin límite,
+  salvo que su descripción indique otra cosa.
+- Los rasgos obtenidos después del nivel 1 pueden utilizarse una vez
+  por descanso corto, salvo que su descripción indique otra cosa.
+- El descanso corto recupera los usos de los rasgos con límite de uso.
+  El descanso largo también recupera todos esos usos.
 
 La declaración de un rasgo depende de su efecto: los rasgos que
 modifican una tirada deben declararse en el momento indicado por
@@ -1052,7 +1076,10 @@ reacción y no requiere desengancharse.
 ======================================================================
 
 Cada personaje elige un linaje y recibe su rasgo correspondiente.
-Este rasgo cuenta dentro del máximo de cinco rasgos del personaje.
+El rasgo de linaje cuenta dentro del máximo general de cinco rasgos
+del personaje. Las excepciones indicadas en la progresión de cada
+clase prevalecen sobre este máximo general. El Mago puede tener cinco
+rasgos de clase además de su rasgo de linaje.
 El linaje también determina la Iniciativa del personaje.
 
 HUMANOS — ADAPTABILIDAD
@@ -1108,7 +1135,7 @@ La ficha debe incluir:
 - Presencia.
 - PV actuales y máximos.
 - Rasgo de linaje.
-- Los rasgos de clase correspondientes a su clase (cuatro; el Mago tiene cinco por ahora).
+- Los rasgos de clase correspondientes a su clase, según su progresión. El Mago tiene cinco rasgos de clase.
 - Arma equipada.
 - Bonificador del arma.
 - Objetos y armaduras.
@@ -1147,11 +1174,10 @@ Hombres lobo: Cazador de manada. +1 Presencia. Obtienen +1 al ataque cuando un a
    de nivel se mantienen después de las pruebas.
 3. Confirmar si los alcances elegidos para armas y capacidades
    funcionan correctamente durante las pruebas de combate.
-4. Definir los detalles particulares de estados que todavía no tengan
-   una descripción propia, cuando se incorporen nuevos rasgos o
-   monstruos.
-5. Revisar si las respuestas de monstruos necesitan una regla
-   adicional cuando una misma respuesta describa más de un efecto.
+4. Definir individualmente los efectos de nuevos estados, objetos y
+   consumibles cuando se incorporen al sistema.
+5. Completar los efectos particulares de los objetos que todavía no
+   tengan una descripción propia.
 
 ======================================================================
 21. RESUMEN DE REGLAS
