@@ -130,7 +130,7 @@ recuperar PV.
 2. Elegir un linaje y aplicar su +1 a característica.
 3. Recibir los PV iniciales correspondientes a la clase.
 4. Obtener el rasgo de linaje.
-5. Obtener los rasgos iniciales de clase indicados por la progresión de cada clase. El Mago y el Espadachín comienzan con tres rasgos de nivel 1; estas excepciones específicas prevalecen sobre la regla general.
+5. Obtener los rasgos iniciales de clase indicados por la progresión de cada clase. El Mago, el Espadachín y el Mercader comienzan con tres rasgos de nivel 1; estas excepciones específicas prevalecen sobre la regla general.
 6. Elegir un arma permitida para la clase.
 7. Registrar el bonificador del arma y el equipo.
 8. Recibir el oro inicial: 2d20 monedas de oro. El Mercader recibe
@@ -283,14 +283,13 @@ utilizarlas para moverse o atacar, en cualquier combinación:
 - Atacar dos veces.
 - Moverse dos veces.
 
-Además, cada personaje puede realizar una acción pequeña durante su
-turno. Una acción pequeña permite, por ejemplo:
+Además, cada personaje dispone de una acción menor por turno. Una acción menor permite, por ejemplo:
 - Utilizar un objeto que pueda activarse rápidamente.
 - Cambiar el arma equipada.
 - Entregar un objeto a un compañero que esté a su alcance.
 - Interactuar brevemente con un objeto o elemento del entorno.
 
-Las interacciones que requieran tiempo, esfuerzo o una resolución propia pueden consumir una acción principal. El narrador determina qué acciones pequeñas pueden resolverse sin gastar una acción principal.
+Las interacciones que requieran tiempo, esfuerzo o una resolución propia pueden consumir una acción principal. El narrador determina qué interacciones pueden resolverse como acción menor sin gastar una acción principal.
 
 ENGANCHE Y DESENGANCHE
 
@@ -301,12 +300,13 @@ Para abandonar el contacto sin recibir daño de reacción, debe gastar
 una acción en desengancharse. Desengancharse es una acción
 independiente y no incluye movimiento.
 
-Si intenta moverse sin desengancharse, recibe daño de reacción. Si
-hay varios enemigos enganchados con la criatura que se mueve, solo
-uno de ellos puede causar daño de reacción por ese movimiento.
-Después de que la criatura se desenganche, los demás enemigos con
-los que estaba enganchada quedan libres de moverse sin provocar
-otra reacción por ese mismo desplazamiento.
+Si intenta moverse sin desengancharse, cada enemigo con el que esté
+enganchada puede aplicar su daño de reacción, pero solo uno puede
+hacerlo por ese desplazamiento. El daño de reacción es automático y
+se resuelve como la reacción del monstruo, utilizando el daño
+indicado en su perfil. Cada monstruo puede utilizar esta reacción
+una vez por ronda. Solo puede hacerlo si todavía tiene disponible
+su reacción y si su perfil indica que causa daño de reacción.
 
 Esta regla se aplica tanto a personajes como a monstruos.
 
@@ -342,7 +342,6 @@ La Iniciativa de cada personaje está determinada por su linaje. Cuanto mayor se
 
 Hombres gato: 5.
 Elfos: 4.
-Hombres lobo: 4.
 Hombres rana: 3.
 Humanos: 3.
 Hombres oso: 2.
@@ -513,6 +512,11 @@ Estas propiedades se aplican después de determinar el daño y sumar
 los bonificadores correspondientes.
 
 El bonificador del arma se suma a la tirada de ataque, no al daño.
+
+La lanza puede atacar a un objetivo situado a 2 cuadros. Atacar desde
+esa distancia no genera enganche con el objetivo, porque las casillas
+no son adyacentes. El enganche solo se produce cuando las casillas
+se tocan por un lado o por un vértice.
 Por defecto, las armas causan daño físico. Los rasgos y capacidades
 mágicas o psíquicas causan el tipo de daño que indique su descripción.
 Los ataques de los monstruos siguen la misma clasificación: son de
@@ -811,10 +815,8 @@ descripción.
 ======================================================================
 
 Los objetos proporcionan beneficios específicos. No añaden
-automáticamente bonificadores a las tiradas.
-
-El equipo y las armaduras deben expresar sus efectos mediante
-beneficios propios.
+automáticamente bonificadores generales a las tiradas. Cada objeto
+indica su efecto, coste y forma de uso.
 
 INVENTARIO Y ESPACIOS
 
@@ -830,37 +832,92 @@ ARMADURAS
 
 Las armaduras aumentan los PV máximos del personaje mientras las
 lleva equipadas. Cada personaje puede llevar una sola armadura
-equipada a la vez. Los valores iniciales propuestos son:
-- Armadura ligera: +2 PV máximos.
-- Armadura media: +4 PV máximos.
-- Armadura pesada: +6 PV máximos.
+equipada a la vez.
+- Armadura ligera: +2 PV máximos. Precio: 40 monedas de oro.
+- Armadura media: +4 PV máximos. Precio: 80 monedas de oro.
+- Armadura pesada: +6 PV máximos. Precio: 120 monedas de oro.
 
-Estos valores son provisionales y se revisarán durante las pruebas.
 Al equipar o retirar una armadura, se ajustan los PV máximos. Los PV
 actuales no pueden superar el nuevo máximo.
 
-POCIONES
+POCIONES Y CONSUMIBLES
 
-Las pociones son consumibles y se gastan al utilizarlas. Su uso rápido
-consume una acción pequeña.
-- Poción pequeña: recupera 3 PV.
-- Poción mediana: recupera 6 PV.
-- Poción grande: recupera 10 PV.
+Las pociones y consumibles se gastan al utilizarlos. Su uso consume
+una acción menor, salvo que el objeto indique otra cosa.
 
-Una poción nunca permite superar los PV máximos del personaje. No
-existe un límite adicional de uso por descanso: el límite depende
-de las pociones que el personaje tenga en su inventario.
+Poción pequeña — 10 monedas de oro.
+Recupera 3 PV. No puede superar los PV máximos.
 
-ARMAS Y OTROS OBJETOS
+Poción mediana — 25 monedas de oro.
+Recupera 6 PV. No puede superar los PV máximos.
 
-Las armas tienen un bonificador que se suma a la tirada de ataque.
-Los efectos de los demás objetos se definirán individualmente.
+Poción grande — 50 monedas de oro.
+Recupera 10 PV. No puede superar los PV máximos.
+
+Antídoto — 20 monedas de oro.
+Elimina el estado de envenenamiento que afecte al personaje.
+
+Tónico de vitalidad — 30 monedas de oro.
+Otorga 3 PV temporales durante 10 minutos. Los PV temporales se
+consumen antes que los PV normales y no se acumulan con otros PV
+temporales.
+
+Poción de rapidez — 35 monedas de oro.
+Durante el próximo turno del personaje, su movimiento aumenta en
+5 cuadros. No concede acciones adicionales ni modifica el coste de
+desplazarse por terreno difícil.
+
+Poción de concentración — 35 monedas de oro.
+Concede ventaja en el siguiente ataque que realice el personaje
+antes del final de su próximo turno. Se aplica mediante las reglas
+normales de ventaja y desventaja.
+
+Bomba de humo — 25 monedas de oro.
+Se lanza a una casilla visible situada a un máximo de 5 cuadros.
+Crea una nube que bloquea la línea de visión a través de ella hasta
+el comienzo del siguiente turno del usuario. No causa daño ni afecta
+la línea de visión dentro de la nube.
+
+ARMAS Y PRECIOS
+
+Espada: 25 monedas de oro.
+Hacha: 30 monedas de oro.
+Martillo: 30 monedas de oro.
+Lanza: 20 monedas de oro.
+Daga: 10 monedas de oro.
+Arco: 35 monedas de oro.
+Ballesta: 40 monedas de oro.
+Bastón: 15 monedas de oro.
+
+Los bonificadores, alcances y restricciones por clase se encuentran
+en la sección 12. El bonificador del arma se suma a la tirada de
+ataque, no al daño.
+
+HERRERÍA: METALES DE REFINAMIENTO
+
+Cada intento de refinamiento requiere una unidad del metal
+correspondiente y 10 monedas de oro. El metal se consume tanto si
+el intento tiene éxito como si falla. Si el intento falla, el arma
+se destruye.
+
+- Hierro templado: se utiliza para refinar un arma de +1 a +2.
+  Precio: 10 monedas de oro. Es un metal común.
+- Acero lunar: se utiliza para refinar un arma de +2 a +3.
+  Precio: 30 monedas de oro. Es poco común.
+- Mithril: se utiliza para refinar un arma de +3 a +4.
+  Precio: 75 monedas de oro. Es raro.
+- Oricalco: se utiliza para refinar un arma de +4 a +5.
+  Precio: 200 monedas de oro. Es muy raro.
+- Adamantita: se utiliza para cada refinamiento desde +5 hasta +10.
+  Precio: 500 monedas de oro por unidad. Es extremadamente rara,
+  difícil de encontrar y muy cara.
 
 ORO
 
 La única moneda del sistema es el oro. Al crear el personaje, cada
 personaje comienza con 2d20 monedas de oro. El Mercader comienza
-con 3d20 monedas de oro.
+con 3d20 monedas de oro. El Mercader compra un 20 % más barato y
+vende un 20 % más caro gracias a Negociar.
 
 ======================================================================
 14. MAGIA
@@ -902,10 +959,7 @@ duración, objetivo, acción necesaria y condición de uso.
   acción principal, salvo que su descripción indique otra cosa.
 - Si un rasgo permite realizar un ataque adicional, ese ataque se
   resuelve según el procedimiento indicado por el propio rasgo.
-- Los rasgos activos obtenidos después del nivel 1 pueden utilizarse
-  una vez por descanso corto, salvo que su descripción indique otra
-  cosa.
-- Los rasgos pasivos permanecen activos continuamente y no tienen
+- - Los rasgos pasivos permanecen activos continuamente y no tienen
   límite de usos, salvo que su descripción indique otra cosa.
 - Los límites y recuperaciones expresamente indicados en cada rasgo
   prevalecen sobre estas reglas generales.
@@ -998,17 +1052,22 @@ del monstruo, redondeando hacia abajo, durante su siguiente turno.
 
 FIRE WALL (SOPORTE, NIVEL 2, CONJURO ARCANO)
 Creas una barrera de fuego de hasta 4 cuadros de largo, situada a un
-máximo de 6 cuadros de ti. Cada vez que una criatura toca o atraviesa
-la barrera, recibe 2 PV de daño. Si permanece en contacto con ella,
-el efecto se aplica de nuevo al comienzo de su siguiente turno.
-La barrera dura 10 minutos y puedes quitarla cuando quieras.
+máximo de 6 cuadros de ti. La barrera debe colocarse en línea recta
+y puede proyectarse en cualquier dirección, siempre que al menos
+un vértice o un segmento de la barrera toque una casilla ocupada por
+el Mago. Una criatura recibe 2 PV de daño cuando toca o atraviesa
+la barrera. Además, si al comienzo de su turno ocupa una casilla de
+la barrera, recibe 2 PV de daño ese turno. Este daño se repite en
+cada turno que comience sobre la barrera. La barrera dura 10 minutos
+y puedes quitarla cuando quieras.
 Puedes utilizar este rasgo una vez por descanso corto.
 
 SIGHT (NIVEL 4, CONJURO ARCANO)
 Consume una acción para revelar a todos los enemigos que se
-encuentren a un máximo de 2 cuadros del Mago. Los enemigos
-revelados se vuelven visibles para todos los personajes. El área de
-detección se desplaza junto con el Mago. El efecto dura una ronda.
+encuentren dentro de un área cuadrada de 3 por 3 cuadros, con el
+Mago en el cuadro central. Los enemigos revelados se vuelven
+visibles para todos los personajes. El área de detección se desplaza
+junto con el Mago. El efecto dura una ronda.
 Como mejora, puedes gastar tus dos acciones para ampliar la
 detección a un área cuadrada de 5 por 5 cuadros, con el Mago en
 el cuadro central.
@@ -1044,9 +1103,9 @@ y antes de resolver el impacto o la respuesta del monstruo. Gasta
 una acción.
 
 ARROW SHOWER (ATAQUE, NIVEL 2)
-Realizas un ataque con arco que afecta un área de 3 por 3 cuadros,
-que puedes situar a un máximo de 10 cuadros de distancia, medida
-desde el Arquero. Afecta a todas las criaturas dentro del área,
+Realizas un ataque con arco que afecta un área de 3 por 3 cuadros.
+El centro del área puede situarse a un máximo de 10 cuadros de
+distancia, medida desde el Arquero. Afecta a todas las criaturas dentro del área,
 incluidos aliados. Se utiliza una sola tirada para todas las
 criaturas afectadas. Consume dos acciones.
 
@@ -1123,11 +1182,12 @@ DETOXIFY (SOPORTE, NIVEL 1)
 Eliminas el envenenamiento que te afecte. Consume una acción.
 
 DOUBLE ATTACK (ATAQUE, NIVEL 1)
-Cuando atacas con dagas, realizas un segundo ataque rápido y
-automático. Ambos ataques se resuelven con la misma tirada y se
-consideran un único impacto: el daño de ambos ataques se suma.
-Si falla, provoca una sola respuesta correspondiente del monstruo,
-igual que cualquier otro ataque.
+Cuando atacas con dagas a un monstruo que está enganchado con otro
+personaje, realizas un segundo ataque rápido y automático. Ambos
+ataques se resuelven con la misma tirada y se consideran un único
+impacto. Duplica el daño que corresponda al resultado de la tirada,
+incluidos los bonificadores de daño aplicables. Si falla, provoca
+una sola respuesta del monstruo, igual que cualquier otro ataque.
 
 IMPROVE DODGE (NIVEL 2, PASIVO)
 Cuando una tirada de Riesgo depende de tus reflejos, reduces su valor
@@ -1223,19 +1283,16 @@ Además, tu movimiento aumenta permanentemente en 2 cuadros.
 
 HOMBRES RANA — ADAPTACIÓN ANFIBIA
 Puedes respirar bajo el agua y desplazarte nadando con facilidad.
-Puedes escalar casi cualquier superficie, no tienes Riesgo por
-ahogamiento y tienes ventaja en las tiradas para nadar o saltar.
-Estas capacidades son permanentes.
+Puedes escalar paredes y techos. Estas superficies cuentan como
+terreno difícil para ti, por lo que cada cuadro recorrido cuesta el
+doble de movimiento. No necesitas realizar pruebas para escalar.
+No tienes Riesgo por ahogamiento y tienes ventaja en las tiradas
+para nadar o saltar. Estas capacidades son permanentes.
 
 HOMBRES OSO — FUERZA BRUTAL
 Infliges siempre 1 PV de daño físico adicional en combate cuerpo a
 cuerpo. Tus garras son armas naturales con bonificador +1. Ambos
 beneficios son permanentes.
-
-HOMBRES LOBO — CAZADOR DE MANADA
-Tu olfato reduce en 1 el Riesgo de emboscada cuando corresponda.
-Tus garras son armas naturales con bonificador +1. Los beneficios
-son permanentes mientras se cumplan sus condiciones.
 
 ======================================================================
 ======================================================================
@@ -1255,7 +1312,7 @@ La ficha debe incluir:
 - Presencia.
 - PV actuales y máximos.
 - Rasgo de linaje.
-- Los rasgos de clase correspondientes a su clase, según su progresión. El Mago y el Espadachín tienen cinco rasgos de clase.
+- Los rasgos de clase correspondientes a su clase, según su progresión. El Mago, el Espadachín y el Mercader tienen cinco rasgos de clase.
 - Arma equipada.
 - Bonificador del arma.
 - Objetos y armaduras.
@@ -1289,14 +1346,12 @@ Hombres gato: Reflejos felinos. +1 Vigor. Evitan el daño de un ataque
 una vez por descanso largo y se mueven 2 cuadros adicionales.
 Iniciativa 5.
 Hombres rana: Adaptación anfibia. +1 Vigor. Respiran bajo el agua,
-escalan casi cualquier superficie, no tienen Riesgo por ahogamiento
-y tienen ventaja al nadar o saltar. Iniciativa 3.
+escalan paredes y techos como terreno difícil sin realizar pruebas,
+no tienen Riesgo por ahogamiento y tienen ventaja al nadar o saltar.
+Iniciativa 3.
 Hombres oso: Fuerza brutal. +1 Vigor. Infligen 1 PV de daño físico
 adicional en combate cuerpo a cuerpo y sus garras son armas
 naturales +1. Iniciativa 2.
-Hombres lobo: Cazador de manada. +1 Presencia. Su olfato reduce en 1
-el Riesgo de emboscada cuando corresponda. Sus garras son armas
-naturales +1. Iniciativa 4.
 
 ======================================================================
 20. PUNTOS PENDIENTES DE REVISIÓN
@@ -1308,12 +1363,11 @@ naturales +1. Iniciativa 4.
    de nivel se mantienen después de las pruebas.
 3. Confirmar si los alcances elegidos para armas y capacidades
    funcionan correctamente durante las pruebas de combate.
-4. Definir individualmente los efectos de nuevos estados, objetos y
-   consumibles cuando se incorporen al sistema.
-5. Completar los efectos particulares de los objetos que todavía no
-   tengan una descripción propia.
-6. Herrería: definir qué metales se necesitan para cada
-   refinamiento y si un intento fallido puede destruir el arma.
+4. Definir individualmente los estados que aparezcan en los perfiles
+   de monstruos, describiendo su funcionamiento completo.
+5. Confirmar los precios y efectos de objetos y consumibles durante
+   las pruebas de juego.
+6. Definir si se mantienen los valores provisionales de las armaduras.
 
 ======================================================================
 21. RESUMEN DE REGLAS
@@ -1328,7 +1382,7 @@ naturales +1. Iniciativa 4.
   1 PV; 20 o más causa 2 PV; 20 natural causa 3 PV.
 - Los bonificadores de daño de rasgos y linajes se suman al daño
   indicado por la tabla.
-- Cada turno permite dos acciones principales y una acción pequeña.
+- Cada turno permite dos acciones principales y una acción menor.
 - Cada acción de movimiento permite avanzar hasta 5 cuadros.
 - Las diagonales cuestan lo mismo que los movimientos horizontales
   y verticales.
@@ -1351,9 +1405,11 @@ naturales +1. Iniciativa 4.
   turno. Los ataques normales contra él tienen desventaja.
 - La concentración concede ventaja al siguiente ataque, no se pierde
   por recibir daño y termina al comienzo del siguiente turno.
-- Las respuestas de monstruos no consumen acciones y se resuelven
-  inmediatamente durante el turno que las provoca. Si no hay un
-  objetivo válido, se pierden.
+- Las respuestas de monstruos se activan al fallar ataques y no
+  consumen acciones ni la reacción del monstruo. El daño de reacción
+  se activa al abandonar el contacto sin desengancharse; cada monstruo
+  puede aplicarlo una vez por ronda si tiene su reacción disponible.
+- Los desplazamientos forzados no provocan daño de reacción.
 - Las distancias se expresan en cuadros de 5 pies. Las armas a
   distancia tienen un rango típico y un rango máximo: entre ambos
   rangos se ataca con desventaja; más allá del máximo no se puede atacar.
@@ -1361,6 +1417,9 @@ naturales +1. Iniciativa 4.
   Una criatura en línea recta puede dar cobertura a otra.
 - Los ataques de área afectan a aliados y enemigos dentro del área:
   existe fuego amigo.
+- La lanza puede atacar a 2 cuadros sin generar enganche con el objetivo.
+- El desplazamiento forzado se detiene ante paredes, obstáculos o
+  casillas ocupadas y no provoca daño de reacción.
 - Los tipos de daño son físico, mágico y psíquico.
 - La inmunidad anula el daño de ese tipo; la resistencia lo reduce
   a la mitad, redondeando hacia abajo, mínimo 1 PV.
@@ -1383,7 +1442,8 @@ naturales +1. Iniciativa 4.
   los usos de los rasgos.
 - Cada personaje comienza con 2d20 monedas de oro; el Mercader, con 3d20.
 - Las armaduras aumentan los PV máximos: ligera +2, media +4 y pesada +6.
-- Las pociones recuperan 3, 6 o 10 PV según su tamaño; nunca superan
-  los PV máximos.
+- Las pociones pequeñas, medianas y grandes recuperan 3, 6 y 10 PV.
+  Existen además antídotos, tónicos, pociones de rapidez y concentración,
+  y bombas de humo, con los efectos y precios indicados en la sección 13.
 
 FIN DEL DOCUMENTO
