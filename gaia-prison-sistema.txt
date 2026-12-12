@@ -551,11 +551,9 @@ Cada monstruo debe diseñarse con un perfil que indique:
 
 TURNO DE LOS MONSTRUOS
 
-Los monstruos actúan antes que los personajes en cada ronda. Cada
-monstruo dispone de dos acciones por turno y ambas se utilizan para
-moverse o desengancharse. También pueden gastar una acción para
-adoptar o renovar la posición defensiva. Los monstruos no realizan
-ataques durante su propio turno.
+Los monstruos actúan antes que los personajes en cada ronda. Cada monstruo dispone de dos acciones por turno. Puede utilizar cada
+una para moverse, desengancharse o adoptar o renovar su posición
+defensiva. Los monstruos no realizan ataques durante su propio turno.
 
 Los monstruos respetan las reglas de movimiento, las casillas
 ocupadas, el enganche y el desenganche igual que los personajes.
