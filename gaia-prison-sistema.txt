@@ -248,6 +248,17 @@ movimiento. En la cuadrícula, cada cuadro representa 5 pies.
 El movimiento diagonal cuesta lo mismo que el movimiento horizontal
 o vertical: cada casilla recorrida cuenta como 1 cuadro.
 
+DESPLAZAMIENTO FORZADO
+
+Los desplazamientos impuestos por un rasgo o efecto se resuelven
+siguiendo como referencia las reglas de D&D 2024. La criatura no
+elige la dirección ni la distancia. Si una pared, un obstáculo sólido
+o una criatura ocupa el espacio que debería atravesar o alcanzar,
+el desplazamiento se detiene en la última casilla libre antes de ese
+obstáculo. La criatura no atraviesa espacios ocupados ni termina su
+movimiento en una casilla bloqueada. El desplazamiento forzado no
+provoca daño de reacción y no requiere desengancharse.
+
 ADYACENCIA
 
 Dos criaturas son adyacentes cuando sus casillas se tocan por un lado
@@ -1252,8 +1263,9 @@ un descanso largo para recuperarlo.
 Cada personaje elige un linaje y recibe su rasgo correspondiente.
 El rasgo de linaje cuenta dentro del máximo general de cinco rasgos
 del personaje. Las excepciones indicadas en la progresión de cada
-clase prevalecen sobre este máximo general: el Mago y el Espadachín
-pueden tener cinco rasgos de clase además de su rasgo de linaje.
+clase prevalecen sobre este máximo general: el Mago, el Espadachín
+y el Mercader pueden tener cinco rasgos de clase además de su rasgo
+de linaje.
 El linaje también determina la Iniciativa del personaje.
 
 Linaje             Iniciativa    Característica
