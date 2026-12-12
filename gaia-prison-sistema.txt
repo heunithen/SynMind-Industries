@@ -903,6 +903,62 @@ Crea una nube que bloquea la línea de visión a través de ella hasta
 el comienzo del siguiente turno del usuario. No causa daño ni afecta
 la línea de visión dentro de la nube.
 
+
+OBJETOS ESPECIALES ADAPTADOS
+
+Los siguientes objetos utilizan efectos y reglas que ya existen en el
+sistema. Salvo que se indique otra cosa, las pociones y consumibles
+se utilizan con una acción menor y se consumen al usarlos.
+
+Poción de Celeridad.
+Al utilizarla, obtienes una acción principal adicional durante este
+turno y durante tu siguiente turno.
+
+Poción de Curación.
+Recuperas 2 PV. No puedes superar tus PV máximos.
+
+Poción de Furia.
+Tu siguiente ataque causa 1 PV adicional de daño.
+
+Poción de Precisión.
+Obtienes ventaja en tu siguiente tirada de ataque. Se aplican las
+reglas normales de ventaja y desventaja.
+
+Armadura del Guerrero Inmortal.
+Es una armadura pesada que proporciona +3 PV máximos adicionales,
+además de los +6 PV máximos propios de una armadura pesada. En total,
+aumenta tus PV máximos en 9 mientras la llevas equipada.
+
+Calibourne, Espada del Rey Perdido.
+Es una espada. Mientras la tengas equipada, obtienes ventaja en tus
+tiradas de ataque. Se aplican las reglas normales de ventaja y
+desventaja. Solo pueden equiparla las clases que pueden utilizar
+espadas: Espadachín y Ladrón.
+
+Corona Ígnea de Rubí.
+Mientras la lleves equipada, tus ataques con armas causan 1 PV
+adicional de daño.
+
+Hacha de Batalla Cristalina.
+Es un hacha que causa 1 PV adicional de daño. Solo puede utilizarla
+un Enano Espadachín, ya que el hacha está restringida a esa clase y
+el objeto está reservado a Enanos.
+
+Orbe de Luz Eterna.
+Mientras lo sostienes, puedes hacer que brille o apagarlo a voluntad.
+Cuando brilla, ilumina como una antorcha.
+
+Redoma de Lágrimas de Unicornio.
+Una vez por descanso largo, una criatura que beba su contenido o
+reciba su aplicación recupera 3 PV. No puede superar sus PV máximos.
+
+Redoma Rebosante.
+No se agota. Debe beberse directamente y quien la utiliza elige
+el licor que contiene.
+
+Tomo de Resistencia.
+Al leerlo, aumentas tus PV máximos en 1 de forma permanente.
+
 ARMAS Y PRECIOS
 
 Espada: 25 monedas de oro.
